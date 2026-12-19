@@ -1,0 +1,803 @@
+{
+    "chunks": [
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 0.0,
+            "end": 26.560000000000002,
+            "text": " Hello guys, welcome to my YouTube channel. This is day 3 of 100 days of machine learning  and today we are going to study types of machine learning.  So it's a very important topic and I will try to explain everything in detail.  So first of all, types of machine learning depend on different things.  So we will talk about 3 different things but in today's video we are going to focus on just one thing."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 26.56,
+            "end": 51.56,
+            "text": " The amount of supervision needed for a machine learning algorithm to get trained.  How much supervision is needed? External supervision.  Based on that, we will study types of machine learning algorithms.  So I will first show you a chart and then we will discuss that chart in detail.  So yeah, based on the amount of supervision needed, we can divide our machine learning algorithms"
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 51.56,
+            "end": 78.56,
+            "text": " into 4 categories. So the first category is supervised machine learning.  Next one is unsupervised machine learning. Third is semi-supervised machine learning.  And the last one is reinforcement learning. This is the most famous categorization.  And whenever you watch a video or read a book, this will be the categorization that you will see  in most of the videos and texts. So let's discuss all of these in detail."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 78.56,
+            "end": 105.56,
+            "text": " You can divide supervised machine learning into 2 more categories.  Regression and classification. You can also divide unsupervised learning into 4 categories.  Clustering, dimensionality reduction, anomaly detection, and association rule learning.  So we will study all of these in detail so that we can understand the logic behind them.  So we will start with supervised machine learning. What is supervised machine learning?"
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 105.56,
+            "end": 135.56,
+            "text": " So I will just switch tab. And over here we will discuss supervised machine learning.  So see, machine learning is all about learning from data. Getting trained on your data.  Now if you have input and output in data and your job is to find the relationship  between input and output so that you can tell the output for a new input,  then this learning is called supervised machine learning. Let me explain it with an example."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 135.56,
+            "end": 184.56,
+            "text": " Let's say we have some student's data where we have 2 pieces of information about each student.  First, what is their IQ? Second, what is their CGPA? And then we also have data on their placement.  We have this data of 5000 students. So a possible row will look like this.  87's IQ, 7.1's CGPA, placement done. 111's IQ, 8.9's CGPA, placement done.  75's IQ, 6.3's CGPA, placement done. And so on. So this way I have data of 5000 students."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 184.56,
+            "end": 214.56,
+            "text": " If someone asks you which is the input column out of the 3 columns,  then you can easily tell that these 2 columns, IQ and CGPA are your input columns.  And the placement done or not is your output column.  So the output of placement or not depends on the other 2 columns.  So in a way, you can say that the data you have here, you have input and output."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 214.56,
+            "end": 242.56,
+            "text": " Now when you bring a machine learning algorithm, then what will be its function?  To draw a mathematical relationship between this input and output so that  in future if you ask about a new student, let's say you asked that 7.3's CGPA and 73's IQ,  then tell me whether there will be a placement or not.  Now your machine learning algorithm has learned about the patterns on this data,"
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 242.56,
+            "end": 266.56,
+            "text": " it can easily tell the output for this new input, yes or no.  And this is what supervised machine learning is. Let me summarize this for you.  If you have a dataset which has input and output and your work is to understand the relationship  between input and output and do prediction on the new input,  then this type of machine learning is known as supervised machine learning."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 266.56,
+            "end": 291.56,
+            "text": " And to be honest, most of the machine learning that you will do ahead,  you will find that you are working more on supervised machine learning.  Now comes the second part. There are 2 parts of supervised machine learning.  The first one is regression and the second one is classification.  Now let's discuss what is regression and classification."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 291.56,
+            "end": 329.56,
+            "text": " To understand these two, we just need to understand the types of data.  The types of data that you pick up. Generally, you have 2 types of data.  One is numerical data like age, weight, CGPA, IQ.  All these are numerical data and the second is categorical data like your gender,  nationality, which brand of phone you use. All these are categorical."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 329.56,
+            "end": 362.56,
+            "text": " Now that we know that there are 2 types of data, let us understand what is regression.  It is very simple. If you are working on a supervised machine learning problem,  which means you have a dataset which has input and output columns.  If your output column is numerical, then that supervised machine learning problem is called regression.  Let's say I give you an example. My input is IQ, CGPA, and my output is package cost."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 362.56,
+            "end": 392.56,
+            "text": " Means how much did it cost after college. 4.5, 3.0, 3.5, 6 lakhs.  Now here is a row like 8.7, 8.9, package 6 lakhs.  111 IQ, 8.9, 4 lakhs. So these are the numbers.  So it is still a supervised machine learning problem but its type will be regression.  Because your output column is numerical."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 392.56,
+            "end": 417.56,
+            "text": " Now if you understand this, then you will understand classification easily.  The only difference in classification is that you are still working on a supervised machine learning problem.  But your output column is categorical.  Like you saw earlier, placement will be there or not.  This is categorical. So the first example we took was a classification problem in supervised machine learning."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 417.56,
+            "end": 441.56,
+            "text": " In future also you will get many supervised machine learning problems  which will be either regression or classification. I will give you some examples.  Given the data of the house, you have to predict the price of the house.  Regression problem. You have to predict whether the mail is spam or not.  After seeing the weather condition, you have to predict whether it will rain or not."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 441.56,
+            "end": 463.56,
+            "text": " So you can see, you will get to do prediction in different ways.  After seeing an image, you have to tell whether it has a dog or not.  After seeing different images, you have to tell how many dogs are there.  Again regression problem. So it is very simple guys. You have to just ask this question.  First of all, is there input or output? If there is both, then it is a supervised machine learning problem."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 463.56,
+            "end": 483.56,
+            "text": " If someone asks you whether it is regression or classification, you will just see the output column.  If it is a number, regression. If it is a category, classification.  And that is the entire thing. That's all you have to study.  I hope you understood supervised machine learning.  Now let's move on to unsupervised machine learning."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 484.56,
+            "end": 509.56,
+            "text": " What is unsupervised machine learning? We will discuss that.  So I will just write it down.  So unsupervised machine learning is quite opposite of supervised machine learning.  In supervised machine learning, you have input and output.  In unsupervised, you have only input."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 509.56,
+            "end": 530.56,
+            "text": " I will give you an example. Let's say you have data of 5000 students.  And you have only two columns. IQ and CGPA.  There is no data of placement. So you have data like this.  77.0, 60, 6.0, 100, 9.  In this way, you have data of 5000 students."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 530.56,
+            "end": 547.56,
+            "text": " Now if you see carefully, here I have only input and not output.  So that means there can be no task prediction here.  Because I don't know what to predict.  So the question is what to do?  So in unsupervised learning, you do many things."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 547.56,
+            "end": 579.56,
+            "text": " Precisely, you do four things. Which I showed you in the first slide.  Either you do clustering. I will discuss all of this one by one.  You don't have to worry. Or you do dimensionality reduction.  Or you do anomaly detection.  Or you do clustering, dimensionality reduction, anomaly detection, and association."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 579.56,
+            "end": 599.56,
+            "text": " Rule learning. These are the four things you do.  So we will discuss all these four things one by one.  Let's first talk about clustering.  So what is clustering? It is a very simple and useful thing.  To be honest, unsupervised is very interesting and useful."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 599.56,
+            "end": 618.56,
+            "text": " In fact, when you do a lot of machine learning, you have to work on unsupervised machine learning.  I will give you an example of clustering.  If you see here, you have data of students about two columns.  You can actually plot this data on to a 2D coordinate system.  Where on the x-axis, there will be IQ. On the y-axis, there will be CGPA."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 618.56,
+            "end": 640.56,
+            "text": " And all your data can be plotted like this.  Like this.  Now what will a clustering algorithm do?  It can detect which students should come in one group.  Like if you see here, you can see these students are of one group."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 640.56,
+            "end": 654.56,
+            "text": " These students are of another group.  And these students are of the third group.  So what benefit am I getting?  That I am able to divide my students into categories.  Those students who have more IQ and more CGPA."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 654.56,
+            "end": 669.56,
+            "text": " Those students who have more IQ and less CGPA.  Those students who have more CGPA and less IQ.  So I can put any incoming student in categories.  And I can process whatever I want to.  In fact, I can label these students."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 669.56,
+            "end": 683.56,
+            "text": " Zero means both are more.  One means CGPA is more and IQ is less.  Two means IQ is more and CGPA is less.  In this way, I can create labeled data for supervised machine learning.  Or this will help me in my own analysis."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 683.56,
+            "end": 699.56,
+            "text": " Like if I am running an e-commerce website.  Then I should know the type of customers I have.  How they behave and in which category they can be put.  So clustering in that sense is very important.  And the good part about clustering is that there were only two columns."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 699.56,
+            "end": 716.56,
+            "text": " So you could have told them with naked eyes that there will be three clusters.  But what can clustering algorithms do?  They can divide high dimensional data into clusters.  Where you can't see with naked eyes.  So clustering is a very powerful technique."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 716.56,
+            "end": 732.56,
+            "text": " Used quite a lot in industry to do a lot of things.  In today's industry, a lot of things are being done in this way.  In which clustering is very needed.  You can divide all your customers into groups.  If you do hierarchical clustering."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 732.56,
+            "end": 741.56,
+            "text": " There is a concept of hierarchical clustering.  Where you create groups inside groups.  Something like this.  Another group is created inside this.  So you can know everything group by group."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 741.56,
+            "end": 753.56,
+            "text": " So it's a powerful technique.  And we will study about it in the future.  In fact, there are already some videos on my channel.  You can watch those videos related to clustering.  Next is dimensionality reduction."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 753.56,
+            "end": 769.56,
+            "text": " Dimensionality reduction is again a very powerful concept.  So I will tell you what is needed for it.  Sometimes when you are working on supervised machine learning.  So the input data that you have.  Like we had two input columns IQ and CGP."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 769.56,
+            "end": 781.56,
+            "text": " But sometimes you will have a lot of input columns.  Like some particular problems.  If you work on image based data.  Or if you work on textual data.  So it is possible that you have 1000 input columns."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 781.56,
+            "end": 796.56,
+            "text": " Which is a lot.  Now what is the problem with 1000 input columns?  First of all, your algorithm will run very slow.  Because you have to work on a lot of data.  And second, by adding more input columns after a point."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 796.56,
+            "end": 807.56,
+            "text": " There is no improvement in the result.  So some columns are not needed.  So what does dimensionality reduction do?  Dimensionality reduction comes from dimension.  And dimension means column."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 807.56,
+            "end": 820.56,
+            "text": " So dimensionality reduction will do what?  It will remove those extra columns.  I will give you an example.  Let's say you were working on a house data set.  Where you have two columns."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 820.56,
+            "end": 834.56,
+            "text": " There are many columns but two of them were these.  One was the number of rooms.  And one was the number of washrooms.  And you had to predict the price of the house.  So what will a dimensionality reduction algorithm do?"
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 834.56,
+            "end": 848.56,
+            "text": " It will pick up such related columns.  And convert it into a single column.  Square feet area.  It said that the number of rooms and washrooms is increasing.  The area of the house is increasing."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 848.56,
+            "end": 863.56,
+            "text": " So instead of keeping two separate columns.  Let's keep one single column by the name of square feet area.  And here you created a new column.  This is called feature extraction.  You will read about it in the future."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 863.56,
+            "end": 876.56,
+            "text": " This is called feature extraction.  So you created a new column from multiple columns.  And since the number of columns has reduced.  So this is called dimensionality reduction.  It is a very powerful technique."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 876.56,
+            "end": 894.56,
+            "text": " There is an algorithm called PCA.  You will work on PCA.  So yeah.  Another thing related to this is visualization.  So sometimes you get data with a lot of dimensions."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 894.56,
+            "end": 910.56,
+            "text": " You can't plot it on a graph.  Because you can plot it on maximum 3 axis.  But the data you have has 1000 axis.  Or 2000 axis or 500 columns.  You cannot plot that on a 3D coordinate system."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 910.56,
+            "end": 922.56,
+            "text": " So in this scenario also.  You can use dimensionality reduction algorithm.  You can reduce the number of dimensions.  And bring it in 2 or 3.  And in that 2 or 3 coordinate system."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 922.56,
+            "end": 933.56,
+            "text": " In 2 or 3 dimensional coordinate system.  You plot those same points.  Which were in higher dimension.  You capture that relationship and bring it in lower dimension.  And you can study it."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 933.56,
+            "end": 952.56,
+            "text": " I will show you an example of this.  There is a very famous data set called MNIST.  MNIST is basically an image of handwritten digits.  And these are very small images.  Of 28x28 pixels."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 952.56,
+            "end": 967.56,
+            "text": " So people converted this into tabular form.  And made a column of every pixel value.  So in total we have 28x28.  Which is 784 columns.  So this data is in 784 dimensional space."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 967.56,
+            "end": 984.56,
+            "text": " Now obviously I can't visualize things in 784 dimensional space.  So here you apply a technique called T-SNAY.  Which is a dimensionality reduction technique.  It has to bring 784 dimensional space in 3 dimensions.  And in that 3 dimensional space."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 984.56,
+            "end": 997.56,
+            "text": " You can see the relationship between 2 points.  That is what is done in this blog.  So here you can see.  There are 10 different colors.  And every color signifies a digit."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 997.56,
+            "end": 1009.56,
+            "text": " Like this yellow color signifies 1.  This blue color signifies 6.  Red color signifies 0.  Green color signifies 4.  And this is the relationship between these points in 3D space."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1009.56,
+            "end": 1020.56,
+            "text": " Which are actually 784 dimensional points.  I brought them in 3 dimensions.  And still I can visualize the relationship between them.  Again a very powerful technique.  It is a little advanced."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1020.56,
+            "end": 1029.56,
+            "text": " You will read it in the future.  But just to show you that this thing exists.  I am discussing this example.  Next is anomaly detection.  You can understand it from the name."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1029.56,
+            "end": 1039.56,
+            "text": " That something is wrong.  You want to detect that.  It could be anything.  Defect in manufacturing.  Defect in credit card processing."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1039.56,
+            "end": 1048.56,
+            "text": " Defect in loan approval.  You just have to detect outliers.  And remove them from the system.  And for this type of thing.  You use unsupervised machine learning."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1048.56,
+            "end": 1058.56,
+            "text": " I will give you one example.  Like you see here.  You have already trained your model on all these red points.  And you have told that these are normal points.  There is no problem."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1058.56,
+            "end": 1067.56,
+            "text": " Tomorrow a new green point will come.  Which lies here.  So your system will say okay.  Because it looks like the other points.  But if tomorrow you get this point."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1067.56,
+            "end": 1075.56,
+            "text": " Which is far away from the other points.  And is different.  Then you will raise a flag.  That this is an anomaly.  This can be in the case of classification."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1075.56,
+            "end": 1084.56,
+            "text": " This can also be in the case of regression.  That the share values were running in a range.  So it is right.  Suddenly it went up.  And raised the anomaly."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1084.56,
+            "end": 1095.56,
+            "text": " So anomaly detection is also a very powerful application.  Of unsupervised learning.  And the last one is.  Association rule based learning.  What is association rule based learning?"
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1095.56,
+            "end": 1107.56,
+            "text": " I will give you an example of this.  Like let's say you are going to a super market.  Let's say in Spencer's or in Big Bazaar.  If you notice there at any time.  So a lot of stuff remains."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1107.56,
+            "end": 1115.56,
+            "text": " Which is very properly organized.  Things are found next to each other.  Right.  There are sections of things.  So if you think about it."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1115.56,
+            "end": 1125.56,
+            "text": " So there would be like 5000-6000 different products.  How can we arrange all of them properly?  If you think about this.  It is a serious problem.  If you are setting up a store."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1125.56,
+            "end": 1132.56,
+            "text": " Like Big Bazaar.  How would you decide.  Which thing will go where.  Which thing will be next to whom.  It is very difficult to decide this."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1132.56,
+            "end": 1140.56,
+            "text": " So here you can use association.  What do you do in association?  Like in this Spencer's scenario.  What will you do?  In the last 1-2 years."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1140.56,
+            "end": 1153.56,
+            "text": " All the shopping that has happened.  You will generate all the shopping bills.  And then you will notice the patterns there.  If you scan 100 bills.  Then it was found that where in 100 bills."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1153.56,
+            "end": 1164.56,
+            "text": " 80 times milk was bought.  60 times egg was also bought from it.  So you can see there is a strong association.  Between these two products.  And that is why you will keep them together."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1164.56,
+            "end": 1174.56,
+            "text": " Always.  So that is how you do association rule based learning.  Here you fetch information in the data.  You mine data.  And then you do draw conclusions."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1174.56,
+            "end": 1184.56,
+            "text": " Ok.  A very interesting case study of this came in the US.  Where I don't know.  Which company was Wal-Mart.  Any of their employees gave this suggestion."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1184.56,
+            "end": 1198.56,
+            "text": " That you should keep beer with baby diapers.  Beer drinking.  Beer should be kept.  Now for the first time this sound is doing very weird.  Why should baby diapers, beer and huggies be kept together."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1198.56,
+            "end": 1208.56,
+            "text": " Both seem to be unrelated products.  But this study found out.  That many customers of Wal-Mart.  When they used to buy baby diapers.  They used to buy beer too."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1208.56,
+            "end": 1220.56,
+            "text": " Because of which a correlation developed.  This correlation was visible in the bills.  So as soon as they implemented this thing.  That they used to keep baby diapers next to beer.  So their sale increased."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1220.56,
+            "end": 1232.56,
+            "text": " This is a very interesting case study.  I will put the link of this study with the video.  You will get a very strong feeling about machine learning.  That how many hidden patterns exist in this world.  Which machine learning is bringing to the surface."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1232.56,
+            "end": 1241.56,
+            "text": " And is helping businesses a lot.  So this was a very interesting example.  So yeah.  Unsupervised learning is very useful.  And you have to do it many times."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1241.56,
+            "end": 1251.56,
+            "text": " So these are the 4 most important use cases.  You have to study about these 4 most important use cases.  Ok.  Now going back to the first slide.  We have covered these two things."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1251.56,
+            "end": 1264.56,
+            "text": " We have covered supervised and unsupervised.  Now we are studying semi-supervised.  So what is the funda of semi-supervised?  It is partially unsupervised.  And it is partially supervised."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1264.56,
+            "end": 1274.56,
+            "text": " That is why the word semi-supervised.  So see.  The labels, the output columns.  They are very expensive.  What does expensive mean?"
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1274.56,
+            "end": 1283.56,
+            "text": " At the end who will tell.  That is there a dog in this image or not.  Only a human being will tell.  At the end who will tell.  That this student's IQ was that much."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1283.56,
+            "end": 1288.56,
+            "text": " CGP was that much.  So his placement was done or not.  Only a human being will tell.  So the labelling.  The output column."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1288.56,
+            "end": 1294.56,
+            "text": " It is called labels.  To create labels.  Human effort is required.  So human effort means.  You will give him salary."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1294.56,
+            "end": 1300.56,
+            "text": " It will cost money.  Right.  So creating labels is a very difficult job.  If you want input columns.  You can fetch it from anywhere."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1300.56,
+            "end": 1309.56,
+            "text": " In today's date.  If I want a lot of images.  I can scrape on the internet.  And can download a lot of images in my folder.  But what is in that image."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1309.56,
+            "end": 1315.56,
+            "text": " To know this.  I have to do manual labelling.  In which human hours are required.  And money is required.  So labelling is a difficult job."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1315.56,
+            "end": 1322.56,
+            "text": " And expensive.  Right.  So people thought.  What if we use such a technique.  In which I don't have to label."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1322.56,
+            "end": 1330.56,
+            "text": " All the data points.  I just label one or two data points.  And the rest of the points.  Automatically label.  So how will it be."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1330.56,
+            "end": 1337.56,
+            "text": " And that is the core idea.  Behind semi supervised learning.  I give an example of this.  A small.  You must have used Google photos."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1337.56,
+            "end": 1344.56,
+            "text": " Google photos is a service.  Where.  What does Google photos do.  As soon as you click photos.  It automatically identifies."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1344.56,
+            "end": 1352.56,
+            "text": " That I have seen this person in this photo.  I have seen in this photo.  I have seen in this photo.  So it brings all these photos together.  Then I have seen another person in this photo."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1352.56,
+            "end": 1358.56,
+            "text": " I have seen in this photo.  I have seen in this photo.  I have also separated the photo of the other person.  So in a way you are clustering.  Photos."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1358.56,
+            "end": 1363.56,
+            "text": " Right.  Now he will ask you about a person's photo.  Tell me who is this.  You said this is dad.  So automatically."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1363.56,
+            "end": 1368.56,
+            "text": " In all the other photos of dad.  Will label that this is dad.  Then he will ask the next one.  You will say that it is mom.  So he will label all the photos of mom."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1368.56,
+            "end": 1373.56,
+            "text": " So it became very cheap.  As a user, I had to tell only one photo.  And the rest of the work.  Behind the scenes.  Unsupervised machine learning."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1373.56,
+            "end": 1378.56,
+            "text": " I had done it.  And I just had to copy labels on it.  So that is one example.  Where semi supervised learning is used.  And to be honest."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1378.56,
+            "end": 1383.56,
+            "text": " This technique.  In the last few years.  It has become very famous.  And now it is used in many places.  So you never know."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1383.56,
+            "end": 1388.56,
+            "text": " In the future.  You too.  Sometimes.  Semi supervised learning.  You have to do."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1388.56,
+            "end": 1393.56,
+            "text": " And that is the core idea.  So you never know.  In the future.  You too.  Sometimes."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1393.56,
+            "end": 1398.56,
+            "text": " Semi supervised learning.  You have to do.  The last one is reinforcement learning.  So what is the funda of reinforcement learning?  What was the funda of supervised learning?"
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1398.56,
+            "end": 1403.56,
+            "text": " In which input.  And output both.  What was the funda of unsupervised?  In which only input.  What is the funda of reinforcement?"
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1403.56,
+            "end": 1408.56,
+            "text": " Here you do not give data.  You have no data near the system.  Your algorithm.  It starts from scratch.  Learning."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1408.56,
+            "end": 1413.56,
+            "text": " And then slowly.  Slowly.  Slowly.  It keeps improving.  It's like a machine."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1413.56,
+            "end": 1418.56,
+            "text": " It's like a machine.  It's like a machine.  It's like a machine.  It's like a machine.  It's like a machine."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1418.56,
+            "end": 1423.56,
+            "text": " It's like a machine.  It's like a machine.  It keeps improving.  It's like us.  Human beings."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1423.56,
+            "end": 1428.56,
+            "text": " We study in a new scenario.  Let's say that you went to college.  You have no data on how to behave in college.  How to live.  But you make mistakes and learn."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1428.56,
+            "end": 1433.56,
+            "text": " Right.  A good example of this is the self-driving car.  The self-driving car does not have data from before.  It gets off the road and gradually learns.  How to drive a car."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1433.56,
+            "end": 1438.56,
+            "text": " Right.  So the funda is very simple.  Actually, I got this image from Google.  So in reinforcement learning, the algorithm you have.  You can call it an agent."
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1438.56,
+            "end": 1449.24,
+            "text": " You can call it a machine.  You can call it a computer.  You can call it a robot.  You can call it a robot.  I got this image from Google, so in reinforcement learning you have an algorithm which is called agent"
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1449.24,
+            "end": 1483.46,
+            "text": " agent has to live in a given environment, like we are living in life, in this world,  this is an environment of agent, like in a self driving car environment is roads,  in a chess playing environment is that chess game, so there are multiple possibilities,  like here there is a threat, fire, and extinguishing fire, water is one more possibility,  so now agent has to decide whether he goes to fire or water,"
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1483.46,
+            "end": 1512.46,
+            "text": " now what happens is that agent observes first that some changes are happening,  and then agent has a policy, so policy is basically his rule book, what he should do,  so in policy it is written to go to fire, so as soon as he goes to fire,  so fire is defined as a negative reward or punishment, so as soon as he goes to fire,  you have detected some points, so agent understood that he should not go to fire,"
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1512.46,
+            "end": 1532.46,
+            "text": " he will update his policy immediately, and then according to updated policy,  he will repeat the process again, so since he doesn't want to go to fire,  because his marks are getting cut, so he will go to water, because he is getting marks there,  so this idea is very simple, there is an agent in an environment,  and on every action of that agent, you either reward him or punish him,"
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1532.46,
+            "end": 1552.46,
+            "text": " and his end goal is to increase his rewards and punishments while staying in that environment,  it's like training your dog, if he is doing something good, you are giving him chocolate,  and if he is doing something wrong, you are hitting him,  his mind is being reinforced that doing this is beneficial and doing that is wrong,  we also live like this, so this is a very good technique,"
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1552.46,
+            "end": 1584.46,
+            "text": " recently it is getting famous, there is a company called Deep Mind,  Google acquired it, they made an agent, which is a game called Go,  this game is actually a Chinese game, and it is very complex, more complex than chess,  and people used to think that it is next to impossible to defeat human beings in this game,  but Deep Mind is a company, they created an agent called AlphaGo,"
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1584.46,
+            "end": 1608.46,
+            "text": " who defeated the champion of this game 4 times in 5 games,  so since then, there is a lot of talk of reinforcement learning in the industry,  self-driving car is its application, game playing agents are its application,  there are many more applications, it is a little difficult,  you can understand by looking at it, you have zero data, you have to learn on your own,"
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1608.46,
+            "end": 1629.46,
+            "text": " so it is a little difficult, but people use it these days,  so this is our whole thing which we have to learn, we will start with supervised learning,  then we will move on to unsupervised, there are 3-4 techniques in unsupervised,  sometimes you may need semi-supervised, and there is a different thing,  which is reinforcement learning, so if you are a beginner in machine learning,"
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1629.46,
+            "end": 1646.46,
+            "text": " trust me, you should remember this diagram from your heart,  you should always know that you are solving a problem,  so which problem is it, you should always have this understanding,  if you are a beginner, so this is what we had to discuss today,  I hope I could explain it to you properly,"
+        },
+        {
+            "number": "11",
+            "title": "Types of Machine Learning for Beginners ",
+            "start": 1646.46,
+            "end": 1660.46,
+            "text": " and tomorrow and day after we will discuss 2 more types of machine learning,  that is the next topic, so yeah that's it for the video,  if you liked it, please consider subscribing, thanks for watching guys."
+        }
+    ],
+    "text": " Hello guys, welcome to my YouTube channel. This is day 3 of 100 days of machine learning and today we are going to study types of machine learning. So it's a very important topic and I will try to explain everything in detail. So first of all, types of machine learning depend on different things. So we will talk about 3 different things but in today's video we are going to focus on just one thing. The amount of supervision needed for a machine learning algorithm to get trained. How much supervision is needed? External supervision. Based on that, we will study types of machine learning algorithms. So I will first show you a chart and then we will discuss that chart in detail. So yeah, based on the amount of supervision needed, we can divide our machine learning algorithms into 4 categories. So the first category is supervised machine learning. Next one is unsupervised machine learning. Third is semi-supervised machine learning. And the last one is reinforcement learning. This is the most famous categorization. And whenever you watch a video or read a book, this will be the categorization that you will see in most of the videos and texts. So let's discuss all of these in detail. You can divide supervised machine learning into 2 more categories. Regression and classification. You can also divide unsupervised learning into 4 categories. Clustering, dimensionality reduction, anomaly detection, and association rule learning. So we will study all of these in detail so that we can understand the logic behind them. So we will start with supervised machine learning. What is supervised machine learning? So I will just switch tab. And over here we will discuss supervised machine learning. So see, machine learning is all about learning from data. Getting trained on your data. Now if you have input and output in data and your job is to find the relationship between input and output so that you can tell the output for a new input, then this learning is called supervised machine learning. Let me explain it with an example. Let's say we have some student's data where we have 2 pieces of information about each student. First, what is their IQ? Second, what is their CGPA? And then we also have data on their placement. We have this data of 5000 students. So a possible row will look like this. 87's IQ, 7.1's CGPA, placement done. 111's IQ, 8.9's CGPA, placement done. 75's IQ, 6.3's CGPA, placement done. And so on. So this way I have data of 5000 students. If someone asks you which is the input column out of the 3 columns, then you can easily tell that these 2 columns, IQ and CGPA are your input columns. And the placement done or not is your output column. So the output of placement or not depends on the other 2 columns. So in a way, you can say that the data you have here, you have input and output. Now when you bring a machine learning algorithm, then what will be its function? To draw a mathematical relationship between this input and output so that in future if you ask about a new student, let's say you asked that 7.3's CGPA and 73's IQ, then tell me whether there will be a placement or not. Now your machine learning algorithm has learned about the patterns on this data, it can easily tell the output for this new input, yes or no. And this is what supervised machine learning is. Let me summarize this for you. If you have a dataset which has input and output and your work is to understand the relationship between input and output and do prediction on the new input, then this type of machine learning is known as supervised machine learning. And to be honest, most of the machine learning that you will do ahead, you will find that you are working more on supervised machine learning. Now comes the second part. There are 2 parts of supervised machine learning. The first one is regression and the second one is classification. Now let's discuss what is regression and classification. To understand these two, we just need to understand the types of data. The types of data that you pick up. Generally, you have 2 types of data. One is numerical data like age, weight, CGPA, IQ. All these are numerical data and the second is categorical data like your gender, nationality, which brand of phone you use. All these are categorical. Now that we know that there are 2 types of data, let us understand what is regression. It is very simple. If you are working on a supervised machine learning problem, which means you have a dataset which has input and output columns. If your output column is numerical, then that supervised machine learning problem is called regression. Let's say I give you an example. My input is IQ, CGPA, and my output is package cost. Means how much did it cost after college. 4.5, 3.0, 3.5, 6 lakhs. Now here is a row like 8.7, 8.9, package 6 lakhs. 111 IQ, 8.9, 4 lakhs. So these are the numbers. So it is still a supervised machine learning problem but its type will be regression. Because your output column is numerical. Now if you understand this, then you will understand classification easily. The only difference in classification is that you are still working on a supervised machine learning problem. But your output column is categorical. Like you saw earlier, placement will be there or not. This is categorical. So the first example we took was a classification problem in supervised machine learning. In future also you will get many supervised machine learning problems which will be either regression or classification. I will give you some examples. Given the data of the house, you have to predict the price of the house. Regression problem. You have to predict whether the mail is spam or not. After seeing the weather condition, you have to predict whether it will rain or not. So you can see, you will get to do prediction in different ways. After seeing an image, you have to tell whether it has a dog or not. After seeing different images, you have to tell how many dogs are there. Again regression problem. So it is very simple guys. You have to just ask this question. First of all, is there input or output? If there is both, then it is a supervised machine learning problem. If someone asks you whether it is regression or classification, you will just see the output column. If it is a number, regression. If it is a category, classification. And that is the entire thing. That's all you have to study. I hope you understood supervised machine learning. Now let's move on to unsupervised machine learning. What is unsupervised machine learning? We will discuss that. So I will just write it down. So unsupervised machine learning is quite opposite of supervised machine learning. In supervised machine learning, you have input and output. In unsupervised, you have only input. I will give you an example. Let's say you have data of 5000 students. And you have only two columns. IQ and CGPA. There is no data of placement. So you have data like this. 77.0, 60, 6.0, 100, 9. In this way, you have data of 5000 students. Now if you see carefully, here I have only input and not output. So that means there can be no task prediction here. Because I don't know what to predict. So the question is what to do? So in unsupervised learning, you do many things. Precisely, you do four things. Which I showed you in the first slide. Either you do clustering. I will discuss all of this one by one. You don't have to worry. Or you do dimensionality reduction. Or you do anomaly detection. Or you do clustering, dimensionality reduction, anomaly detection, and association. Rule learning. These are the four things you do. So we will discuss all these four things one by one. Let's first talk about clustering. So what is clustering? It is a very simple and useful thing. To be honest, unsupervised is very interesting and useful. In fact, when you do a lot of machine learning, you have to work on unsupervised machine learning. I will give you an example of clustering. If you see here, you have data of students about two columns. You can actually plot this data on to a 2D coordinate system. Where on the x-axis, there will be IQ. On the y-axis, there will be CGPA. And all your data can be plotted like this. Like this. Now what will a clustering algorithm do? It can detect which students should come in one group. Like if you see here, you can see these students are of one group. These students are of another group. And these students are of the third group. So what benefit am I getting? That I am able to divide my students into categories. Those students who have more IQ and more CGPA. Those students who have more IQ and less CGPA. Those students who have more CGPA and less IQ. So I can put any incoming student in categories. And I can process whatever I want to. In fact, I can label these students. Zero means both are more. One means CGPA is more and IQ is less. Two means IQ is more and CGPA is less. In this way, I can create labeled data for supervised machine learning. Or this will help me in my own analysis. Like if I am running an e-commerce website. Then I should know the type of customers I have. How they behave and in which category they can be put. So clustering in that sense is very important. And the good part about clustering is that there were only two columns. So you could have told them with naked eyes that there will be three clusters. But what can clustering algorithms do? They can divide high dimensional data into clusters. Where you can't see with naked eyes. So clustering is a very powerful technique. Used quite a lot in industry to do a lot of things. In today's industry, a lot of things are being done in this way. In which clustering is very needed. You can divide all your customers into groups. If you do hierarchical clustering. There is a concept of hierarchical clustering. Where you create groups inside groups. Something like this. Another group is created inside this. So you can know everything group by group. So it's a powerful technique. And we will study about it in the future. In fact, there are already some videos on my channel. You can watch those videos related to clustering. Next is dimensionality reduction. Dimensionality reduction is again a very powerful concept. So I will tell you what is needed for it. Sometimes when you are working on supervised machine learning. So the input data that you have. Like we had two input columns IQ and CGP. But sometimes you will have a lot of input columns. Like some particular problems. If you work on image based data. Or if you work on textual data. So it is possible that you have 1000 input columns. Which is a lot. Now what is the problem with 1000 input columns? First of all, your algorithm will run very slow. Because you have to work on a lot of data. And second, by adding more input columns after a point. There is no improvement in the result. So some columns are not needed. So what does dimensionality reduction do? Dimensionality reduction comes from dimension. And dimension means column. So dimensionality reduction will do what? It will remove those extra columns. I will give you an example. Let's say you were working on a house data set. Where you have two columns. There are many columns but two of them were these. One was the number of rooms. And one was the number of washrooms. And you had to predict the price of the house. So what will a dimensionality reduction algorithm do? It will pick up such related columns. And convert it into a single column. Square feet area. It said that the number of rooms and washrooms is increasing. The area of the house is increasing. So instead of keeping two separate columns. Let's keep one single column by the name of square feet area. And here you created a new column. This is called feature extraction. You will read about it in the future. This is called feature extraction. So you created a new column from multiple columns. And since the number of columns has reduced. So this is called dimensionality reduction. It is a very powerful technique. There is an algorithm called PCA. You will work on PCA. So yeah. Another thing related to this is visualization. So sometimes you get data with a lot of dimensions. You can't plot it on a graph. Because you can plot it on maximum 3 axis. But the data you have has 1000 axis. Or 2000 axis or 500 columns. You cannot plot that on a 3D coordinate system. So in this scenario also. You can use dimensionality reduction algorithm. You can reduce the number of dimensions. And bring it in 2 or 3. And in that 2 or 3 coordinate system. In 2 or 3 dimensional coordinate system. You plot those same points. Which were in higher dimension. You capture that relationship and bring it in lower dimension. And you can study it. I will show you an example of this. There is a very famous data set called MNIST. MNIST is basically an image of handwritten digits. And these are very small images. Of 28x28 pixels. So people converted this into tabular form. And made a column of every pixel value. So in total we have 28x28. Which is 784 columns. So this data is in 784 dimensional space. Now obviously I can't visualize things in 784 dimensional space. So here you apply a technique called T-SNAY. Which is a dimensionality reduction technique. It has to bring 784 dimensional space in 3 dimensions. And in that 3 dimensional space. You can see the relationship between 2 points. That is what is done in this blog. So here you can see. There are 10 different colors. And every color signifies a digit. Like this yellow color signifies 1. This blue color signifies 6. Red color signifies 0. Green color signifies 4. And this is the relationship between these points in 3D space. Which are actually 784 dimensional points. I brought them in 3 dimensions. And still I can visualize the relationship between them. Again a very powerful technique. It is a little advanced. You will read it in the future. But just to show you that this thing exists. I am discussing this example. Next is anomaly detection. You can understand it from the name. That something is wrong. You want to detect that. It could be anything. Defect in manufacturing. Defect in credit card processing. Defect in loan approval. You just have to detect outliers. And remove them from the system. And for this type of thing. You use unsupervised machine learning. I will give you one example. Like you see here. You have already trained your model on all these red points. And you have told that these are normal points. There is no problem. Tomorrow a new green point will come. Which lies here. So your system will say okay. Because it looks like the other points. But if tomorrow you get this point. Which is far away from the other points. And is different. Then you will raise a flag. That this is an anomaly. This can be in the case of classification. This can also be in the case of regression. That the share values were running in a range. So it is right. Suddenly it went up. And raised the anomaly. So anomaly detection is also a very powerful application. Of unsupervised learning. And the last one is. Association rule based learning. What is association rule based learning? I will give you an example of this. Like let's say you are going to a super market. Let's say in Spencer's or in Big Bazaar. If you notice there at any time. So a lot of stuff remains. Which is very properly organized. Things are found next to each other. Right. There are sections of things. So if you think about it. So there would be like 5000-6000 different products. How can we arrange all of them properly? If you think about this. It is a serious problem. If you are setting up a store. Like Big Bazaar. How would you decide. Which thing will go where. Which thing will be next to whom. It is very difficult to decide this. So here you can use association. What do you do in association? Like in this Spencer's scenario. What will you do? In the last 1-2 years. All the shopping that has happened. You will generate all the shopping bills. And then you will notice the patterns there. If you scan 100 bills. Then it was found that where in 100 bills. 80 times milk was bought. 60 times egg was also bought from it. So you can see there is a strong association. Between these two products. And that is why you will keep them together. Always. So that is how you do association rule based learning. Here you fetch information in the data. You mine data. And then you do draw conclusions. Ok. A very interesting case study of this came in the US. Where I don't know. Which company was Wal-Mart. Any of their employees gave this suggestion. That you should keep beer with baby diapers. Beer drinking. Beer should be kept. Now for the first time this sound is doing very weird. Why should baby diapers, beer and huggies be kept together. Both seem to be unrelated products. But this study found out. That many customers of Wal-Mart. When they used to buy baby diapers. They used to buy beer too. Because of which a correlation developed. This correlation was visible in the bills. So as soon as they implemented this thing. That they used to keep baby diapers next to beer. So their sale increased. This is a very interesting case study. I will put the link of this study with the video. You will get a very strong feeling about machine learning. That how many hidden patterns exist in this world. Which machine learning is bringing to the surface. And is helping businesses a lot. So this was a very interesting example. So yeah. Unsupervised learning is very useful. And you have to do it many times. So these are the 4 most important use cases. You have to study about these 4 most important use cases. Ok. Now going back to the first slide. We have covered these two things. We have covered supervised and unsupervised. Now we are studying semi-supervised. So what is the funda of semi-supervised? It is partially unsupervised. And it is partially supervised. That is why the word semi-supervised. So see. The labels, the output columns. They are very expensive. What does expensive mean? At the end who will tell. That is there a dog in this image or not. Only a human being will tell. At the end who will tell. That this student's IQ was that much. CGP was that much. So his placement was done or not. Only a human being will tell. So the labelling. The output column. It is called labels. To create labels. Human effort is required. So human effort means. You will give him salary. It will cost money. Right. So creating labels is a very difficult job. If you want input columns. You can fetch it from anywhere. In today's date. If I want a lot of images. I can scrape on the internet. And can download a lot of images in my folder. But what is in that image. To know this. I have to do manual labelling. In which human hours are required. And money is required. So labelling is a difficult job. And expensive. Right. So people thought. What if we use such a technique. In which I don't have to label. All the data points. I just label one or two data points. And the rest of the points. Automatically label. So how will it be. And that is the core idea. Behind semi supervised learning. I give an example of this. A small. You must have used Google photos. Google photos is a service. Where. What does Google photos do. As soon as you click photos. It automatically identifies. That I have seen this person in this photo. I have seen in this photo. I have seen in this photo. So it brings all these photos together. Then I have seen another person in this photo. I have seen in this photo. I have seen in this photo. I have also separated the photo of the other person. So in a way you are clustering. Photos. Right. Now he will ask you about a person's photo. Tell me who is this. You said this is dad. So automatically. In all the other photos of dad. Will label that this is dad. Then he will ask the next one. You will say that it is mom. So he will label all the photos of mom. So it became very cheap. As a user, I had to tell only one photo. And the rest of the work. Behind the scenes. Unsupervised machine learning. I had done it. And I just had to copy labels on it. So that is one example. Where semi supervised learning is used. And to be honest. This technique. In the last few years. It has become very famous. And now it is used in many places. So you never know. In the future. You too. Sometimes. Semi supervised learning. You have to do. And that is the core idea. So you never know. In the future. You too. Sometimes. Semi supervised learning. You have to do. The last one is reinforcement learning. So what is the funda of reinforcement learning? What was the funda of supervised learning? In which input. And output both. What was the funda of unsupervised? In which only input. What is the funda of reinforcement? Here you do not give data. You have no data near the system. Your algorithm. It starts from scratch. Learning. And then slowly. Slowly. Slowly. It keeps improving. It's like a machine. It's like a machine. It's like a machine. It's like a machine. It's like a machine. It's like a machine. It's like a machine. It's like a machine. It keeps improving. It's like us. Human beings. We study in a new scenario. Let's say that you went to college. You have no data on how to behave in college. How to live. But you make mistakes and learn. Right. A good example of this is the self-driving car. The self-driving car does not have data from before. It gets off the road and gradually learns. How to drive a car. Right. So the funda is very simple. Actually, I got this image from Google. So in reinforcement learning, the algorithm you have. You can call it an agent. You can call it a machine. You can call it a computer. You can call it a robot. You can call it a robot. I got this image from Google, so in reinforcement learning you have an algorithm which is called agent agent has to live in a given environment, like we are living in life, in this world, this is an environment of agent, like in a self driving car environment is roads, in a chess playing environment is that chess game, so there are multiple possibilities, like here there is a threat, fire, and extinguishing fire, water is one more possibility, so now agent has to decide whether he goes to fire or water, now what happens is that agent observes first that some changes are happening, and then agent has a policy, so policy is basically his rule book, what he should do, so in policy it is written to go to fire, so as soon as he goes to fire, so fire is defined as a negative reward or punishment, so as soon as he goes to fire, you have detected some points, so agent understood that he should not go to fire, he will update his policy immediately, and then according to updated policy, he will repeat the process again, so since he doesn't want to go to fire, because his marks are getting cut, so he will go to water, because he is getting marks there, so this idea is very simple, there is an agent in an environment, and on every action of that agent, you either reward him or punish him, and his end goal is to increase his rewards and punishments while staying in that environment, it's like training your dog, if he is doing something good, you are giving him chocolate, and if he is doing something wrong, you are hitting him, his mind is being reinforced that doing this is beneficial and doing that is wrong, we also live like this, so this is a very good technique, recently it is getting famous, there is a company called Deep Mind, Google acquired it, they made an agent, which is a game called Go, this game is actually a Chinese game, and it is very complex, more complex than chess, and people used to think that it is next to impossible to defeat human beings in this game, but Deep Mind is a company, they created an agent called AlphaGo, who defeated the champion of this game 4 times in 5 games, so since then, there is a lot of talk of reinforcement learning in the industry, self-driving car is its application, game playing agents are its application, there are many more applications, it is a little difficult, you can understand by looking at it, you have zero data, you have to learn on your own, so it is a little difficult, but people use it these days, so this is our whole thing which we have to learn, we will start with supervised learning, then we will move on to unsupervised, there are 3-4 techniques in unsupervised, sometimes you may need semi-supervised, and there is a different thing, which is reinforcement learning, so if you are a beginner in machine learning, trust me, you should remember this diagram from your heart, you should always know that you are solving a problem, so which problem is it, you should always have this understanding, if you are a beginner, so this is what we had to discuss today, I hope I could explain it to you properly, and tomorrow and day after we will discuss 2 more types of machine learning, that is the next topic, so yeah that's it for the video, if you liked it, please consider subscribing, thanks for watching guys."
+}

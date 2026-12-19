@@ -1,0 +1,348 @@
+{
+    "chunks": [
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 0.0,
+            "end": 32.0,
+            "text": " Hey guys, welcome to my YouTube channel. This is day 2 of 100 days of Machine Learning.  In this video, we are going to talk about a very important topic. AI vs ML vs DL.  So I have always noticed that whenever a beginner enters this field, this is the first curiosity they have.  They ping me, they ask what is the difference between AI, ML and DL.  If you google AI vs ML vs DL, then mostly you will get this picture."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 32.0,
+            "end": 59.0,
+            "text": " Where you will see 3 circles and the outer circle represents AI.  Inside that circle is ML and DL.  Now, the biggest thing is AI.  And inside AI, there is a subset of ML and DL.  Which is actually correct. But what I want is to give you a very good intuition."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 59.0,
+            "end": 81.0,
+            "text": " Why is it so? So let's discuss that.  Let's first discuss about AI. AI stands for Artificial Intelligence.  Or you can say, putting intelligence in machines.  And this idea is there for a long time, probably for 100 years.  We humans think that what if machines can become intelligent like us."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 81.0,
+            "end": 103.0,
+            "text": " Now, if you think carefully, what is intelligence?  We humans are better, advanced, evolved than other biological species because of our intelligence.  But what exactly is intelligence?  If you study about intelligence, you will understand.  It's a complex thing and it is made up of multiple things."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 103.0,
+            "end": 123.0,
+            "text": " So there is pattern recognition which we use on a day to day level.  Coding, solving puzzles, IQ.  It also includes creativity and imagination.  It also includes emotional intelligence.  So our intelligence is a very complex thing which has a lot of other things."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 123.0,
+            "end": 141.0,
+            "text": " But if you talk about AI, then at this point, we humans are pursuing AI.  It is a subset of actual intelligence.  We are trying to make a general intelligence which behaves exactly like us.  But it's actually very difficult.  So what we people are trying to do, we are trying to go a specific path."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 141.0,
+            "end": 158.0,
+            "text": " And that is pattern recognition.  So most of the AI stuff that you will see around, that is mostly related to pattern recognition.  We cannot go for creativity and imagination at this point or emotional intelligence at this point  because that is hard to quantify.  We don't know what are the right results."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 158.0,
+            "end": 178.0,
+            "text": " We don't know what is the equation of love or how do you measure creativity.  So what is measurable for us, what is quantifiable, that is pattern recognition.  And that is why at this point, whatever AI you will see, that is mostly related to pattern recognition.  Now let's talk about AI.  Let's talk about all the work that has been done till now."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 178.0,
+            "end": 205.0,
+            "text": " So around 50s, this idea started floating.  At that time, Aaron Turing and all, they started thinking that can intelligence be put in machines or not.  And at that point, some such systems were started to be made which were intelligent.  In fact, at that time, a new wave of intelligence came, of AI, which we call symbolic AI.  What is done in symbolic AI, you build a very big knowledge system using if-else conditions."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 205.0,
+            "end": 227.0,
+            "text": " Basically, for every condition, you write a logic.  And from that symbolic AI, expert systems were started to be made.  Like if you have played chess against a computer in childhood, that was actually an expert system  where an expert was made, all the knowledge was taken out of him and converted into a code.  And then we play chess against that code."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 228.0,
+            "end": 248.0,
+            "text": " Now what happens in expert systems?  In expert systems, there is a knowledge base which we take from an expert.  And then there is an inference engine, a program which does decision making based on that knowledge.  So in 80s, everyone started thinking that expert systems are the future of AI.  And AI and expert systems were synonymous at that point of time."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 248.0,
+            "end": 269.0,
+            "text": " But later people realized that there are some flaws in expert systems.  What are those flaws?  Expert systems work on very specific problems.  Like playing chess or lung detection for medical purposes.  But if you give it a little fuzzy logic,"
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 269.0,
+            "end": 293.0,
+            "text": " like there is a dog in an image, you have to detect it.  Now this is fuzzy logic because there are so many breeds of dogs and all their features are different.  So if you start writing if-else, you cannot write all the conditions so as to build an expert system  which can actually classify dogs in a given image.  So these kinds of problems where there was fuzzy logic,"
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 293.0,
+            "end": 312.0,
+            "text": " image classification, voice recognition, and there were many other areas where this symbolic AI logic was not applicable.  And that is why expert systems were left behind.  And then came machine learning which solved this problem.  So next we are going to discuss is machine learning.  So now let's talk about ML."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 312.0,
+            "end": 340.0,
+            "text": " Where does ML fit?  So if you have seen the last video, I told you the definition of machine learning.  Machine learning is a branch of computer science where you use statistical techniques to find patterns in your data.  Or we can say effectively that the technique of learning patterns in data is called machine learning.  The most important difference between ML and symbolic AI which was used earlier is that"
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 340.0,
+            "end": 353.0,
+            "text": " in ML you never do explicit programming.  Explicit programming means rule-based programming.  You are writing a logic for everything.  You don't do this in ML.  Instead what you do is you have a data."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 353.0,
+            "end": 372.0,
+            "text": " There is input and output in the data.  And you feed that data to your system.  And the job of your system is to find rules or patterns, mathematical patterns.  So that when you get new input, now that you know the rules, you can tell new output or prediction.  Now why is this approach better than symbolic AI?"
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 372.0,
+            "end": 389.0,
+            "text": " It is very easy to understand.  Where was symbolic AI failing?  In fuzzy logic, fuzzy logic based problems.  Like an image classification problem where you have to classify dogs.  Now here you cannot write rules that you can identify every dog breed."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 389.0,
+            "end": 405.0,
+            "text": " But in ML you don't have to write rules.  Rules will be generated by your system.  You just have to give the right data.  So now what I will do is I will provide my system with a lot of photographs of a lot of different dog breeds.  I will show a lot of photos."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 405.0,
+            "end": 420.0,
+            "text": " I will tell you that this is a dog, this is not a dog, this is a dog, this is not a dog.  Now what the system will do is it will automatically try to find underlying representation of the data.  This is called learning.  This pattern is trying to learn, trying to recognize.  This is called learning."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 420.0,
+            "end": 441.0,
+            "text": " And if you show a lot of photos to it, eventually it will be ready to classify whether a given image has a dog in it or not.  So that is the main idea.  It is a small idea.  The idea is why write rules.  Instead show data and your system will automatically understand who is called a dog and who is not."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 441.0,
+            "end": 455.0,
+            "text": " In a way, we also do the same thing.  In childhood, we are also shown that this is a dog and this is not.  And that is how we learn.  So in a way, that learning is inspired from our own evolution, the right of intelligence.  So this was machine learning."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 455.0,
+            "end": 470.0,
+            "text": " And guess what, a small idea that rather than writing rules for everything, you can just provide data and rules will be generated automatically.  This has changed the industry.  Machine learning must have come in the last 30 years, in the 90s.  It is still going on in 2020.  It has been just 30 years."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 470.0,
+            "end": 493.0,
+            "text": " And this thing has been revolutionary.  Especially in the last 15 years, 10 years, when data is very much available, hardware is very good, then machine learning has become a feather and it is flying high.  Many people say, in fact, it was said before that machine learning is nothing but statistics.  But to be honest, it is not purely statistics.  Yes, we are using statistical tools, we are using mathematical tools."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 493.0,
+            "end": 504.0,
+            "text": " But there is not much mathematics.  There is a lot of mathematics in the limit.  It is highly practical.  It is engineering based.  So it is inspired by statistics, but it is not exactly derived."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 504.0,
+            "end": 519.0,
+            "text": " So you understood machine learning.  Now comes the question, what is deep learning?  If machine learning was able to do everything well, then why is deep learning needed?  Let's discuss that.  So let's do the discussion about deep learning in two parts."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 519.0,
+            "end": 542.0,
+            "text": " First, let's discuss what is deep learning.  And then let's discuss why deep learning is needed.  So deep learning is very recent.  Although work was going on it from a long time, but after 2012, it has reached the peak in the graph of deep learning, which we are hearing about deep learning.  So deep learning is basically a class of algorithms."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 542.0,
+            "end": 559.0,
+            "text": " First of all, it is machine learning.  It is not different.  Never keep this perception in your mind that deep learning is something else.  Same procedures, same process flow you use in deep learning as you do in machine learning.  Giving the same data, training the algorithm and reducing the time error during training."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 559.0,
+            "end": 569.0,
+            "text": " And eventually your model gets trained.  Then you give new data, you do prediction on it.  Exact same flow is in machine learning.  Exact same flow is in deep learning.  So deep learning is essentially machine learning."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 569.0,
+            "end": 583.0,
+            "text": " It's just that the algorithms you use here are a little different.  And in a way, you can say that it is inspired by biology, by our biology.  Neurons are inspired.  I would not say that it works completely like our brain.  Deep learning is a wrong perception."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 583.0,
+            "end": 598.0,
+            "text": " Deep learning is inspired by our biology.  But we can't say that deep learning algorithms work exactly the way our brain works.  To be honest, we don't understand how our brain works.  Deep learning is a mathematical model.  It is also based on maths."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 598.0,
+            "end": 612.0,
+            "text": " It's just that its core unit, the smallest unit, the neuron, is called the perceptron.  It is based on biological neurons.  That is why there is this biological connection.  A lot of people are confused that deep learning works the way our brain works.  It's not like that."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 612.0,
+            "end": 627.0,
+            "text": " So that is about deep learning.  So why was the use of deep learning?  Or why is deep learning so famous in today's date?  The reason is that there are certain things that machine learning can't do.  Or you can say that it can't do that well."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 627.0,
+            "end": 639.0,
+            "text": " And that is where deep learning shines.  Let me tell you where.  So what is a big problem of machine learning?  In machine learning, you have to provide features.  The input you provide, you have to tell what will happen in the input."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 639.0,
+            "end": 655.0,
+            "text": " Like if you have to classify between dogs and cats in an image.  That there is a dog in this, there is a cat in this.  If you have to do this classification, then you will have to specify the features of the dogs.  And you will have to specify the features of the cat.  The ears are pointed."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 655.0,
+            "end": 661.0,
+            "text": " It has to be a dog.  Okay.  There are moustaches.  It has to be a cat.  Okay."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 661.0,
+            "end": 669.0,
+            "text": " The tail is very curved.  It has to be a dog.  Okay.  So you will have to define all these features if you are in the space of machine learning.  Right."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 669.0,
+            "end": 688.0,
+            "text": " But if you are in the space of deep learning, what happens in deep learning is that these features automatically make your system or detect it.  You don't have to create them.  Right.  And if you are working on fuzzy logic based problems where you actually don't know what features can exist.  Deep learning can be very useful there."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 688.0,
+            "end": 713.0,
+            "text": " I will give you one more example.  We were trying to make a system in our startup that we will decide by looking at the resume that the placement will be done or not.  We were trying to make a system like this.  Now here if you work in machine learning, then you will have to create features which you will give to the machine learning model.  Now you will have to create those features and you will be able to create them when you have knowledge about that data."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 713.0,
+            "end": 730.0,
+            "text": " Right.  So if you have a lot of knowledge, probably a person who works in TMP cell will know everything that if he has more than two certifications, then there is a chance of placement.  If there is a percentage between 90 to 95%, then there is a chance of placement.  If there are backlogs, then there is no chance of placement.  All these are individual features."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 730.0,
+            "end": 750.0,
+            "text": " Right.  But if you are working in the space of deep learning, then what you have to do is you have to just provide raw text and it will automatically create features.  So that is one of the big differences between machine learning and deep learning.  In deep learning, you don't have to be concerned about the features.  What deep learning will do is it will automatically extract those features."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 750.0,
+            "end": 786.0,
+            "text": " You have to make those features in machine learning and that is a difficult task.  To understand which features will be more correct.  Second, in deep learning, the more you add new layers of neurons, the better your classification or regression, whatever task you are doing, gets better.  Or it can be said that the more you add layers of neurons, the more the efficiency of the system or the power of prediction improves.  Because with every layer, you can find out what is hidden in your data."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 786.0,
+            "end": 825.0,
+            "text": " If you see this image, you will understand that gradually if we are trying to classify a digit, then the first layer will tell you the edges.  The second layer will add digits to your bits and pieces and the next layer will add those digits and tell you which digit is which.  So that is how deep learning works.  And this is one of the main reasons because of which machine learning, where it is not able to do such a good job, deep learning was used and deep learning gave good results.  The second reason is that deep learning is something, it's because of the algorithms, that the more data you give deep learning, the more its performance improves."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 825.0,
+            "end": 862.0,
+            "text": " If you see this graph, you will understand that machine learning models will improve their accuracy to a point by increasing the data, but after that it stabilizes.  Machine learning is not like that in the case of deep learning.  If you keep giving more data, then your performance will also keep improving.  So because of these two or three reasons, deep learning has found a space where it is used a lot like image classification tasks, basically image related tasks, text related tasks, GANs.  These are also some applications of deep learning which are better than machine learning."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 862.0,
+            "end": 891.0,
+            "text": " But then you can ask why use machine learning if deep learning is so better.  The answer is that where you need a needle, you will not use a sword.  So deep learning is a sword, it's a powerful thing, it's a powerful technology, but you will not use it everywhere.  In some things, machine learning is really better.  On big data, you use deep learning, you get good results, but there is small data, a lot of data is not available with you, so you will not use deep learning because machine learning will give you better results on less data."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 892.0,
+            "end": 914.0,
+            "text": " And guess what, 90% of the world's data is small data.  You use big data only on Facebook, WhatsApp, so you think that everyone has big data, but it is not like that.  If you go to the industry and work, then the banking companies, insurance companies, sports analytics companies do not have a lot of data.  So in such scenarios, machine learning is still very useful.  So that is the complete hierarchy."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 914.0,
+            "end": 931.0,
+            "text": " Let me summarize once.  The biggest term is AI.  We are all behind this thing that we have to make AI.  Now the most efficient system to make AI is machine learning.  And in machine learning, there is a way to solve some such problems, which is very complex, which is called deep learning."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 931.0,
+            "end": 952.0,
+            "text": " And at today's rate, both deep learning and machine learning are very famous.  Now you never know, it may be 10 years to make general AI, something completely out of the box comes new.  But if at this point you are planning to learn to build AI, machine learning and deep learning is the right path.  So I hope you understood this video.  If so, please consider subscribing."
+        },
+        {
+            "number": "2",
+            "title": "AI Vs ML Vs DL for Beginners in Hindi",
+            "start": 952.0,
+            "end": 960.0,
+            "text": " I'll try to put a new video every day.  This is our goal, 100 days of machine learning.  So yeah, that's it.  Thanks for watching.  We'll meet in the next video."
+        }
+    ],
+    "text": " Hey guys, welcome to my YouTube channel. This is day 2 of 100 days of Machine Learning. In this video, we are going to talk about a very important topic. AI vs ML vs DL. So I have always noticed that whenever a beginner enters this field, this is the first curiosity they have. They ping me, they ask what is the difference between AI, ML and DL. If you google AI vs ML vs DL, then mostly you will get this picture. Where you will see 3 circles and the outer circle represents AI. Inside that circle is ML and DL. Now, the biggest thing is AI. And inside AI, there is a subset of ML and DL. Which is actually correct. But what I want is to give you a very good intuition. Why is it so? So let's discuss that. Let's first discuss about AI. AI stands for Artificial Intelligence. Or you can say, putting intelligence in machines. And this idea is there for a long time, probably for 100 years. We humans think that what if machines can become intelligent like us. Now, if you think carefully, what is intelligence? We humans are better, advanced, evolved than other biological species because of our intelligence. But what exactly is intelligence? If you study about intelligence, you will understand. It's a complex thing and it is made up of multiple things. So there is pattern recognition which we use on a day to day level. Coding, solving puzzles, IQ. It also includes creativity and imagination. It also includes emotional intelligence. So our intelligence is a very complex thing which has a lot of other things. But if you talk about AI, then at this point, we humans are pursuing AI. It is a subset of actual intelligence. We are trying to make a general intelligence which behaves exactly like us. But it's actually very difficult. So what we people are trying to do, we are trying to go a specific path. And that is pattern recognition. So most of the AI stuff that you will see around, that is mostly related to pattern recognition. We cannot go for creativity and imagination at this point or emotional intelligence at this point because that is hard to quantify. We don't know what are the right results. We don't know what is the equation of love or how do you measure creativity. So what is measurable for us, what is quantifiable, that is pattern recognition. And that is why at this point, whatever AI you will see, that is mostly related to pattern recognition. Now let's talk about AI. Let's talk about all the work that has been done till now. So around 50s, this idea started floating. At that time, Aaron Turing and all, they started thinking that can intelligence be put in machines or not. And at that point, some such systems were started to be made which were intelligent. In fact, at that time, a new wave of intelligence came, of AI, which we call symbolic AI. What is done in symbolic AI, you build a very big knowledge system using if-else conditions. Basically, for every condition, you write a logic. And from that symbolic AI, expert systems were started to be made. Like if you have played chess against a computer in childhood, that was actually an expert system where an expert was made, all the knowledge was taken out of him and converted into a code. And then we play chess against that code. Now what happens in expert systems? In expert systems, there is a knowledge base which we take from an expert. And then there is an inference engine, a program which does decision making based on that knowledge. So in 80s, everyone started thinking that expert systems are the future of AI. And AI and expert systems were synonymous at that point of time. But later people realized that there are some flaws in expert systems. What are those flaws? Expert systems work on very specific problems. Like playing chess or lung detection for medical purposes. But if you give it a little fuzzy logic, like there is a dog in an image, you have to detect it. Now this is fuzzy logic because there are so many breeds of dogs and all their features are different. So if you start writing if-else, you cannot write all the conditions so as to build an expert system which can actually classify dogs in a given image. So these kinds of problems where there was fuzzy logic, image classification, voice recognition, and there were many other areas where this symbolic AI logic was not applicable. And that is why expert systems were left behind. And then came machine learning which solved this problem. So next we are going to discuss is machine learning. So now let's talk about ML. Where does ML fit? So if you have seen the last video, I told you the definition of machine learning. Machine learning is a branch of computer science where you use statistical techniques to find patterns in your data. Or we can say effectively that the technique of learning patterns in data is called machine learning. The most important difference between ML and symbolic AI which was used earlier is that in ML you never do explicit programming. Explicit programming means rule-based programming. You are writing a logic for everything. You don't do this in ML. Instead what you do is you have a data. There is input and output in the data. And you feed that data to your system. And the job of your system is to find rules or patterns, mathematical patterns. So that when you get new input, now that you know the rules, you can tell new output or prediction. Now why is this approach better than symbolic AI? It is very easy to understand. Where was symbolic AI failing? In fuzzy logic, fuzzy logic based problems. Like an image classification problem where you have to classify dogs. Now here you cannot write rules that you can identify every dog breed. But in ML you don't have to write rules. Rules will be generated by your system. You just have to give the right data. So now what I will do is I will provide my system with a lot of photographs of a lot of different dog breeds. I will show a lot of photos. I will tell you that this is a dog, this is not a dog, this is a dog, this is not a dog. Now what the system will do is it will automatically try to find underlying representation of the data. This is called learning. This pattern is trying to learn, trying to recognize. This is called learning. And if you show a lot of photos to it, eventually it will be ready to classify whether a given image has a dog in it or not. So that is the main idea. It is a small idea. The idea is why write rules. Instead show data and your system will automatically understand who is called a dog and who is not. In a way, we also do the same thing. In childhood, we are also shown that this is a dog and this is not. And that is how we learn. So in a way, that learning is inspired from our own evolution, the right of intelligence. So this was machine learning. And guess what, a small idea that rather than writing rules for everything, you can just provide data and rules will be generated automatically. This has changed the industry. Machine learning must have come in the last 30 years, in the 90s. It is still going on in 2020. It has been just 30 years. And this thing has been revolutionary. Especially in the last 15 years, 10 years, when data is very much available, hardware is very good, then machine learning has become a feather and it is flying high. Many people say, in fact, it was said before that machine learning is nothing but statistics. But to be honest, it is not purely statistics. Yes, we are using statistical tools, we are using mathematical tools. But there is not much mathematics. There is a lot of mathematics in the limit. It is highly practical. It is engineering based. So it is inspired by statistics, but it is not exactly derived. So you understood machine learning. Now comes the question, what is deep learning? If machine learning was able to do everything well, then why is deep learning needed? Let's discuss that. So let's do the discussion about deep learning in two parts. First, let's discuss what is deep learning. And then let's discuss why deep learning is needed. So deep learning is very recent. Although work was going on it from a long time, but after 2012, it has reached the peak in the graph of deep learning, which we are hearing about deep learning. So deep learning is basically a class of algorithms. First of all, it is machine learning. It is not different. Never keep this perception in your mind that deep learning is something else. Same procedures, same process flow you use in deep learning as you do in machine learning. Giving the same data, training the algorithm and reducing the time error during training. And eventually your model gets trained. Then you give new data, you do prediction on it. Exact same flow is in machine learning. Exact same flow is in deep learning. So deep learning is essentially machine learning. It's just that the algorithms you use here are a little different. And in a way, you can say that it is inspired by biology, by our biology. Neurons are inspired. I would not say that it works completely like our brain. Deep learning is a wrong perception. Deep learning is inspired by our biology. But we can't say that deep learning algorithms work exactly the way our brain works. To be honest, we don't understand how our brain works. Deep learning is a mathematical model. It is also based on maths. It's just that its core unit, the smallest unit, the neuron, is called the perceptron. It is based on biological neurons. That is why there is this biological connection. A lot of people are confused that deep learning works the way our brain works. It's not like that. So that is about deep learning. So why was the use of deep learning? Or why is deep learning so famous in today's date? The reason is that there are certain things that machine learning can't do. Or you can say that it can't do that well. And that is where deep learning shines. Let me tell you where. So what is a big problem of machine learning? In machine learning, you have to provide features. The input you provide, you have to tell what will happen in the input. Like if you have to classify between dogs and cats in an image. That there is a dog in this, there is a cat in this. If you have to do this classification, then you will have to specify the features of the dogs. And you will have to specify the features of the cat. The ears are pointed. It has to be a dog. Okay. There are moustaches. It has to be a cat. Okay. The tail is very curved. It has to be a dog. Okay. So you will have to define all these features if you are in the space of machine learning. Right. But if you are in the space of deep learning, what happens in deep learning is that these features automatically make your system or detect it. You don't have to create them. Right. And if you are working on fuzzy logic based problems where you actually don't know what features can exist. Deep learning can be very useful there. I will give you one more example. We were trying to make a system in our startup that we will decide by looking at the resume that the placement will be done or not. We were trying to make a system like this. Now here if you work in machine learning, then you will have to create features which you will give to the machine learning model. Now you will have to create those features and you will be able to create them when you have knowledge about that data. Right. So if you have a lot of knowledge, probably a person who works in TMP cell will know everything that if he has more than two certifications, then there is a chance of placement. If there is a percentage between 90 to 95%, then there is a chance of placement. If there are backlogs, then there is no chance of placement. All these are individual features. Right. But if you are working in the space of deep learning, then what you have to do is you have to just provide raw text and it will automatically create features. So that is one of the big differences between machine learning and deep learning. In deep learning, you don't have to be concerned about the features. What deep learning will do is it will automatically extract those features. You have to make those features in machine learning and that is a difficult task. To understand which features will be more correct. Second, in deep learning, the more you add new layers of neurons, the better your classification or regression, whatever task you are doing, gets better. Or it can be said that the more you add layers of neurons, the more the efficiency of the system or the power of prediction improves. Because with every layer, you can find out what is hidden in your data. If you see this image, you will understand that gradually if we are trying to classify a digit, then the first layer will tell you the edges. The second layer will add digits to your bits and pieces and the next layer will add those digits and tell you which digit is which. So that is how deep learning works. And this is one of the main reasons because of which machine learning, where it is not able to do such a good job, deep learning was used and deep learning gave good results. The second reason is that deep learning is something, it's because of the algorithms, that the more data you give deep learning, the more its performance improves. If you see this graph, you will understand that machine learning models will improve their accuracy to a point by increasing the data, but after that it stabilizes. Machine learning is not like that in the case of deep learning. If you keep giving more data, then your performance will also keep improving. So because of these two or three reasons, deep learning has found a space where it is used a lot like image classification tasks, basically image related tasks, text related tasks, GANs. These are also some applications of deep learning which are better than machine learning. But then you can ask why use machine learning if deep learning is so better. The answer is that where you need a needle, you will not use a sword. So deep learning is a sword, it's a powerful thing, it's a powerful technology, but you will not use it everywhere. In some things, machine learning is really better. On big data, you use deep learning, you get good results, but there is small data, a lot of data is not available with you, so you will not use deep learning because machine learning will give you better results on less data. And guess what, 90% of the world's data is small data. You use big data only on Facebook, WhatsApp, so you think that everyone has big data, but it is not like that. If you go to the industry and work, then the banking companies, insurance companies, sports analytics companies do not have a lot of data. So in such scenarios, machine learning is still very useful. So that is the complete hierarchy. Let me summarize once. The biggest term is AI. We are all behind this thing that we have to make AI. Now the most efficient system to make AI is machine learning. And in machine learning, there is a way to solve some such problems, which is very complex, which is called deep learning. And at today's rate, both deep learning and machine learning are very famous. Now you never know, it may be 10 years to make general AI, something completely out of the box comes new. But if at this point you are planning to learn to build AI, machine learning and deep learning is the right path. So I hope you understood this video. If so, please consider subscribing. I'll try to put a new video every day. This is our goal, 100 days of machine learning. So yeah, that's it. Thanks for watching. We'll meet in the next video."
+}

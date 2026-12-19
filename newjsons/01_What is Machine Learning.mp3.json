@@ -1,0 +1,586 @@
+{
+    "chunks": [
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 0.0,
+            "end": 15.0,
+            "text": " Hey guys, welcome to my YouTube channel.  In this video, I am going to make an announcement  that I am going to create a new playlist for my YouTube channel.  Okay, and I am going to call that playlist  100 days of machine learning. Okay, so"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 15.0,
+            "end": 30.0,
+            "text": " you might be thinking, yes, it sounds a bit interesting, but what is it?  So, here's the thing, in the last few days  from your side, many people have messaged me  over WhatsApp and YouTube videos, even leaving comments  that they were not able to find an end-to-end"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 30.0,
+            "end": 45.0,
+            "text": " machine learning playlist on my channel. Okay, and that is true actually.  If you go to my channel, you will find videos  related to machine learning algorithms. I have made videos on machine learning  algorithms, but  a complete end-to-end playlist is not really on my channel."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 45.0,
+            "end": 60.0,
+            "text": " Okay, so I thought that  why not create an end-to-end machine learning playlist.  Okay, so that's the plan. In the next 100 days,  I have planned that every day I will shoot  and upload one video and"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 60.0,
+            "end": 75.0,
+            "text": " I have created a proper curriculum  which based on my experience, my knowledge  I think will be more than sufficient to teach you  intermediate level machine learning. Advance, to be honest,  depends on you, but if you are a beginner"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 75.0,
+            "end": 90.0,
+            "text": " or a little ahead of a beginner, then  if you follow these 100 days, these videos,  I hope you will learn machine learning  at a good level. Okay, now comes the question  that what will be the topics in this playlist"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 90.0,
+            "end": 105.0,
+            "text": " that we will cover. Okay, so  I will tell you something about myself. When I started machine learning,  my entire focus was on learning  machine learning algorithms. Right, but  gradually I realized, as I started learning,"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 105.0,
+            "end": 120.0,
+            "text": " I read all the algorithms one by one, made some projects, then I realized  that actually in machine learning you have to learn two things.  You have to learn algorithms, you  should know about algorithms, but at the same time  you should know the entire flow of how to do a machine learning project"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 120.0,
+            "end": 135.0,
+            "text": " end to end. This is called machine learning  life cycle, product life cycle  and to be honest, beginners especially  they don't focus much on this thing. Beginners  think that if you just know the algorithms of machine learning, then everything is fine,"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 135.0,
+            "end": 150.0,
+            "text": " but it is not like that. So what I have planned is that  in 100 days, I will start with the basics  of machine learning and I will cover  the entire flow of machine learning. So if you want to do a  machine learning project, then whatever"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 150.0,
+            "end": 165.0,
+            "text": " possible problems you can face,  on everything, on every topic, I am going to shoot one  video and to be honest, in 100 days, we are covering 100 topics.  I don't think anything will be left. Okay, so  mind you, we are not covering any algorithms here."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 165.0,
+            "end": 180.0,
+            "text": " We are not going to cover any of the algorithms.  There is a separate playlist on my channel for algorithms already.  So if you ever want to learn about any algorithm,  then you can go to the playlist of that particular algorithm  and watch the videos. But in this"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 180.0,
+            "end": 195.0,
+            "text": " playlist, the 100 days of machine learning playlist will be there.  Here we will learn techniques, here we will learn  flow, here we will learn how to deploy things,  here we will learn how to perform imputation,  how to do data pre-processing, how to do analysis,"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 195.0,
+            "end": 210.0,
+            "text": " how to do model selection, how to do feature selection.  These are very important things, what is bias, variance, trade-off.  These are very fine and important things  that can make a machine learning engineer better than another  machine learning engineer. We are going to cover those things here."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 210.0,
+            "end": 225.0,
+            "text": " So I am working on the curriculum, to be honest,  it is not complete yet. I will upload that  curriculum as well. In fact, if you have  a feedback, that you should cover this topic as well,  you can share that with me. I will cover that as well."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 225.0,
+            "end": 240.0,
+            "text": " But I am thinking that in 100 days  I have to create a resource which is  very meaningful for you, for your machine learning journey.  Now the third question you can ask is  for whom will this playlist be for? For whom is it targeted?"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 240.0,
+            "end": 255.0,
+            "text": " So to be honest, if you are a beginner, then this is  definitely for you. And even if you know intermediate  machine learning, even then it could be a great  resource for you because you can come here and  flip it and see it as a resource."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 255.0,
+            "end": 270.0,
+            "text": " You can see it as a resource, whatever you are missing or  you want to learn something new or you already know something,  you want to convert it into a concrete understanding.  So this playlist will help you a lot for such things.  So in short, all the people on my channel, students, professionals,"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 270.0,
+            "end": 285.0,
+            "text": " I think this is going to help everyone a lot.  And I will try to be very honest while making these videos.  I will try to put all the effort that I can put.  So yeah, this is the announcement that I was planning to make.  Now I am not going to waste any time."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 285.0,
+            "end": 300.0,
+            "text": " I am going to start today only.  Today we are going to cover the first topic.  What is machine learning? Okay, I know  many people already know, but still I want to start from scratch.  So let's cover this topic."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 300.0,
+            "end": 315.0,
+            "text": " What is machine learning? So let's discuss what is machine learning?  We will start with a formal definition.  According to definition, machine learning is a field of  computer science that uses statistical techniques to  give computer systems the ability to learn with data"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 315.0,
+            "end": 332.0,
+            "text": " without being explicitly programmed.  So if you talk in simpler words,  machine learning is all about learning from data.  So there is a term in this definition called explicit programming.  So what is explicit programming?"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 332.0,
+            "end": 347.0,
+            "text": " Where you write a code for every scenario.  To handle that scenario, you write a code.  But in machine learning, you don't do that.  What you do is you have got some data, you have got an algorithm.  And you tell that algorithm to rotate on that data"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 347.0,
+            "end": 363.0,
+            "text": " and draw patterns between input and output.  And then as soon as you know those patterns,  we give that algorithm new input data and it gives us the output.  So if you see this float diagram,  here you can see if you go above conventional programming,"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 363.0,
+            "end": 378.0,
+            "text": " then what you do there is you write a program  whose logic you are creating.  And then you give some input to that program and you get your output.  But in machine learning, things are different.  What you do is you provide some data."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 378.0,
+            "end": 395.0,
+            "text": " In that data, you are giving input and output.  But you have not written any program or any logic.  That logic is automatically generated from your machine learning algorithm.  So the good part is  you don't have to write code for each and every condition case."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 395.0,
+            "end": 409.0,
+            "text": " That automatically machine learning algorithm handles it.  Like I will give you one example.  Let's say you have written a program to add two numbers.  So whenever you will give two numbers in that program,  it will give you addition as in sum."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 410.0,
+            "end": 433.0,
+            "text": " But in machine learning, what you do is you provide data.  You will give an excel file where you are giving different numbers and their sum in rows.  Now as soon as machine learning algorithm will train on that data,  it will realize that the pattern is addition.  So in future, if you give two numbers or four numbers or ten numbers,"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 433.0,
+            "end": 450.0,
+            "text": " your machine learning algorithm knows that it has to add it.  It will add it all and give it to you.  Whereas in a program that you have written which can add two numbers,  if you give three numbers or four numbers or more than that,  that program will not work because it is explicitly coded to perform sum of two numbers."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 450.0,
+            "end": 468.0,
+            "text": " And that is the main difference.  I hope you are understanding from this whole example  that why machine learning has become so powerful in the industry today.  Now that we know what machine learning is,  let's also discuss when machine learning is useful."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 468.0,
+            "end": 490.0,
+            "text": " Ok, so now let's discuss in which scenarios machine learning can be used  and it is more useful than native normal software development.  So I will provide you three scenarios and to be honest there are more scenarios than this.  But these three scenarios are the most important to me.  First scenario is that you cannot do some things by writing a program."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 490.0,
+            "end": 504.0,
+            "text": " You cannot write cases for everything.  Machine learning will help you in such scenarios.  I will give you one scenario.  Let's say you are trying to build an email spam classifier  which can tell a given email whether it is spam or not."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 504.0,
+            "end": 520.0,
+            "text": " Now if someone tells you as a software developer that you have to write a program  which can classify an email into spam or not spam,  then what will you do?  You will pick up a lot of emails and obviously you will have information  whether that email is spam or not."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 520.0,
+            "end": 544.0,
+            "text": " And you will try to create patterns there.  If more than three times the word discount is being used or the word sale is being used  or the word awesome is being used or there are a lot of pictures,  then you will create a long list of if-else statements for each condition  and that will be your program to identify whether that particular incoming email is spam or not."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 544.0,
+            "end": 569.0,
+            "text": " But let's say you wrote in your program that if more than three times  the word huge is being used,  then you will label that email to be spam.  Now somehow the advertising companies got to know that your email client,  like Gmail, has written a code there that if you write huge more than three times,"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 569.0,
+            "end": 590.0,
+            "text": " then it automatically goes into spam.  So what advertising companies can do is,  instead of writing huge, they can write big or massive.  Now your program will not be able to pick this condition and it will not come in spam.  So what you have to do is you have to come back and change the logic of your code."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 590.0,
+            "end": 605.0,
+            "text": " You will have to change the condition of that if to handle a new scenario.  But again, if the advertising companies get to know again,  then they can do some more experiments.  So in short, you have to come back and change the logic of your code again and again  to make sure that your program always works."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 605.0,
+            "end": 622.0,
+            "text": " This does not happen in machine learning.  In machine learning, since you are learning from data,  if there are changes in the data, then your logic also starts changing automatically.  And that is the beauty of machine learning that you have to write just one program,  just one algorithm and everything will be handled by that algorithm."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 622.0,
+            "end": 637.0,
+            "text": " One more scenario where machine learning is useful  in comparison to normal traditional software programming.  I will give you one example.  Something so difficult where you can't write cases because there will be so many cases  that you can't even think of."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 637.0,
+            "end": 651.0,
+            "text": " Like image classification.  Let's say you want to classify dogs.  Is there a dog in a picture or not?  Now there are thousands of breeds of dogs which look very different.  Some dogs look very big, some are very small."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 651.0,
+            "end": 673.0,
+            "text": " There is a lot of difference in colors, there is a lot of difference in ears.  Dogs are different in many ways in different breeds.  Now if you are told that you have to create a program  which can tell by looking at the image whether there is a dog or not.  Can you think how many cases you will have to write to incorporate each and every dog breed?"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 673.0,
+            "end": 686.0,
+            "text": " You cannot do so.  Here you have to adopt the same way in which we human beings learn to identify dogs.  What is that way?  We have been shown since childhood.  Our parents show us that see that is a dog."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 686.0,
+            "end": 692.0,
+            "text": " That is not a dog.  That is a cat.  Right.  So our mind keeps tagging things mentally.  Right."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 692.0,
+            "end": 703.0,
+            "text": " Keeps learning from data.  So this is also a scenario where you can't write programs using software development,  native software development.  You will have to use machine learning.  Okay."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 703.0,
+            "end": 711.0,
+            "text": " One more important use case of machine learning is data mining.  Okay.  So what is data mining?  I will tell you.  Sometimes, I mean, what is data analysis?"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 711.0,
+            "end": 722.0,
+            "text": " We will discuss that first.  So data analysis is a process where you find patterns or hidden information in the data.  Right.  By plotting graphs and all.  Right."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 722.0,
+            "end": 742.0,
+            "text": " That is data analysis.  But sometimes some information is very hidden which cannot be seen by just plotting graphs.  I will give you one scenario.  For example, by looking at the email, by reading the content of the email, I may not be able to find out  which keywords are there due to which an email becomes spam."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 742.0,
+            "end": 755.0,
+            "text": " So if I want to find out this thing, what will I do?  I will do data mining.  What do you do in data mining?  You create a prediction model by applying a machine learning algorithm on a data.  Okay."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 755.0,
+            "end": 763.0,
+            "text": " Like email spam classifier.  Right.  Now what can you do?  You can come back and see what patterns your machine learning model has picked.  Okay."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 763.0,
+            "end": 782.0,
+            "text": " Means a huge word is coming five times or more than that.  Or its probability of coming this much in the mail, then you are calling it spam.  If it is coming this much, then you are not calling it spam.  So after doing machine learning, the information you have, if you can get something important  through it about your data, that thing is known as data mining."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 782.0,
+            "end": 798.0,
+            "text": " So many times what happens is that you implement machine learning to do that kind of data analysis  to find the patterns that are very hidden.  And this thing is called data mining.  So again, machine learning is a very important thing to do data mining.  Okay."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 798.0,
+            "end": 813.0,
+            "text": " So in these two, three, four cases, I guess you are understanding why machine learning  is so important and why it has suddenly spread all over the world.  Okay.  So I had to share this with you.  Next we will discuss that what is the history of machine learning?"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 813.0,
+            "end": 830.0,
+            "text": " I mean, we should also know a little bit if we are going to start learning a new technology,  we should learn what is its history.  Okay.  So if you talk about history, I personally think that the history of machine learning  is very much like Nawazuddin Siddiqui."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 830.0,
+            "end": 843.0,
+            "text": " I hope you know Nawazuddin Siddiqui.  He is a great actor.  Right.  So just like Nawazuddin Siddiqui, machine learning had come into the industry long ago.  Like Nawazuddin Siddiqui is in the industry from a long time."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 843.0,
+            "end": 862.0,
+            "text": " I mean, I remember I saw him playing a very small role in Munna Bhai MBBS.  He was playing the role of a thief.  Just like that, machine learning has also been in the industry for the last 40-50 years.  But it has never been able to become a concrete, what is it called, important technology.  Until very recent."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 862.0,
+            "end": 878.0,
+            "text": " I mean, machine learning was able to become what it is today after 10.  Okay.  Just like Nawazuddin Siddiqui, who was very successful recently.  So if you talk about Nawazuddin Siddiqui, what can be the reason for his success?  That recently these OTT platforms came."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 878.0,
+            "end": 894.0,
+            "text": " Your audiences started preferring content-based cinema.  So a paradigm shift came.  Right.  Because of which Nawazuddin Siddiqui is now one of the premium actors in our country.  The same interesting things happened with machine learning."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 894.0,
+            "end": 910.0,
+            "text": " All the theory, all the maths, was there from a long time.  Researchers were working from a long time.  But machine learning was not that famous.  Because the problem was that machine learning needs data to do its work.  Which we discussed first."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 910.0,
+            "end": 933.0,
+            "text": " Unfortunately, at that time, gathering data and labelling it was quite tedious.  The second problem was hardware.  Even if you could get data, you did not have such hardware, such a machine,  which could run those algorithms on that data.  After 2010, the evolution of the internet, the evolution of the smartphone,"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 933.0,
+            "end": 944.0,
+            "text": " both these problems were solved.  We are generating data very fast.  You can see your own life.  From waking up in the morning to before going to bed in the evening,  you are generating a lot of data alone."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 944.0,
+            "end": 962.0,
+            "text": " 4 billion people like you use the internet on earth.  Imagine how much data is being generated daily.  In fact, from the beginning, since the time human beings came to earth,  till 2015, the digital data that we created,  we created the same data in 2016, within one year."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 962.0,
+            "end": 977.0,
+            "text": " That is the speed at which we are generating data.  So, this huge amount of data is actually aiding the growth of machine learning.  Second thing, hardware.  If you talk about today's date,  today you have 12 GB of RAM in your phone, in your pocket."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 977.0,
+            "end": 992.0,
+            "text": " You have GPUs in your pocket,  which the previous research scientists could not get.  At that time, even 128 MB RAM was a big deal.  But today, we have got good hardware,  and good algorithms, and good data,"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 992.0,
+            "end": 1005.0,
+            "text": " because of which machine learning is enjoying its success.  And to be honest, this is not going to stop now.  This curve will go up and up.  And that is why there are a lot of jobs at this point.  If you talk about jobs,"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 1005.0,
+            "end": 1018.0,
+            "text": " so at this point, when people see that there are so many jobs,  and getting such a good salary,  so I also want to do a little discussion that,  what do you think?  Do you think the success that is there now,"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 1018.0,
+            "end": 1027.0,
+            "text": " the speed at which machine learning is increasing,  the kind of salaries that are being given in the industry,  will such salaries always be given?  The answer is no.  This is pure economics, guys."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 1027.0,
+            "end": 1038.0,
+            "text": " When Java came in the New Market,  very few people knew Java.  But companies needed Java,  because the competition of other companies,  they were implementing Java."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 1038.0,
+            "end": 1052.0,
+            "text": " So as a company, I also needed Java in my software.  So for that, I had to hire people.  And when I am hiring in the market,  then I am realizing that there is not much talent in the market.  So for the available talent,"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 1052.0,
+            "end": 1063.0,
+            "text": " a lot of companies are fighting.  So obviously, the salary of that talent,  that resource, that human being increased.  Simple economics.  But now, the same thing is happening in machine learning, by the way."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 1063.0,
+            "end": 1074.0,
+            "text": " That now, machine learning is not being taught in colleges.  And still, a lot of engineers do not know machine learning.  Which is changing slowly.  Now what is happening because of this is that,  every time companies,"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 1074.0,
+            "end": 1084.0,
+            "text": " they go to a college,  they find only 5% or 10% students,  they know machine learning.  And for that, they have to fight.  So the salary increases."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 1084.0,
+            "end": 1094.0,
+            "text": " But what will happen slowly is that,  by increasing salaries,  a kind of,  overall impact is being created.  That it is a very powerful technology."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 1094.0,
+            "end": 1102.0,
+            "text": " It has a lot of money.  And a lot of people are writing about it.  Talking about it.  Because of which, what is happening is that,  a buzz is being created."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 1102.0,
+            "end": 1112.0,
+            "text": " And because of that buzz,  a lot of people are starting to study machine learning.  And when a lot of people are starting to study machine learning,  then over the years,  in the next 5-10 years, what will happen is that,"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 1112.0,
+            "end": 1124.0,
+            "text": " everyone will start knowing machine learning.  At least a lot of the population will start knowing machine learning.  Like today, in the case of Java.  And once a lot of people will start knowing machine learning,  those salaries will be normalized."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 1124.0,
+            "end": 1135.0,
+            "text": " Because now companies will have an option,  if they don't want to hire this,  then they have to hire someone else.  And that is why they won't pay that much of salary,  which they are currently giving to graduates,"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 1135.0,
+            "end": 1146.0,
+            "text": " or you know, experienced candidates.  So, the good part is that,  we are learning machine learning at a time,  which we are learning at the time of rising.  Any technology graph is like this."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 1146.0,
+            "end": 1152.0,
+            "text": " Means, it goes up first, then comes down.  The good part is that,  at this point,  the people who are learning machine learning,  and working in it,"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 1152.0,
+            "end": 1163.0,
+            "text": " we are on the rising curve.  And now is the time, I feel.  And if we can learn properly now,  then we will enjoy the same success,  that machine learning is enjoying currently."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 1163.0,
+            "end": 1172.0,
+            "text": " So, yeah, I know it's a big video.  But yeah, this was the introduction,  that I wanted to take,  share with you.  In the next video,"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 1172.0,
+            "end": 1185.0,
+            "text": " we will cover one more important topic,  which beginners have a lot of doubt about.  What is the difference between AI, ML and TL,  deep learning.  We will cover that next day,"
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 1185.0,
+            "end": 1192.0,
+            "text": " which is tomorrow, actually Monday.  Okay.  So, yeah guys,  that's it for the video.  I hope you liked it."
+        },
+        {
+            "number": "1",
+            "title": "What is Machine Learning",
+            "start": 1192.0,
+            "end": 1199.0,
+            "text": " If you are planning to follow this entire series,  100 Days of ML,  please consider subscribing.  Thanks for watching."
+        }
+    ],
+    "text": " Hey guys, welcome to my YouTube channel. In this video, I am going to make an announcement that I am going to create a new playlist for my YouTube channel. Okay, and I am going to call that playlist 100 days of machine learning. Okay, so you might be thinking, yes, it sounds a bit interesting, but what is it? So, here's the thing, in the last few days from your side, many people have messaged me over WhatsApp and YouTube videos, even leaving comments that they were not able to find an end-to-end machine learning playlist on my channel. Okay, and that is true actually. If you go to my channel, you will find videos related to machine learning algorithms. I have made videos on machine learning algorithms, but a complete end-to-end playlist is not really on my channel. Okay, so I thought that why not create an end-to-end machine learning playlist. Okay, so that's the plan. In the next 100 days, I have planned that every day I will shoot and upload one video and I have created a proper curriculum which based on my experience, my knowledge I think will be more than sufficient to teach you intermediate level machine learning. Advance, to be honest, depends on you, but if you are a beginner or a little ahead of a beginner, then if you follow these 100 days, these videos, I hope you will learn machine learning at a good level. Okay, now comes the question that what will be the topics in this playlist that we will cover. Okay, so I will tell you something about myself. When I started machine learning, my entire focus was on learning machine learning algorithms. Right, but gradually I realized, as I started learning, I read all the algorithms one by one, made some projects, then I realized that actually in machine learning you have to learn two things. You have to learn algorithms, you should know about algorithms, but at the same time you should know the entire flow of how to do a machine learning project end to end. This is called machine learning life cycle, product life cycle and to be honest, beginners especially they don't focus much on this thing. Beginners think that if you just know the algorithms of machine learning, then everything is fine, but it is not like that. So what I have planned is that in 100 days, I will start with the basics of machine learning and I will cover the entire flow of machine learning. So if you want to do a machine learning project, then whatever possible problems you can face, on everything, on every topic, I am going to shoot one video and to be honest, in 100 days, we are covering 100 topics. I don't think anything will be left. Okay, so mind you, we are not covering any algorithms here. We are not going to cover any of the algorithms. There is a separate playlist on my channel for algorithms already. So if you ever want to learn about any algorithm, then you can go to the playlist of that particular algorithm and watch the videos. But in this playlist, the 100 days of machine learning playlist will be there. Here we will learn techniques, here we will learn flow, here we will learn how to deploy things, here we will learn how to perform imputation, how to do data pre-processing, how to do analysis, how to do model selection, how to do feature selection. These are very important things, what is bias, variance, trade-off. These are very fine and important things that can make a machine learning engineer better than another machine learning engineer. We are going to cover those things here. So I am working on the curriculum, to be honest, it is not complete yet. I will upload that curriculum as well. In fact, if you have a feedback, that you should cover this topic as well, you can share that with me. I will cover that as well. But I am thinking that in 100 days I have to create a resource which is very meaningful for you, for your machine learning journey. Now the third question you can ask is for whom will this playlist be for? For whom is it targeted? So to be honest, if you are a beginner, then this is definitely for you. And even if you know intermediate machine learning, even then it could be a great resource for you because you can come here and flip it and see it as a resource. You can see it as a resource, whatever you are missing or you want to learn something new or you already know something, you want to convert it into a concrete understanding. So this playlist will help you a lot for such things. So in short, all the people on my channel, students, professionals, I think this is going to help everyone a lot. And I will try to be very honest while making these videos. I will try to put all the effort that I can put. So yeah, this is the announcement that I was planning to make. Now I am not going to waste any time. I am going to start today only. Today we are going to cover the first topic. What is machine learning? Okay, I know many people already know, but still I want to start from scratch. So let's cover this topic. What is machine learning? So let's discuss what is machine learning? We will start with a formal definition. According to definition, machine learning is a field of computer science that uses statistical techniques to give computer systems the ability to learn with data without being explicitly programmed. So if you talk in simpler words, machine learning is all about learning from data. So there is a term in this definition called explicit programming. So what is explicit programming? Where you write a code for every scenario. To handle that scenario, you write a code. But in machine learning, you don't do that. What you do is you have got some data, you have got an algorithm. And you tell that algorithm to rotate on that data and draw patterns between input and output. And then as soon as you know those patterns, we give that algorithm new input data and it gives us the output. So if you see this float diagram, here you can see if you go above conventional programming, then what you do there is you write a program whose logic you are creating. And then you give some input to that program and you get your output. But in machine learning, things are different. What you do is you provide some data. In that data, you are giving input and output. But you have not written any program or any logic. That logic is automatically generated from your machine learning algorithm. So the good part is you don't have to write code for each and every condition case. That automatically machine learning algorithm handles it. Like I will give you one example. Let's say you have written a program to add two numbers. So whenever you will give two numbers in that program, it will give you addition as in sum. But in machine learning, what you do is you provide data. You will give an excel file where you are giving different numbers and their sum in rows. Now as soon as machine learning algorithm will train on that data, it will realize that the pattern is addition. So in future, if you give two numbers or four numbers or ten numbers, your machine learning algorithm knows that it has to add it. It will add it all and give it to you. Whereas in a program that you have written which can add two numbers, if you give three numbers or four numbers or more than that, that program will not work because it is explicitly coded to perform sum of two numbers. And that is the main difference. I hope you are understanding from this whole example that why machine learning has become so powerful in the industry today. Now that we know what machine learning is, let's also discuss when machine learning is useful. Ok, so now let's discuss in which scenarios machine learning can be used and it is more useful than native normal software development. So I will provide you three scenarios and to be honest there are more scenarios than this. But these three scenarios are the most important to me. First scenario is that you cannot do some things by writing a program. You cannot write cases for everything. Machine learning will help you in such scenarios. I will give you one scenario. Let's say you are trying to build an email spam classifier which can tell a given email whether it is spam or not. Now if someone tells you as a software developer that you have to write a program which can classify an email into spam or not spam, then what will you do? You will pick up a lot of emails and obviously you will have information whether that email is spam or not. And you will try to create patterns there. If more than three times the word discount is being used or the word sale is being used or the word awesome is being used or there are a lot of pictures, then you will create a long list of if-else statements for each condition and that will be your program to identify whether that particular incoming email is spam or not. But let's say you wrote in your program that if more than three times the word huge is being used, then you will label that email to be spam. Now somehow the advertising companies got to know that your email client, like Gmail, has written a code there that if you write huge more than three times, then it automatically goes into spam. So what advertising companies can do is, instead of writing huge, they can write big or massive. Now your program will not be able to pick this condition and it will not come in spam. So what you have to do is you have to come back and change the logic of your code. You will have to change the condition of that if to handle a new scenario. But again, if the advertising companies get to know again, then they can do some more experiments. So in short, you have to come back and change the logic of your code again and again to make sure that your program always works. This does not happen in machine learning. In machine learning, since you are learning from data, if there are changes in the data, then your logic also starts changing automatically. And that is the beauty of machine learning that you have to write just one program, just one algorithm and everything will be handled by that algorithm. One more scenario where machine learning is useful in comparison to normal traditional software programming. I will give you one example. Something so difficult where you can't write cases because there will be so many cases that you can't even think of. Like image classification. Let's say you want to classify dogs. Is there a dog in a picture or not? Now there are thousands of breeds of dogs which look very different. Some dogs look very big, some are very small. There is a lot of difference in colors, there is a lot of difference in ears. Dogs are different in many ways in different breeds. Now if you are told that you have to create a program which can tell by looking at the image whether there is a dog or not. Can you think how many cases you will have to write to incorporate each and every dog breed? You cannot do so. Here you have to adopt the same way in which we human beings learn to identify dogs. What is that way? We have been shown since childhood. Our parents show us that see that is a dog. That is not a dog. That is a cat. Right. So our mind keeps tagging things mentally. Right. Keeps learning from data. So this is also a scenario where you can't write programs using software development, native software development. You will have to use machine learning. Okay. One more important use case of machine learning is data mining. Okay. So what is data mining? I will tell you. Sometimes, I mean, what is data analysis? We will discuss that first. So data analysis is a process where you find patterns or hidden information in the data. Right. By plotting graphs and all. Right. That is data analysis. But sometimes some information is very hidden which cannot be seen by just plotting graphs. I will give you one scenario. For example, by looking at the email, by reading the content of the email, I may not be able to find out which keywords are there due to which an email becomes spam. So if I want to find out this thing, what will I do? I will do data mining. What do you do in data mining? You create a prediction model by applying a machine learning algorithm on a data. Okay. Like email spam classifier. Right. Now what can you do? You can come back and see what patterns your machine learning model has picked. Okay. Means a huge word is coming five times or more than that. Or its probability of coming this much in the mail, then you are calling it spam. If it is coming this much, then you are not calling it spam. So after doing machine learning, the information you have, if you can get something important through it about your data, that thing is known as data mining. So many times what happens is that you implement machine learning to do that kind of data analysis to find the patterns that are very hidden. And this thing is called data mining. So again, machine learning is a very important thing to do data mining. Okay. So in these two, three, four cases, I guess you are understanding why machine learning is so important and why it has suddenly spread all over the world. Okay. So I had to share this with you. Next we will discuss that what is the history of machine learning? I mean, we should also know a little bit if we are going to start learning a new technology, we should learn what is its history. Okay. So if you talk about history, I personally think that the history of machine learning is very much like Nawazuddin Siddiqui. I hope you know Nawazuddin Siddiqui. He is a great actor. Right. So just like Nawazuddin Siddiqui, machine learning had come into the industry long ago. Like Nawazuddin Siddiqui is in the industry from a long time. I mean, I remember I saw him playing a very small role in Munna Bhai MBBS. He was playing the role of a thief. Just like that, machine learning has also been in the industry for the last 40-50 years. But it has never been able to become a concrete, what is it called, important technology. Until very recent. I mean, machine learning was able to become what it is today after 10. Okay. Just like Nawazuddin Siddiqui, who was very successful recently. So if you talk about Nawazuddin Siddiqui, what can be the reason for his success? That recently these OTT platforms came. Your audiences started preferring content-based cinema. So a paradigm shift came. Right. Because of which Nawazuddin Siddiqui is now one of the premium actors in our country. The same interesting things happened with machine learning. All the theory, all the maths, was there from a long time. Researchers were working from a long time. But machine learning was not that famous. Because the problem was that machine learning needs data to do its work. Which we discussed first. Unfortunately, at that time, gathering data and labelling it was quite tedious. The second problem was hardware. Even if you could get data, you did not have such hardware, such a machine, which could run those algorithms on that data. After 2010, the evolution of the internet, the evolution of the smartphone, both these problems were solved. We are generating data very fast. You can see your own life. From waking up in the morning to before going to bed in the evening, you are generating a lot of data alone. 4 billion people like you use the internet on earth. Imagine how much data is being generated daily. In fact, from the beginning, since the time human beings came to earth, till 2015, the digital data that we created, we created the same data in 2016, within one year. That is the speed at which we are generating data. So, this huge amount of data is actually aiding the growth of machine learning. Second thing, hardware. If you talk about today's date, today you have 12 GB of RAM in your phone, in your pocket. You have GPUs in your pocket, which the previous research scientists could not get. At that time, even 128 MB RAM was a big deal. But today, we have got good hardware, and good algorithms, and good data, because of which machine learning is enjoying its success. And to be honest, this is not going to stop now. This curve will go up and up. And that is why there are a lot of jobs at this point. If you talk about jobs, so at this point, when people see that there are so many jobs, and getting such a good salary, so I also want to do a little discussion that, what do you think? Do you think the success that is there now, the speed at which machine learning is increasing, the kind of salaries that are being given in the industry, will such salaries always be given? The answer is no. This is pure economics, guys. When Java came in the New Market, very few people knew Java. But companies needed Java, because the competition of other companies, they were implementing Java. So as a company, I also needed Java in my software. So for that, I had to hire people. And when I am hiring in the market, then I am realizing that there is not much talent in the market. So for the available talent, a lot of companies are fighting. So obviously, the salary of that talent, that resource, that human being increased. Simple economics. But now, the same thing is happening in machine learning, by the way. That now, machine learning is not being taught in colleges. And still, a lot of engineers do not know machine learning. Which is changing slowly. Now what is happening because of this is that, every time companies, they go to a college, they find only 5% or 10% students, they know machine learning. And for that, they have to fight. So the salary increases. But what will happen slowly is that, by increasing salaries, a kind of, overall impact is being created. That it is a very powerful technology. It has a lot of money. And a lot of people are writing about it. Talking about it. Because of which, what is happening is that, a buzz is being created. And because of that buzz, a lot of people are starting to study machine learning. And when a lot of people are starting to study machine learning, then over the years, in the next 5-10 years, what will happen is that, everyone will start knowing machine learning. At least a lot of the population will start knowing machine learning. Like today, in the case of Java. And once a lot of people will start knowing machine learning, those salaries will be normalized. Because now companies will have an option, if they don't want to hire this, then they have to hire someone else. And that is why they won't pay that much of salary, which they are currently giving to graduates, or you know, experienced candidates. So, the good part is that, we are learning machine learning at a time, which we are learning at the time of rising. Any technology graph is like this. Means, it goes up first, then comes down. The good part is that, at this point, the people who are learning machine learning, and working in it, we are on the rising curve. And now is the time, I feel. And if we can learn properly now, then we will enjoy the same success, that machine learning is enjoying currently. So, yeah, I know it's a big video. But yeah, this was the introduction, that I wanted to take, share with you. In the next video, we will cover one more important topic, which beginners have a lot of doubt about. What is the difference between AI, ML and TL, deep learning. We will cover that next day, which is tomorrow, actually Monday. Okay. So, yeah guys, that's it for the video. I hope you liked it. If you are planning to follow this entire series, 100 Days of ML, please consider subscribing. Thanks for watching."
+}

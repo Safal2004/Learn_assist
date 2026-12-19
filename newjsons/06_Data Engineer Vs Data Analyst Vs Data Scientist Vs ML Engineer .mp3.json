@@ -1,0 +1,1041 @@
+{
+    "chunks": [
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 0.0,
+            "end": 30.5,
+            "text": " Hello guys, welcome to my YouTube channel. This is 100 days of machine learning and today is day 10.  And today we are going to study what are the various job roles that are available in the field of data science and machine learning.  So as a beginner when I was searching for jobs in this field, things were very confusing.  In fact, this will be the same problem for you too.  If you too go to search for jobs after studying a lot in this field, then you will be thoroughly confused."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 30.5,
+            "end": 55.5,
+            "text": " Because there are many different job profiles here.  So I am shooting today's video so that you should have an idea about what are the different job profiles in this field.  So I will first show you what are the various job profiles.  I will share my screen.  So there is this website, it's called AngelList."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 55.5,
+            "end": 81.5,
+            "text": " It's a very famous website. Many startups put their jobs here.  So I would recommend that after watching this video, you should explore this website.  So if you go to any job search engine, like this job search engine.  If you search here, machine learning engineer, then you will see some jobs.  Like you can see here, machine learning engineer job, salary of 12-18 lakhs."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 81.5,
+            "end": 102.5,
+            "text": " Machine learning engineer, salary of 7-11 lakhs.  And there are some 200 companies here, which are startups and are hiring machine learning engineers.  But the problem is that you will also see one more job profile.  And it is called data scientist.  Now this data scientist is a different job profile."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 102.5,
+            "end": 117.5,
+            "text": " Means it is in the same domain but the work is a little different.  So companies hire data scientists also.  Like this data scientist is 7-11 lakhs package.  Data scientist salary is 60-80 lakhs.  And you will see, you will get many data scientist roles."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 117.5,
+            "end": 136.5,
+            "text": " Then there is one more job role, which we call data analyst.  Data analyst.  And these are all job profiles of data analysts.  These are different companies, which are hiring data analysts.  Now, one more comes at the end, data engineer."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 136.5,
+            "end": 154.5,
+            "text": " This is data engineer.  This is different from other three.  This is data engineer's job profile.  So when I was a beginner and I was looking for jobs,  I got confused whether I want to become a machine learning engineer or data scientist or data engineer or data analyst."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 154.5,
+            "end": 170.5,
+            "text": " So today's video will resolve your doubt.  Which job profile you should go for.  I will tell you what is the need of every job profile.  What are the responsibilities, I will tell you that.  And what kind of skill set is required, I will tell you that."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 170.5,
+            "end": 187.5,
+            "text": " Along with that, I will also tell you how to get salaries.  You can see the salaries yourself.  I will also link a blog post in the description of this video.  In which I have told in a little more detail that what happens in all these job roles.  So after watching this video, you can also read that blog once."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 187.5,
+            "end": 201.5,
+            "text": " So let's start our discussion.  So we will start our discussion with the fact that there are four different job profiles.  Data analyst, data engineer, data scientist and ML engineer.  Which is on your screen.  Now the first question is why do we need four profiles?"
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 201.5,
+            "end": 221.5,
+            "text": " The answer to this question is hidden in our last video.  Where we discussed the machine learning development life cycle.  If you want to make a machine learning software or a machine learning based software.  Then you have to go through a process to make that software.  So if you remember that, we discussed there that what do you do first?"
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 221.5,
+            "end": 241.5,
+            "text": " You plan first.  Right, after that you bring the data.  Right, after that you do processing in it.  After that you do EDA.  After that you do modeling, means you train the algorithm."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 241.5,
+            "end": 269.5,
+            "text": " After that you evaluate it.  After that you deploy it.  And lastly you optimize it.  This whole series of steps is important if you are making a machine learning product.  So these job roles actually came out of this process."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 269.5,
+            "end": 283.5,
+            "text": " One person cannot do all the work.  That is the funda.  Especially if you are working in a very big company.  You cannot leave such a big process on one person.  That is why for different stages of this process, different job roles have been defined."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 283.5,
+            "end": 299.5,
+            "text": " And we are going to see these four job roles today.  So this data analyst, data engineer, data scientist, machine learning engineer.  These four people will solve a puzzle in this whole process.  So we will start with the first guy.  Who comes first in this process."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 299.5,
+            "end": 316.5,
+            "text": " Which we call data engineer.  So data engineer is actually the person whose work is...  In fact I will load up the slide.  Data engineer is the person whose work is to bring the data and give it on the table.  So that the people in front can use that data."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 316.5,
+            "end": 335.5,
+            "text": " Data is not that easily available.  At least when we do a project, we use a CSV file.  This is not the case in big companies.  In big companies, there is a concept called OLTP and OLAP.  OLTP is full form of online transaction processing."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 335.5,
+            "end": 352.5,
+            "text": " Basically the database of your website.  Let's take the example of Flipkart.  Now Flipkart has a database of a website.  Which is being used to run its app and website.  Now your Flipkart analytics team or data science team."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 352.5,
+            "end": 365.5,
+            "text": " They will not directly enter that database and do any work.  Because it is a running database.  Users are interacting with it.  You cannot directly do the analysis work there.  So what you have to do is."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 365.5,
+            "end": 381.5,
+            "text": " You have to make another thing from that OLTP database.  Which is called OLAP.  OLAP is full form of online analytical processing.  So the work of your data engineer is.  That actual running website database."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 381.5,
+            "end": 395.5,
+            "text": " Which we are calling OLTP.  Creating OLAP from that.  So that your analytics team can work on that data.  The whole idea is that you don't want to expose your analytics team directly on the database.  Because that is a running thing."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 395.5,
+            "end": 410.5,
+            "text": " There should be no problem in that.  So you can call OLTP as a database in simple terms.  And you can call OLAP as a data warehouse in simpler terms.  Maybe you have heard the name.  So the most important work of our data engineer."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 410.5,
+            "end": 420.5,
+            "text": " There are many other important works.  But the most important work is.  To make a data warehouse from a database.  Now this is not an easy work.  This is a very specialized work."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 420.5,
+            "end": 432.5,
+            "text": " And you should have a lot of software knowledge in this.  You should have knowledge of databases.  Then you can do this work.  Let's see some more job roles.  So sometimes your data source is coming from multiple places."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 432.5,
+            "end": 445.5,
+            "text": " From your company's database.  From some other API.  By scraping data from a third party website.  So your job is as a data engineer.  That you bring data from different sources."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 445.5,
+            "end": 459.5,
+            "text": " And give it to your analytics team in the right format.  Second job is.  Move store the data in optimal servers warehouses.  Which I just discussed.  Build data pipelines, APIs for easy access of data."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 459.5,
+            "end": 469.5,
+            "text": " So once you make this OLAP.  After that you create pipelines.  What does pipelines mean?  It can be anything.  It can be APIs."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 469.5,
+            "end": 482.5,
+            "text": " On which your analytics team will hit and get the data.  So how to talk to the data warehouse.  You will create these pipelines.  If you are the data engineer.  And finally handle the database and data warehouses."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 482.5,
+            "end": 493.5,
+            "text": " Their periodic maintenance.  If something is going wrong, then handle it.  Keep checking these pipelines all the time.  If there is any break.  And these APIs work properly all the time."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 493.5,
+            "end": 502.5,
+            "text": " Keep checking all this.  This is the work of a data engineer.  Now to be honest.  This is a very important job role.  According to the industry."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 502.5,
+            "end": 512.5,
+            "text": " Especially if you are working in a big organization.  Where the data is at scale.  There is a lot of data.  The work of a data engineer is very important there.  Because keeping the data properly."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 512.5,
+            "end": 521.5,
+            "text": " Because data is gold guys.  Data is gold.  Being able to handle that data properly.  The work of the person whose work becomes very important.  And that's why you know."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 521.5,
+            "end": 528.5,
+            "text": " Data engineers get full salaries today.  If you go to that website.  Which I just showed you.  AngelList.  And if you go there and check."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 528.5,
+            "end": 537.5,
+            "text": " What are the salaries?  So you would find.  Data engineers get a lot of salary.  And one reason for this is also.  The skills you need for data engineering."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 537.5,
+            "end": 546.5,
+            "text": " It is not taught so easily.  Or it is not so easily found in people.  Basically, data engineers are less.  And this job role is very important.  So whoever is there."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 546.5,
+            "end": 552.5,
+            "text": " They get a good salary.  Okay.  If you ask what skills are needed.  To become a data engineer.  So these are the skills."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 552.5,
+            "end": 560.5,
+            "text": " This guy is such a person.  Who should know software well.  This guy is a proper software developer.  Who has full knowledge of backend or databases.  And server."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 560.5,
+            "end": 569.5,
+            "text": " Okay.  So the first thing that you need.  In order to become a great data engineer.  You should have a strong grasp.  Of algorithms and data structures."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 569.5,
+            "end": 578.5,
+            "text": " Because you are handling things at scale.  You should have knowledge of data structures and algorithms.  Okay.  Second.  You should also learn some programming languages."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 578.5,
+            "end": 584.5,
+            "text": " Okay.  Java, R, Python, Scala.  You can use any of these.  More than one.  Very good."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 584.5,
+            "end": 591.5,
+            "text": " Advanced DBMS.  You should have a flavor of different databases.  Both SQL.  No SQL.  Okay."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 591.5,
+            "end": 599.5,
+            "text": " Next.  Big data tools.  Obviously, if you are working in a big company.  Then you are going to work with big data.  And the way to handle big data is completely different."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 599.5,
+            "end": 606.5,
+            "text": " You need big data tools.  Okay.  Like Apache, Spark, Hadoop.  Kafka or Hive.  Okay."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 606.5,
+            "end": 613.5,
+            "text": " Next is you should also have.  Good experience with cloud platforms.  Like AWS and GCP.  Google Cloud Platform or Azure.  Okay."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 613.5,
+            "end": 623.5,
+            "text": " You should also work with distributed systems.  And you should have good knowledge of system design.  Okay.  And lastly, you should know how to build data pipelines.  Okay."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 623.5,
+            "end": 631.5,
+            "text": " You have to use some software tools here.  Apache Airflow and some other tools.  Which are very famous.  You have to learn all this.  This thing is difficult guys."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 631.5,
+            "end": 643.5,
+            "text": " I would say this.  I have done a lot of work in this domain.  The part of data engineering seems the most difficult to me.  Because this is hardcore software.  I mean, only a software guy can do it well."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 643.5,
+            "end": 652.5,
+            "text": " And you have to handle things at scale.  It is a very difficult job.  So this thing is something.  This is something in which you enter when you are very passionate.  Software later."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 652.5,
+            "end": 660.5,
+            "text": " This is the field inside data.  But data is not related to science.  Okay.  So anyways.  Let's move on to the second guy."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 660.5,
+            "end": 670.5,
+            "text": " Which is data analyst.  Now if you remember.  The life cycle of data science.  Machine learning development life cycle.  In that stage 1 was gathering data."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 670.5,
+            "end": 677.5,
+            "text": " Who is doing it?  Data engineer.  Now when the data comes to you.  So now what do you have to do first?  On that data."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 677.5,
+            "end": 686.5,
+            "text": " Analysis has to be done.  Data has to be cleaned.  And then you have to.  You know, make reports.  Whatever you have learned."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 686.5,
+            "end": 696.5,
+            "text": " Whatever you have got in your data analysis process.  It has to be told to people.  So that people learn from it.  To be able to make future models.  So the whole idea of data analyst is."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 696.5,
+            "end": 702.5,
+            "text": " That his work is whatever is happening in the past.  In data.  Summarize it.  Tell its story.  Okay."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 702.5,
+            "end": 711.5,
+            "text": " Means you have a company's one year data.  You have to tell.  Why did a particular product fail?  Right.  Or why did our profit decrease last year?"
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 711.5,
+            "end": 718.5,
+            "text": " You get the answer to such things.  From the data.  Okay.  So data analyst is understood by name.  Its core work is."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 718.5,
+            "end": 726.5,
+            "text": " Run analysis on data.  And tell people.  Okay.  So if you talk about responsibilities.  So first of all comes."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 726.5,
+            "end": 734.5,
+            "text": " Cleaning and organizing raw data.  I have always told you.  That whenever data will come to you.  It will not come in the right format.  There will be some garbage in it."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 734.5,
+            "end": 743.5,
+            "text": " Cleaning it is the first thing.  Second.  Analyzing data to derive insights.  To remove the hidden story inside the data.  Creating data visualization."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 743.5,
+            "end": 750.5,
+            "text": " This is a very important part.  See.  Data analyst whatever happens.  One of its work is also that.  He goes to senior management."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 750.5,
+            "end": 760.5,
+            "text": " And gives reports.  That let's say why that product failed.  So you have to tell its story.  So you won't run codes there.  Because that guy is a CEO."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 760.5,
+            "end": 768.5,
+            "text": " He doesn't know codes.  He is from management background.  So you have to use graphs.  To tell your story correctly.  By the way one more thing."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 768.5,
+            "end": 776.5,
+            "text": " There is another job role with data analyst.  It is called business analyst.  Same kind of job role.  Both work is the same.  To tell people by removing the story of data."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 776.5,
+            "end": 784.5,
+            "text": " Data analyst is a little engineering based role.  And business analyst is a little management based role.  Means you will enter by doing engineering.  You will become a data analyst.  You will enter MBA."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 784.5,
+            "end": 790.5,
+            "text": " You will become a business analyst.  Core idea is same.  Tools are a little different.  Here you use more python.  You write more codes."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 790.5,
+            "end": 798.5,
+            "text": " There you use some different tools.  Tableau type or.  There are some other tools.  There is a tool called Microsoft BI.  You use that."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 798.5,
+            "end": 806.5,
+            "text": " Okay.  Next is.  You produce and maintain reports.  Make slides etc.  And present in the meeting in front of people."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 806.5,
+            "end": 814.5,
+            "text": " Just ignore what is happening with this.  Video I don't know.  I don't know if you are seeing this or not.  But I was seeing a lot of fluctuation on my screen.  So please ignore that."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 814.5,
+            "end": 822.5,
+            "text": " Okay.  Next is collaborating with team colleagues.  Based on inside skin.  So the people who are the analyst.  Data analysts are the people who are with the other teams."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 822.5,
+            "end": 828.5,
+            "text": " They also talk.  They do meetings.  So that they can explain.  What is going on.  Means what happened in the past."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 828.5,
+            "end": 835.5,
+            "text": " Okay.  Next is optimizing data collection procedures.  Basically the whole thing.  Optimize it a little.  Fast."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 835.5,
+            "end": 843.5,
+            "text": " Okay.  What skills do you need?  You need a good understanding of statistics.  If you want to make a story of data.  So for that, statistics should come very well."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 843.5,
+            "end": 851.5,
+            "text": " Okay.  Next is.  Programming languages.  You should understand or know Python.  Or then R."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 851.5,
+            "end": 860.5,
+            "text": " Okay.  Creative and analytical thinking.  This is like a very important thing.  You have to show analytical thinking.  Analytical thinking means."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 860.5,
+            "end": 867.5,
+            "text": " Common sense.  Okay.  In simple terms.  Whenever you see data.  Using your common sense."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 867.5,
+            "end": 876.5,
+            "text": " You have to get the summary out of it.  So it's very important.  Business acumen.  Basically you should have an understanding of your business.  If you are in the medical domain."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 876.5,
+            "end": 884.5,
+            "text": " So you should have an understanding of the medical domain.  If you are in the banking domain.  How do banking systems work?  You should have an understanding of it.  If you are in the sports domain."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 884.5,
+            "end": 892.5,
+            "text": " Then you should have an understanding of sports.  Only then you will be able to do analysis very well.  Because think about it.  You are a data analyst of a cricket website.  And you don't even know cricket."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 892.5,
+            "end": 899.5,
+            "text": " So you can't do analysis.  What do you know?  What is the average?  I hope you are understanding this.  You should also have strong communication skills."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 899.5,
+            "end": 908.5,
+            "text": " It is valid.  Because you are communicating with so many people.  You are giving a presentation to the CEO.  You are talking to the team in front of you.  We will proceed to the next point."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 908.5,
+            "end": 918.5,
+            "text": " Next point is you should also have a good understanding of data mining.  Cleaning and munging.  We have read.  You should know data visualization.  There are different libraries for it."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 918.5,
+            "end": 927.5,
+            "text": " Data storytelling.  This is a very useful thing.  And this is actually.  This is something which is.  Like an art."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 927.5,
+            "end": 935.5,
+            "text": " I have not seen all the people.  Many people do not have this talent.  Some people have this talent.  Data storytelling.  Like when I tell students to give a presentation."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 935.5,
+            "end": 945.5,
+            "text": " By doing analysis on some data.  Some people give a very poor presentation.  And give a boring presentation.  When I tell some students to give a presentation.  They make a story of that data."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 945.5,
+            "end": 956.5,
+            "text": " So that presentation becomes very interesting.  So it has been said that if you are going to become a data analyst.  So you should know data storytelling.  You should know the art of storytelling.  And you should know how to use data to tell a story."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 956.5,
+            "end": 966.5,
+            "text": " So those data analysts are very successful in their career.  So you should try to develop this art.  Speaking in front of camera.  By making a story.  By making it a little interesting."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 966.5,
+            "end": 975.5,
+            "text": " Next is you should know SQL.  Because sometimes you work with databases.  And lastly.  If you happen to become a business analyst.  Then you should know Excel very well."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 975.5,
+            "end": 986.5,
+            "text": " Data analyst does not need Excel so much.  Business analyst needs it a lot.  So this is our data analyst.  Now let's move on to the third guy.  Data scientist."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 986.5,
+            "end": 996.5,
+            "text": " If you want to know about a data scientist in one line.  What is that person?  Then you will not get a better line than this.  A data scientist is someone.  Who is better at statistics."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 996.5,
+            "end": 1007.5,
+            "text": " Than any software engineer.  And better at software engineering.  Than any statistician.  This is the best description.  Of a data scientist."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1007.5,
+            "end": 1016.5,
+            "text": " Data scientist.  Basically he is the one.  Who you can call.  He is the full stack guy.  The one who knows everything."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1016.5,
+            "end": 1024.5,
+            "text": " So if you are working in any startup.  Then it is possible that there is no data engineer.  Then who can do his work?  Data scientist.  There is no data analyst."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1024.5,
+            "end": 1033.5,
+            "text": " Who can do his work?  Data scientist.  So data scientist is the one.  Who.  The whole workflow."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1033.5,
+            "end": 1042.5,
+            "text": " Machine learning, development, life cycle.  He can do everything.  Although it should not be done.  The main difference between.  Data scientist and data analyst."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1042.5,
+            "end": 1052.5,
+            "text": " Data engineering is a different field.  But the most important difference.  Between data scientist and data analyst.  Is that.  Data analyst looks at the past."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1052.5,
+            "end": 1062.5,
+            "text": " What happened?  Why did it happen?  What was the reason?  Whereas data scientist.  Is to understand the data."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1062.5,
+            "end": 1072.5,
+            "text": " And make something for the future.  Like I want to increase my sales.  So what is the way?  I put a recommendation engine.  So he is going to make a recommendation engine."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1072.5,
+            "end": 1082.5,
+            "text": " I want to give Uber.  To the customers.  So how can we do it?  We can take them to the destination.  How will that happen?"
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1082.5,
+            "end": 1092.5,
+            "text": " If you can reach point A to point B.  As soon as possible.  So you can optimize that route.  This is what a data scientist does.  Data scientist is someone."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1092.5,
+            "end": 1102.5,
+            "text": " Who does predictive modeling.  And data analyst.  Is a summary of the data.  So you.  What you are reading."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1102.5,
+            "end": 1112.5,
+            "text": " Machine learning.  Your end goal should be to become a data scientist.  Because this is the guy.  Who is the main guy.  This is what he does."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1112.5,
+            "end": 1122.5,
+            "text": " This is why it is called full stack.  Full stack means he should know everything.  It is not necessary that you will do everything.  Especially if you are in a big company.  Your role will be very defined."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1122.5,
+            "end": 1132.5,
+            "text": " Data analyst will give a report on it.  You will read that report.  You will create a model.  And that model will be used by someone else.  Will integrate it in the website or app."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1132.5,
+            "end": 1142.5,
+            "text": " Your work will be end to end in a big company.  That will be creating a model.  Create the best model.  Create the best performing model.  But at a startup or a smaller company."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1142.5,
+            "end": 1152.5,
+            "text": " You can perform all the roles.  So I always tell students.  If you want to enter the field of data.  If you want to enter the field of data science.  The job role that you should apply for."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1152.5,
+            "end": 1164.5,
+            "text": " Is data scientist.  In some places it is called decision scientist.  So don't get confused.  So yeah you understood the work.  All algorithms should have knowledge."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1164.5,
+            "end": 1174.5,
+            "text": " And maths should be strong.  A little bit of software should come.  Software is not necessary.  Communication skills should be good.  Because you have to talk to the data analyst."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1174.5,
+            "end": 1184.5,
+            "text": " When you are taking reports.  You have to talk to the person who will deploy your model in the website.  So communication should be strong.  Maths should be good.  Analytical skills should be good."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1184.5,
+            "end": 1194.5,
+            "text": " I have not written it separately.  You can read the blog.  I have given everything in the description.  Next is ML Engineer.  So many people get confused."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1194.5,
+            "end": 1204.5,
+            "text": " When they are studying machine learning.  They want to become ML Engineer.  But actually the job role of a machine learning engineer.  Is very small.  Why is it small?"
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1204.5,
+            "end": 1214.5,
+            "text": " ML Engineer is the person.  Who will deploy the model in the website.  Once it is ready.  Because most likely.  The data scientist."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1214.5,
+            "end": 1224.5,
+            "text": " Does not know software development.  And the software developers.  Do not know data science.  So if you want to integrate a model.  In a website."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1224.5,
+            "end": 1234.5,
+            "text": " Or in a mobile app.  Then both the parties will not be able to talk to each other.  Because their expertise areas are not overlapping.  They are completely different.  So you need to bridge this knowledge gap."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1234.5,
+            "end": 1244.5,
+            "text": " And here comes a new job profile.  Which is called Machine Learning Engineer.  So if you read its responsibilities.  It is written here.  Deploying a ML model to production ready environment."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1244.5,
+            "end": 1254.5,
+            "text": " This is the most important job.  Second, scaling and optimizing the model for production.  To work on a large scale.  And optimize it.  How frequently to retrain."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1254.5,
+            "end": 1264.5,
+            "text": " And how will your data come.  While retraining.  Taking backup of the model.  This is what this person does.  Maintenance of deployed model."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1264.5,
+            "end": 1274.5,
+            "text": " This is what this person does.  If you talk about skills.  Then he should know mathematics.  Because to handle models.  You should know mathematics."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1274.5,
+            "end": 1284.5,
+            "text": " Programming language should be there.  Distributed systems should be there.  Because you are at scale.  In your production.  So you should know distributed systems."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1284.5,
+            "end": 1294.5,
+            "text": " Data model and evaluation.  How to evaluate models.  Machine learning models should also be there.  You should know about different algorithms.  And you should know about software engineering concepts."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1294.5,
+            "end": 1304.5,
+            "text": " Along with system design.  So this is your job role of a ML Engineer.  So these are the four job roles.  And where did these four come from?  From ML development life cycle."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1304.5,
+            "end": 1314.5,
+            "text": " So if you have not seen that video.  Then watch it once.  Now I will show you one last thing.  That is comparison.  Comparison between all these job roles."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1314.5,
+            "end": 1324.5,
+            "text": " We will talk about some points.  Analytical skills.  Business acumen.  Knowledge of your domain.  Storytelling."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1324.5,
+            "end": 1334.5,
+            "text": " Communication skills.  Software skills.  If you talk about data analyst.  Analytical skills should be high.  Because you are drawing insights from data."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1334.5,
+            "end": 1344.5,
+            "text": " Business acumen medium to high.  You should have knowledge of your business.  Then only you will be able to do better analysis.  Data storytelling is high.  Because you talk across teams."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1344.5,
+            "end": 1354.5,
+            "text": " And you have knowledge of data.  And you have to tell people about data.  So if your data storytelling is good.  Then you will do better in job.  Soft skills medium to high."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1354.5,
+            "end": 1364.5,
+            "text": " Because you need to talk to people.  Software skills medium.  You should have SQL.  You should have a programming language.  You don't need to go into data structure."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1364.5,
+            "end": 1374.5,
+            "text": " You don't need to go into distributed system.  You don't need to know system design.  Next is data engineer.  The person who brings data.  Analytical skills medium."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1374.5,
+            "end": 1384.5,
+            "text": " You don't need to do much.  You just need to learn codes.  Business acumen.  It doesn't matter.  You can become a data engineer."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1384.5,
+            "end": 1394.5,
+            "text": " Because domain is not that important.  When data is coming on database.  It doesn't matter.  It is flipkart or zomato data.  Scale of the data matters."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1394.5,
+            "end": 1404.5,
+            "text": " Both are big companies.  Big data will handle big data.  Data storytelling.  You don't need to talk to anyone.  You don't need to do any data storytelling."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1404.5,
+            "end": 1414.5,
+            "text": " Soft skill medium.  You will talk to analytics team.  We have made pipelines.  You can access it.  You don't need high communication skill."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1414.5,
+            "end": 1424.5,
+            "text": " Software skills very high.  You have to handle at scale data.  You should know many technicalities.  You should know many technicalities.  This is data engineer."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1424.5,
+            "end": 1434.5,
+            "text": " Next is data scientist.  Everything should be high for him.  Analytical skill.  Business acumen should be high.  How will you make a good model?"
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1434.5,
+            "end": 1444.5,
+            "text": " Data storytelling should be high.  You are talking to machine learning engineer.  You are talking to data analyst.  You have to keep soft skills high.  Data storytelling should be high."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1444.5,
+            "end": 1454.5,
+            "text": " Software skill medium.  You don't need much DSL.  Unless you are making your own algorithms.  People don't make their own algorithms.  You don't need much software skills."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1454.5,
+            "end": 1464.5,
+            "text": " Last is ML engineer.  Analytical skills.  ML engineer.  Analytical skills medium to high.  Just like data scientist."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1464.5,
+            "end": 1474.5,
+            "text": " Business acumen.  Medium is also fine.  You are making a model.  You don't need much data storytelling.  You have to deploy on production."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1474.5,
+            "end": 1484.5,
+            "text": " You don't need much storytelling.  Soft skills high is because you are talking to two people.  You are talking to data scientist team.  You are talking to web development team.  You are talking to software team."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1484.5,
+            "end": 1494.5,
+            "text": " You are in between.  Last one is software skills.  They should be high.  You are dealing with big systems.  DSL, Go system, distributed systems."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1494.5,
+            "end": 1504.5,
+            "text": " You should know all these.  If you talk to me in nutshell.  What should I become?  If you don't know.  Become a data scientist."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1504.5,
+            "end": 1514.5,
+            "text": " You need a lot of money.  You can try data engineer.  If you don't want to go deep into maths.  You want to play with data.  Become a data analyst."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1514.5,
+            "end": 1524.5,
+            "text": " If you don't know anything.  Become a machine learning engineer.  Do two things after watching this video.  I am putting a blog link.  Read it."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1524.5,
+            "end": 1534.5,
+            "text": " Do one thing.  Go to this website.  Search job roles.  Click and read.  What they want."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1534.5,
+            "end": 1544.5,
+            "text": " I always do this.  I tell students.  If you want to know.  What is the requirement in a field.  Don't ask senior."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1544.5,
+            "end": 1554.5,
+            "text": " Go to job websites.  See what companies are asking.  Develop those skills.  After today's video.  You should know."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1554.5,
+            "end": 1564.5,
+            "text": " What you want to become.  What I have to study.  We are still studying.  That's it for this video.  If I made a mistake."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1564.5,
+            "end": 1574.5,
+            "text": " Ignore it.  If you like the video.  Please subscribe.  This is the last video.  We are discussing theory."
+        },
+        {
+            "number": "6",
+            "title": "Data Engineer Vs Data Analyst Vs Data Scientist Vs ML Engineer ",
+            "start": 1574.5,
+            "end": 1582.5,
+            "text": " We will start maths from tomorrow.  I am excited for that.  I hope you are too.  Thanks for watching the video."
+        }
+    ],
+    "text": " Hello guys, welcome to my YouTube channel. This is 100 days of machine learning and today is day 10. And today we are going to study what are the various job roles that are available in the field of data science and machine learning. So as a beginner when I was searching for jobs in this field, things were very confusing. In fact, this will be the same problem for you too. If you too go to search for jobs after studying a lot in this field, then you will be thoroughly confused. Because there are many different job profiles here. So I am shooting today's video so that you should have an idea about what are the different job profiles in this field. So I will first show you what are the various job profiles. I will share my screen. So there is this website, it's called AngelList. It's a very famous website. Many startups put their jobs here. So I would recommend that after watching this video, you should explore this website. So if you go to any job search engine, like this job search engine. If you search here, machine learning engineer, then you will see some jobs. Like you can see here, machine learning engineer job, salary of 12-18 lakhs. Machine learning engineer, salary of 7-11 lakhs. And there are some 200 companies here, which are startups and are hiring machine learning engineers. But the problem is that you will also see one more job profile. And it is called data scientist. Now this data scientist is a different job profile. Means it is in the same domain but the work is a little different. So companies hire data scientists also. Like this data scientist is 7-11 lakhs package. Data scientist salary is 60-80 lakhs. And you will see, you will get many data scientist roles. Then there is one more job role, which we call data analyst. Data analyst. And these are all job profiles of data analysts. These are different companies, which are hiring data analysts. Now, one more comes at the end, data engineer. This is data engineer. This is different from other three. This is data engineer's job profile. So when I was a beginner and I was looking for jobs, I got confused whether I want to become a machine learning engineer or data scientist or data engineer or data analyst. So today's video will resolve your doubt. Which job profile you should go for. I will tell you what is the need of every job profile. What are the responsibilities, I will tell you that. And what kind of skill set is required, I will tell you that. Along with that, I will also tell you how to get salaries. You can see the salaries yourself. I will also link a blog post in the description of this video. In which I have told in a little more detail that what happens in all these job roles. So after watching this video, you can also read that blog once. So let's start our discussion. So we will start our discussion with the fact that there are four different job profiles. Data analyst, data engineer, data scientist and ML engineer. Which is on your screen. Now the first question is why do we need four profiles? The answer to this question is hidden in our last video. Where we discussed the machine learning development life cycle. If you want to make a machine learning software or a machine learning based software. Then you have to go through a process to make that software. So if you remember that, we discussed there that what do you do first? You plan first. Right, after that you bring the data. Right, after that you do processing in it. After that you do EDA. After that you do modeling, means you train the algorithm. After that you evaluate it. After that you deploy it. And lastly you optimize it. This whole series of steps is important if you are making a machine learning product. So these job roles actually came out of this process. One person cannot do all the work. That is the funda. Especially if you are working in a very big company. You cannot leave such a big process on one person. That is why for different stages of this process, different job roles have been defined. And we are going to see these four job roles today. So this data analyst, data engineer, data scientist, machine learning engineer. These four people will solve a puzzle in this whole process. So we will start with the first guy. Who comes first in this process. Which we call data engineer. So data engineer is actually the person whose work is... In fact I will load up the slide. Data engineer is the person whose work is to bring the data and give it on the table. So that the people in front can use that data. Data is not that easily available. At least when we do a project, we use a CSV file. This is not the case in big companies. In big companies, there is a concept called OLTP and OLAP. OLTP is full form of online transaction processing. Basically the database of your website. Let's take the example of Flipkart. Now Flipkart has a database of a website. Which is being used to run its app and website. Now your Flipkart analytics team or data science team. They will not directly enter that database and do any work. Because it is a running database. Users are interacting with it. You cannot directly do the analysis work there. So what you have to do is. You have to make another thing from that OLTP database. Which is called OLAP. OLAP is full form of online analytical processing. So the work of your data engineer is. That actual running website database. Which we are calling OLTP. Creating OLAP from that. So that your analytics team can work on that data. The whole idea is that you don't want to expose your analytics team directly on the database. Because that is a running thing. There should be no problem in that. So you can call OLTP as a database in simple terms. And you can call OLAP as a data warehouse in simpler terms. Maybe you have heard the name. So the most important work of our data engineer. There are many other important works. But the most important work is. To make a data warehouse from a database. Now this is not an easy work. This is a very specialized work. And you should have a lot of software knowledge in this. You should have knowledge of databases. Then you can do this work. Let's see some more job roles. So sometimes your data source is coming from multiple places. From your company's database. From some other API. By scraping data from a third party website. So your job is as a data engineer. That you bring data from different sources. And give it to your analytics team in the right format. Second job is. Move store the data in optimal servers warehouses. Which I just discussed. Build data pipelines, APIs for easy access of data. So once you make this OLAP. After that you create pipelines. What does pipelines mean? It can be anything. It can be APIs. On which your analytics team will hit and get the data. So how to talk to the data warehouse. You will create these pipelines. If you are the data engineer. And finally handle the database and data warehouses. Their periodic maintenance. If something is going wrong, then handle it. Keep checking these pipelines all the time. If there is any break. And these APIs work properly all the time. Keep checking all this. This is the work of a data engineer. Now to be honest. This is a very important job role. According to the industry. Especially if you are working in a big organization. Where the data is at scale. There is a lot of data. The work of a data engineer is very important there. Because keeping the data properly. Because data is gold guys. Data is gold. Being able to handle that data properly. The work of the person whose work becomes very important. And that's why you know. Data engineers get full salaries today. If you go to that website. Which I just showed you. AngelList. And if you go there and check. What are the salaries? So you would find. Data engineers get a lot of salary. And one reason for this is also. The skills you need for data engineering. It is not taught so easily. Or it is not so easily found in people. Basically, data engineers are less. And this job role is very important. So whoever is there. They get a good salary. Okay. If you ask what skills are needed. To become a data engineer. So these are the skills. This guy is such a person. Who should know software well. This guy is a proper software developer. Who has full knowledge of backend or databases. And server. Okay. So the first thing that you need. In order to become a great data engineer. You should have a strong grasp. Of algorithms and data structures. Because you are handling things at scale. You should have knowledge of data structures and algorithms. Okay. Second. You should also learn some programming languages. Okay. Java, R, Python, Scala. You can use any of these. More than one. Very good. Advanced DBMS. You should have a flavor of different databases. Both SQL. No SQL. Okay. Next. Big data tools. Obviously, if you are working in a big company. Then you are going to work with big data. And the way to handle big data is completely different. You need big data tools. Okay. Like Apache, Spark, Hadoop. Kafka or Hive. Okay. Next is you should also have. Good experience with cloud platforms. Like AWS and GCP. Google Cloud Platform or Azure. Okay. You should also work with distributed systems. And you should have good knowledge of system design. Okay. And lastly, you should know how to build data pipelines. Okay. You have to use some software tools here. Apache Airflow and some other tools. Which are very famous. You have to learn all this. This thing is difficult guys. I would say this. I have done a lot of work in this domain. The part of data engineering seems the most difficult to me. Because this is hardcore software. I mean, only a software guy can do it well. And you have to handle things at scale. It is a very difficult job. So this thing is something. This is something in which you enter when you are very passionate. Software later. This is the field inside data. But data is not related to science. Okay. So anyways. Let's move on to the second guy. Which is data analyst. Now if you remember. The life cycle of data science. Machine learning development life cycle. In that stage 1 was gathering data. Who is doing it? Data engineer. Now when the data comes to you. So now what do you have to do first? On that data. Analysis has to be done. Data has to be cleaned. And then you have to. You know, make reports. Whatever you have learned. Whatever you have got in your data analysis process. It has to be told to people. So that people learn from it. To be able to make future models. So the whole idea of data analyst is. That his work is whatever is happening in the past. In data. Summarize it. Tell its story. Okay. Means you have a company's one year data. You have to tell. Why did a particular product fail? Right. Or why did our profit decrease last year? You get the answer to such things. From the data. Okay. So data analyst is understood by name. Its core work is. Run analysis on data. And tell people. Okay. So if you talk about responsibilities. So first of all comes. Cleaning and organizing raw data. I have always told you. That whenever data will come to you. It will not come in the right format. There will be some garbage in it. Cleaning it is the first thing. Second. Analyzing data to derive insights. To remove the hidden story inside the data. Creating data visualization. This is a very important part. See. Data analyst whatever happens. One of its work is also that. He goes to senior management. And gives reports. That let's say why that product failed. So you have to tell its story. So you won't run codes there. Because that guy is a CEO. He doesn't know codes. He is from management background. So you have to use graphs. To tell your story correctly. By the way one more thing. There is another job role with data analyst. It is called business analyst. Same kind of job role. Both work is the same. To tell people by removing the story of data. Data analyst is a little engineering based role. And business analyst is a little management based role. Means you will enter by doing engineering. You will become a data analyst. You will enter MBA. You will become a business analyst. Core idea is same. Tools are a little different. Here you use more python. You write more codes. There you use some different tools. Tableau type or. There are some other tools. There is a tool called Microsoft BI. You use that. Okay. Next is. You produce and maintain reports. Make slides etc. And present in the meeting in front of people. Just ignore what is happening with this. Video I don't know. I don't know if you are seeing this or not. But I was seeing a lot of fluctuation on my screen. So please ignore that. Okay. Next is collaborating with team colleagues. Based on inside skin. So the people who are the analyst. Data analysts are the people who are with the other teams. They also talk. They do meetings. So that they can explain. What is going on. Means what happened in the past. Okay. Next is optimizing data collection procedures. Basically the whole thing. Optimize it a little. Fast. Okay. What skills do you need? You need a good understanding of statistics. If you want to make a story of data. So for that, statistics should come very well. Okay. Next is. Programming languages. You should understand or know Python. Or then R. Okay. Creative and analytical thinking. This is like a very important thing. You have to show analytical thinking. Analytical thinking means. Common sense. Okay. In simple terms. Whenever you see data. Using your common sense. You have to get the summary out of it. So it's very important. Business acumen. Basically you should have an understanding of your business. If you are in the medical domain. So you should have an understanding of the medical domain. If you are in the banking domain. How do banking systems work? You should have an understanding of it. If you are in the sports domain. Then you should have an understanding of sports. Only then you will be able to do analysis very well. Because think about it. You are a data analyst of a cricket website. And you don't even know cricket. So you can't do analysis. What do you know? What is the average? I hope you are understanding this. You should also have strong communication skills. It is valid. Because you are communicating with so many people. You are giving a presentation to the CEO. You are talking to the team in front of you. We will proceed to the next point. Next point is you should also have a good understanding of data mining. Cleaning and munging. We have read. You should know data visualization. There are different libraries for it. Data storytelling. This is a very useful thing. And this is actually. This is something which is. Like an art. I have not seen all the people. Many people do not have this talent. Some people have this talent. Data storytelling. Like when I tell students to give a presentation. By doing analysis on some data. Some people give a very poor presentation. And give a boring presentation. When I tell some students to give a presentation. They make a story of that data. So that presentation becomes very interesting. So it has been said that if you are going to become a data analyst. So you should know data storytelling. You should know the art of storytelling. And you should know how to use data to tell a story. So those data analysts are very successful in their career. So you should try to develop this art. Speaking in front of camera. By making a story. By making it a little interesting. Next is you should know SQL. Because sometimes you work with databases. And lastly. If you happen to become a business analyst. Then you should know Excel very well. Data analyst does not need Excel so much. Business analyst needs it a lot. So this is our data analyst. Now let's move on to the third guy. Data scientist. If you want to know about a data scientist in one line. What is that person? Then you will not get a better line than this. A data scientist is someone. Who is better at statistics. Than any software engineer. And better at software engineering. Than any statistician. This is the best description. Of a data scientist. Data scientist. Basically he is the one. Who you can call. He is the full stack guy. The one who knows everything. So if you are working in any startup. Then it is possible that there is no data engineer. Then who can do his work? Data scientist. There is no data analyst. Who can do his work? Data scientist. So data scientist is the one. Who. The whole workflow. Machine learning, development, life cycle. He can do everything. Although it should not be done. The main difference between. Data scientist and data analyst. Data engineering is a different field. But the most important difference. Between data scientist and data analyst. Is that. Data analyst looks at the past. What happened? Why did it happen? What was the reason? Whereas data scientist. Is to understand the data. And make something for the future. Like I want to increase my sales. So what is the way? I put a recommendation engine. So he is going to make a recommendation engine. I want to give Uber. To the customers. So how can we do it? We can take them to the destination. How will that happen? If you can reach point A to point B. As soon as possible. So you can optimize that route. This is what a data scientist does. Data scientist is someone. Who does predictive modeling. And data analyst. Is a summary of the data. So you. What you are reading. Machine learning. Your end goal should be to become a data scientist. Because this is the guy. Who is the main guy. This is what he does. This is why it is called full stack. Full stack means he should know everything. It is not necessary that you will do everything. Especially if you are in a big company. Your role will be very defined. Data analyst will give a report on it. You will read that report. You will create a model. And that model will be used by someone else. Will integrate it in the website or app. Your work will be end to end in a big company. That will be creating a model. Create the best model. Create the best performing model. But at a startup or a smaller company. You can perform all the roles. So I always tell students. If you want to enter the field of data. If you want to enter the field of data science. The job role that you should apply for. Is data scientist. In some places it is called decision scientist. So don't get confused. So yeah you understood the work. All algorithms should have knowledge. And maths should be strong. A little bit of software should come. Software is not necessary. Communication skills should be good. Because you have to talk to the data analyst. When you are taking reports. You have to talk to the person who will deploy your model in the website. So communication should be strong. Maths should be good. Analytical skills should be good. I have not written it separately. You can read the blog. I have given everything in the description. Next is ML Engineer. So many people get confused. When they are studying machine learning. They want to become ML Engineer. But actually the job role of a machine learning engineer. Is very small. Why is it small? ML Engineer is the person. Who will deploy the model in the website. Once it is ready. Because most likely. The data scientist. Does not know software development. And the software developers. Do not know data science. So if you want to integrate a model. In a website. Or in a mobile app. Then both the parties will not be able to talk to each other. Because their expertise areas are not overlapping. They are completely different. So you need to bridge this knowledge gap. And here comes a new job profile. Which is called Machine Learning Engineer. So if you read its responsibilities. It is written here. Deploying a ML model to production ready environment. This is the most important job. Second, scaling and optimizing the model for production. To work on a large scale. And optimize it. How frequently to retrain. And how will your data come. While retraining. Taking backup of the model. This is what this person does. Maintenance of deployed model. This is what this person does. If you talk about skills. Then he should know mathematics. Because to handle models. You should know mathematics. Programming language should be there. Distributed systems should be there. Because you are at scale. In your production. So you should know distributed systems. Data model and evaluation. How to evaluate models. Machine learning models should also be there. You should know about different algorithms. And you should know about software engineering concepts. Along with system design. So this is your job role of a ML Engineer. So these are the four job roles. And where did these four come from? From ML development life cycle. So if you have not seen that video. Then watch it once. Now I will show you one last thing. That is comparison. Comparison between all these job roles. We will talk about some points. Analytical skills. Business acumen. Knowledge of your domain. Storytelling. Communication skills. Software skills. If you talk about data analyst. Analytical skills should be high. Because you are drawing insights from data. Business acumen medium to high. You should have knowledge of your business. Then only you will be able to do better analysis. Data storytelling is high. Because you talk across teams. And you have knowledge of data. And you have to tell people about data. So if your data storytelling is good. Then you will do better in job. Soft skills medium to high. Because you need to talk to people. Software skills medium. You should have SQL. You should have a programming language. You don't need to go into data structure. You don't need to go into distributed system. You don't need to know system design. Next is data engineer. The person who brings data. Analytical skills medium. You don't need to do much. You just need to learn codes. Business acumen. It doesn't matter. You can become a data engineer. Because domain is not that important. When data is coming on database. It doesn't matter. It is flipkart or zomato data. Scale of the data matters. Both are big companies. Big data will handle big data. Data storytelling. You don't need to talk to anyone. You don't need to do any data storytelling. Soft skill medium. You will talk to analytics team. We have made pipelines. You can access it. You don't need high communication skill. Software skills very high. You have to handle at scale data. You should know many technicalities. You should know many technicalities. This is data engineer. Next is data scientist. Everything should be high for him. Analytical skill. Business acumen should be high. How will you make a good model? Data storytelling should be high. You are talking to machine learning engineer. You are talking to data analyst. You have to keep soft skills high. Data storytelling should be high. Software skill medium. You don't need much DSL. Unless you are making your own algorithms. People don't make their own algorithms. You don't need much software skills. Last is ML engineer. Analytical skills. ML engineer. Analytical skills medium to high. Just like data scientist. Business acumen. Medium is also fine. You are making a model. You don't need much data storytelling. You have to deploy on production. You don't need much storytelling. Soft skills high is because you are talking to two people. You are talking to data scientist team. You are talking to web development team. You are talking to software team. You are in between. Last one is software skills. They should be high. You are dealing with big systems. DSL, Go system, distributed systems. You should know all these. If you talk to me in nutshell. What should I become? If you don't know. Become a data scientist. You need a lot of money. You can try data engineer. If you don't want to go deep into maths. You want to play with data. Become a data analyst. If you don't know anything. Become a machine learning engineer. Do two things after watching this video. I am putting a blog link. Read it. Do one thing. Go to this website. Search job roles. Click and read. What they want. I always do this. I tell students. If you want to know. What is the requirement in a field. Don't ask senior. Go to job websites. See what companies are asking. Develop those skills. After today's video. You should know. What you want to become. What I have to study. We are still studying. That's it for this video. If I made a mistake. Ignore it. If you like the video. Please subscribe. This is the last video. We are discussing theory. We will start maths from tomorrow. I am excited for that. I hope you are too. Thanks for watching the video."
+}

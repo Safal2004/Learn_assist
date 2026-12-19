@@ -1,0 +1,439 @@
+{
+    "chunks": [
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 0.0,
+            "end": 16.5,
+            "text": " Hello guys, welcome to my youtube channel  This is 100 days of machine learning and we are into day 4  and today we are going to discuss one more topic  and it is batch vs online learning  ok, so in last video we have studied types of machine learning"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 16.5,
+            "end": 38.5,
+            "text": " where we have seen different types of machine learning  on the basis of amount of supervision required to train a machine learning algorithm  so we have seen different types of supervised, unsupervised, semi-supervised, reinforcement  even today we are going to study types of machine learning  but the types we are going to discuss today will be based on a completely different topic"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 38.5,
+            "end": 59.5,
+            "text": " so the types we are going to study today depends on how machine learning model is trained  especially on production  now you might think what is production?  so let me first define what is production  in simpler terms, production is basically the server on which your code is going to run"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 59.5,
+            "end": 76.5,
+            "text": " whenever you make a software, it is not sitting on your machine  it should go to your customers  and there is only one way to do that, you run your code on a server  whose IP address will be with your customers  they will hit on that IP address and will be able to access your application"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 76.5,
+            "end": 92.5,
+            "text": " machine learning is no different  when you make machine learning software  you deploy it on the server  and the environment of the server where your code is running is called production environment  when you are coding on your machine, it is called development environment"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 92.5,
+            "end": 110.5,
+            "text": " now the software of machine learning  or machine learning behaves differently on the server  or it works differently  on the basis of that, we are going to study two different types of machine learning  one of them is batch learning or batch machine learning"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 110.5,
+            "end": 125.5,
+            "text": " which we also call offline learning  and the second one is online machine learning or online learning  we will study both of them in detail  because to be honest, this is important  because at the end, you are not going to make machine learning models and keep it on your machine"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 125.5,
+            "end": 141.5,
+            "text": " or on your computer  you will deploy it on the server so that other people can use it  so you should have an idea about the difference between batch and online learning  so that's the intro part  now let's discuss what is batch learning"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 141.5,
+            "end": 166.5,
+            "text": " so batch learning is the conventional way of training a machine learning model  where you use all the data at once to train the machine learning model  means in the case of batch, when you train it, you utilize all the data  there is no incremental training  incremental training means you don't train in small pieces"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 166.5,
+            "end": 183.5,
+            "text": " you train with the whole lot  now since the data, generally if you are working on a real world problem  so the data will be big, generally it is big  so if you go to train a big data on the server  no doubt you can do this"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 183.5,
+            "end": 199.5,
+            "text": " but no one does this because it would be costly and time taking  so generally the batch learning where you are training with the whole data  you do it offline on your machine  data scientist, machine learning engineer trains it on their machine  and when the model is trained"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 199.5,
+            "end": 213.5,
+            "text": " so the learned model is put in the production environment  so this is called batch learning  where you take up your entire data  you train your machine learning model on an offline system  and then once the model is trained"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 213.5,
+            "end": 224.5,
+            "text": " then you deploy it on to a server  this is the entire flow of batch learning  I will draw it for you  so what happens is very simple  you have data"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 224.5,
+            "end": 236.5,
+            "text": " this is your data  and this is your model  you put your data on the model  model gets trained  after training you test the model"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 236.5,
+            "end": 253.5,
+            "text": " you just be sure that what I have trained is right or not  once you are sure you put it on the server  this is the server  and over there your machine learning model will run  whenever the user gives any data"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 253.5,
+            "end": 267.5,
+            "text": " your machine learning model will keep on doing predictions  it could be anything  let's say you work in Netflix and you want to make a recommendation engine  which selects the users by doing the movie  so in that case you will train the recommendation engine on your machine"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 267.5,
+            "end": 281.5,
+            "text": " and put it on Netflix server  where whenever the users come  your system will automatically suggest them movies  but I guess you are understanding a problem in this  the problem with this is"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 281.5,
+            "end": 292.5,
+            "text": " that your model is static  once it learns then it learns  it doesn't learn anything new  it is working on old things  but the problem with this approach is"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 292.5,
+            "end": 302.5,
+            "text": " that your business scenario keeps on evolving  I will give you one example  we are talking about Netflix  the recommendation engine you made for Netflix  let's say you made it today"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 302.5,
+            "end": 315.5,
+            "text": " you considered all the movies in the Netflix database  but Netflix keeps on adding new movies every week  so your recommendation engine should always grow  in order to incorporate those new movies  so in a way"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 315.5,
+            "end": 325.5,
+            "text": " I am saying that your machine learning model  should constantly evolve with the data  because if you don't do this  then what is the use  your recommendation is not working on new movies"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 325.5,
+            "end": 336.5,
+            "text": " same thing can happen in email spam classifier  your email spam classifier  is up to date according to today's date  but once you put it on the server  there is no training after that"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 336.5,
+            "end": 346.5,
+            "text": " you left it for a year  but in this one year  the marketeers will come up with new techniques  to make spam emails  which are not in the spam folder"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 346.5,
+            "end": 358.5,
+            "text": " so if you don't keep your system up to date  then what's the point  it will become obsolete  so the biggest problem we have with batch learning is  that you have to keep on retraining your model"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 358.5,
+            "end": 368.5,
+            "text": " so what you do is  generally people do what  they do this entire thing periodically  so what they do is  they bring new data"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 368.5,
+            "end": 378.5,
+            "text": " this data is getting updated all the time  it is getting updated  it can be updated on any frequency  say it is getting updated in 24 hours  or in one week"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 378.5,
+            "end": 385.5,
+            "text": " or in one month  your job is  as this data is getting updated  what you are doing  whatever is new data"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 385.5,
+            "end": 393.5,
+            "text": " and whatever is old data  you are merging all of them  and getting the model trained again  once the model is trained  you are testing it again"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 393.5,
+            "end": 401.5,
+            "text": " and after testing  you are putting it on the server again  so basically this entire process  is in circles  it repeats again and again"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 401.5,
+            "end": 408.5,
+            "text": " in a given period  this could be a 24 hour period  this could be a week period  or a month period  or a 6 month period"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 408.5,
+            "end": 416.5,
+            "text": " generally people want to do this very fast  but it depends  how fast it is  it depends  on the amount of data"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 416.5,
+            "end": 424.5,
+            "text": " like if you have a huge amount of data  then it will take time to train  so generally people do it  on a basis of  per week"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 424.5,
+            "end": 432.5,
+            "text": " or 24 hours  but yeah  that is what batch learning is  I am summarizing batch learning  batch learning is where"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 432.5,
+            "end": 440.5,
+            "text": " you train your machine learning model  with your entire data  there is no incremental learning  and that is why  since generally the data is big"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 440.5,
+            "end": 447.5,
+            "text": " you don't train it  online on the server  instead what you do is  you pull down your model  you retrain it"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 447.5,
+            "end": 454.5,
+            "text": " with the new data  and then you put it on the server  again and again  you do this periodically  so that is what batch learning is"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 454.5,
+            "end": 463.5,
+            "text": " now if someone asks you  what is the disadvantage of batch learning  so the first disadvantage  is that  if you have a lot of data"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 463.5,
+            "end": 470.5,
+            "text": " let's say the data is getting bigger  slowly slowly  you are scaling it very fast  you are a social network  which in every 1 month"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 470.5,
+            "end": 479.5,
+            "text": " is getting double, triple, four times  so the amount of data is also increasing  so if your data  gets very big  so it can also happen that"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 479.5,
+            "end": 486.5,
+            "text": " your existing tools  are not able to process that much data  right  your data is converted into big data  so you are not able to give the entire chunk"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 486.5,
+            "end": 492.5,
+            "text": " at once  your code is getting torn up  right  so that is one problem  since you have a limitation"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 492.5,
+            "end": 499.5,
+            "text": " that the train will be with the entire data  so if the entire data gets very big  then it will not be able to train  right  the second problem is"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 499.5,
+            "end": 507.5,
+            "text": " hardware limitation  what is the thing about hardware limitation  sometimes it can happen that  your machine learning model  is running at a place"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 507.5,
+            "end": 515.5,
+            "text": " from where you don't have instant connectivity  so you can't do this  that you bring the model immediately  train on new data  and then upload it"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 515.5,
+            "end": 524.5,
+            "text": " you don't have this facility  let me give you a few scenarios  let's say you  made a  defense app"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 524.5,
+            "end": 534.5,
+            "text": " which army people are using  in extreme scenario  in a place like Leh Ladakh  they are using your machine learning app  I don't know to track something"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 534.5,
+            "end": 543.5,
+            "text": " or to do anything  now there is no internet access there  so your model is running on their phone  as an app  so once it leaves"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 543.5,
+            "end": 552.5,
+            "text": " till they don't come back  or don't come back to the internet connectivity zone  till then you can't pull it down  train it and update it  so that is a limitation"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 552.5,
+            "end": 560.5,
+            "text": " similarly let's say you made a software  of machine learning  which you have to send to a satellite  now once the satellite  goes into orbit"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 560.5,
+            "end": 569.5,
+            "text": " so who knows there is internet connectivity  or not  or you have put it in a drone  I don't know where the drone is flying  so in such scenarios where you don't have connectivity"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 569.5,
+            "end": 579.5,
+            "text": " to talk to your model  so you can't take frequent updates  so in such places batch learning  fails  third is availability"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 579.5,
+            "end": 589.5,
+            "text": " now I told you that what you generally do  in 24 hours  is you update your model  with new data  now there is a problem in this"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 589.5,
+            "end": 599.5,
+            "text": " let's say you are working on a social networking website  and you made a model  which shows the most recent stories  sorry  your social networking website"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 599.5,
+            "end": 609.5,
+            "text": " generates a news feed  on the basis of user's interest  but here you have put batch learning  so it gets updated after 24 hours  on new data"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 609.5,
+            "end": 619.5,
+            "text": " now let's say suddenly  something got spread  on your network, anything can happen  like demonetization  some news came out"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 619.5,
+            "end": 629.5,
+            "text": " so now this is a news about which everyone will be interested  I will be interested, someone else will be interested  although my preference is generally sports  but still since demonetization  is affecting me too"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 629.5,
+            "end": 639.5,
+            "text": " so I am interested in this  but my interest update will be after how long  think about it, after 24 hours  that I am clicking on such news  by myself"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 639.5,
+            "end": 649.5,
+            "text": " so when will my update happen  after 24 hours because I  just generated new data  but I want news of demonetization  in my news feed right"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 649.5,
+            "end": 659.5,
+            "text": " but I can't get it  because my system will respond only after 24 hours  now the problem in this scenario  is that after 24 hours  when the system will update then suddenly"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 659.5,
+            "end": 669.5,
+            "text": " my news feed will be full of demonetization news  which is not that important  which was important 24 hours ago  is not that important now  now you can see how batch learning"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 669.5,
+            "end": 679.5,
+            "text": " is failing  so batch learning, mostly people  use batch learning in many scenarios  but there are certain specific scenarios  where batch learning is not helpful"
+        },
+        {
+            "number": "4",
+            "title": "Batch Machine Learning ",
+            "start": 679.5,
+            "end": 687.5,
+            "text": " it creates the opposite problem  so in such scenarios  another approach is used which is  called online learning which we will discuss next"
+        }
+    ],
+    "text": " Hello guys, welcome to my youtube channel This is 100 days of machine learning and we are into day 4 and today we are going to discuss one more topic and it is batch vs online learning ok, so in last video we have studied types of machine learning where we have seen different types of machine learning on the basis of amount of supervision required to train a machine learning algorithm so we have seen different types of supervised, unsupervised, semi-supervised, reinforcement even today we are going to study types of machine learning but the types we are going to discuss today will be based on a completely different topic so the types we are going to study today depends on how machine learning model is trained especially on production now you might think what is production? so let me first define what is production in simpler terms, production is basically the server on which your code is going to run whenever you make a software, it is not sitting on your machine it should go to your customers and there is only one way to do that, you run your code on a server whose IP address will be with your customers they will hit on that IP address and will be able to access your application machine learning is no different when you make machine learning software you deploy it on the server and the environment of the server where your code is running is called production environment when you are coding on your machine, it is called development environment now the software of machine learning or machine learning behaves differently on the server or it works differently on the basis of that, we are going to study two different types of machine learning one of them is batch learning or batch machine learning which we also call offline learning and the second one is online machine learning or online learning we will study both of them in detail because to be honest, this is important because at the end, you are not going to make machine learning models and keep it on your machine or on your computer you will deploy it on the server so that other people can use it so you should have an idea about the difference between batch and online learning so that's the intro part now let's discuss what is batch learning so batch learning is the conventional way of training a machine learning model where you use all the data at once to train the machine learning model means in the case of batch, when you train it, you utilize all the data there is no incremental training incremental training means you don't train in small pieces you train with the whole lot now since the data, generally if you are working on a real world problem so the data will be big, generally it is big so if you go to train a big data on the server no doubt you can do this but no one does this because it would be costly and time taking so generally the batch learning where you are training with the whole data you do it offline on your machine data scientist, machine learning engineer trains it on their machine and when the model is trained so the learned model is put in the production environment so this is called batch learning where you take up your entire data you train your machine learning model on an offline system and then once the model is trained then you deploy it on to a server this is the entire flow of batch learning I will draw it for you so what happens is very simple you have data this is your data and this is your model you put your data on the model model gets trained after training you test the model you just be sure that what I have trained is right or not once you are sure you put it on the server this is the server and over there your machine learning model will run whenever the user gives any data your machine learning model will keep on doing predictions it could be anything let's say you work in Netflix and you want to make a recommendation engine which selects the users by doing the movie so in that case you will train the recommendation engine on your machine and put it on Netflix server where whenever the users come your system will automatically suggest them movies but I guess you are understanding a problem in this the problem with this is that your model is static once it learns then it learns it doesn't learn anything new it is working on old things but the problem with this approach is that your business scenario keeps on evolving I will give you one example we are talking about Netflix the recommendation engine you made for Netflix let's say you made it today you considered all the movies in the Netflix database but Netflix keeps on adding new movies every week so your recommendation engine should always grow in order to incorporate those new movies so in a way I am saying that your machine learning model should constantly evolve with the data because if you don't do this then what is the use your recommendation is not working on new movies same thing can happen in email spam classifier your email spam classifier is up to date according to today's date but once you put it on the server there is no training after that you left it for a year but in this one year the marketeers will come up with new techniques to make spam emails which are not in the spam folder so if you don't keep your system up to date then what's the point it will become obsolete so the biggest problem we have with batch learning is that you have to keep on retraining your model so what you do is generally people do what they do this entire thing periodically so what they do is they bring new data this data is getting updated all the time it is getting updated it can be updated on any frequency say it is getting updated in 24 hours or in one week or in one month your job is as this data is getting updated what you are doing whatever is new data and whatever is old data you are merging all of them and getting the model trained again once the model is trained you are testing it again and after testing you are putting it on the server again so basically this entire process is in circles it repeats again and again in a given period this could be a 24 hour period this could be a week period or a month period or a 6 month period generally people want to do this very fast but it depends how fast it is it depends on the amount of data like if you have a huge amount of data then it will take time to train so generally people do it on a basis of per week or 24 hours but yeah that is what batch learning is I am summarizing batch learning batch learning is where you train your machine learning model with your entire data there is no incremental learning and that is why since generally the data is big you don't train it online on the server instead what you do is you pull down your model you retrain it with the new data and then you put it on the server again and again you do this periodically so that is what batch learning is now if someone asks you what is the disadvantage of batch learning so the first disadvantage is that if you have a lot of data let's say the data is getting bigger slowly slowly you are scaling it very fast you are a social network which in every 1 month is getting double, triple, four times so the amount of data is also increasing so if your data gets very big so it can also happen that your existing tools are not able to process that much data right your data is converted into big data so you are not able to give the entire chunk at once your code is getting torn up right so that is one problem since you have a limitation that the train will be with the entire data so if the entire data gets very big then it will not be able to train right the second problem is hardware limitation what is the thing about hardware limitation sometimes it can happen that your machine learning model is running at a place from where you don't have instant connectivity so you can't do this that you bring the model immediately train on new data and then upload it you don't have this facility let me give you a few scenarios let's say you made a defense app which army people are using in extreme scenario in a place like Leh Ladakh they are using your machine learning app I don't know to track something or to do anything now there is no internet access there so your model is running on their phone as an app so once it leaves till they don't come back or don't come back to the internet connectivity zone till then you can't pull it down train it and update it so that is a limitation similarly let's say you made a software of machine learning which you have to send to a satellite now once the satellite goes into orbit so who knows there is internet connectivity or not or you have put it in a drone I don't know where the drone is flying so in such scenarios where you don't have connectivity to talk to your model so you can't take frequent updates so in such places batch learning fails third is availability now I told you that what you generally do in 24 hours is you update your model with new data now there is a problem in this let's say you are working on a social networking website and you made a model which shows the most recent stories sorry your social networking website generates a news feed on the basis of user's interest but here you have put batch learning so it gets updated after 24 hours on new data now let's say suddenly something got spread on your network, anything can happen like demonetization some news came out so now this is a news about which everyone will be interested I will be interested, someone else will be interested although my preference is generally sports but still since demonetization is affecting me too so I am interested in this but my interest update will be after how long think about it, after 24 hours that I am clicking on such news by myself so when will my update happen after 24 hours because I just generated new data but I want news of demonetization in my news feed right but I can't get it because my system will respond only after 24 hours now the problem in this scenario is that after 24 hours when the system will update then suddenly my news feed will be full of demonetization news which is not that important which was important 24 hours ago is not that important now now you can see how batch learning is failing so batch learning, mostly people use batch learning in many scenarios but there are certain specific scenarios where batch learning is not helpful it creates the opposite problem so in such scenarios another approach is used which is called online learning which we will discuss next"
+}

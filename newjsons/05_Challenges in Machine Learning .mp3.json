@@ -1,0 +1,901 @@
+{
+    "chunks": [
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 0.0,
+            "end": 13.5,
+            "text": " Hello guys, welcome to my youtube channel  This is 100 days of machine learning and today is day 7  So till now we have talked about many things  What is machine learning, AI, Machine learning  What is the difference between deep learning"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 13.56,
+            "end": 32.64,
+            "text": " What are the types of machine learning  Now since we are moving ahead and slowly we are  moving towards coding and how to use data to make machine learning models  But before that I would like you to know one thing  And that is what challenges you will face in the future"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 32.64,
+            "end": 48.480000000000004,
+            "text": " So today's video will be all about challenges in machine learning  I will tell you 10 important points  Which you will face in the future videos or in your career  Whenever you are working on a machine learning project  So let's start with today's video"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 49.52,
+            "end": 65.44,
+            "text": " So let's start  The first point is data collection  So we already know that machine learning is all about learning from data  If you don't have data then what's the point of doing machine learning  So when you do machine learning, you have data"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 65.44,
+            "end": 85.44,
+            "text": " At least when you are doing this course or you are making small projects at the college level  So you get data very easily  You will get data from different sources in the form of CSV file format  You will get it from Kaggle or from any other website  Or probably your teachers or your seniors will give you that data"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 85.84,
+            "end": 107.84,
+            "text": " But when you are doing actual machine learning for some company  Then data accumulation or data gathering is actually quite difficult  In that case what you have to do is  You can either fetch data from an API  Or you can do web scraping"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 110.16,
+            "end": 128.4,
+            "text": " These are two famous approaches to collect data  But when you collect data here, there are some challenges  Because you are using a code to get a lot of data from another server  There can be a lot of issues  We will learn data gathering in the future in both these ways"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 128.4,
+            "end": 147.04,
+            "text": " I will tell you what problems can happen there  But yeah, this step is a problem in machine learning  If you don't have ready-made data  Then gathering data is a difficult piece of task  The next one is insufficient data, labeled data"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 147.04,
+            "end": 162.56,
+            "text": " So in machine learning, you will learn one thing gradually  Suppose you have two algorithms  I will show you what I am trying to tell you  Let's say you have two algorithms  Algorithm A and Algorithm B"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 162.56,
+            "end": 183.44,
+            "text": " And Algorithm A is a much better algorithm than Algorithm B  But Algorithm A has got just 100 rows of data  Whereas Algorithm B has got 10 lakh rows of data  They are working on the same problem  But the algorithm is different and the amount of data is different"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 183.44,
+            "end": 197.36,
+            "text": " But they are solving the same problem  Which model do you think will perform better?  I will call their collection M1  And I will call this collection M2  Which one will perform better? M1 or M2?"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 197.52,
+            "end": 218.8,
+            "text": " The answer is M2 will perform better  Even though Algorithm B is not as good as Algorithm A  But since we have more data  Our Algorithm B's performance will trump Algorithm A's performance  In fact, there was a very interesting study on this"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 218.8,
+            "end": 242.16,
+            "text": " A paper was published by some very intelligent people  They were working on NLP  And in NLP, they were trying to build models  which were trying to figure out where to use the words TO and TOO  They were making a model on this"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 242.16,
+            "end": 255.76000000000002,
+            "text": " And they created a very big data set  To do this  After that, they tried different algorithms on that data set  Some of the algorithms were good  Some of the algorithms were not good"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 255.76000000000002,
+            "end": 269.76,
+            "text": " Like KNN type  They used Naive Bayes and other algorithms  And guess what?  They realized that if you have a lot of data  It doesn't matter which algorithm you are using"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 269.76,
+            "end": 284.0,
+            "text": " This is called unreasonable effectiveness of data  If you have huge amounts of data  To be honest, the algorithm doesn't matter that much  But guess what?  Not everyone has that much data"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 284.0,
+            "end": 294.0,
+            "text": " We have data on small or medium level  That is why algorithm matters in today's time  But the point to discuss is this  If you have insufficient data  You will struggle anyway"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 294.0,
+            "end": 304.0,
+            "text": " And gathering data in the right format  Is a very tricky challenge  Second is that you won't get labeled data  If you are doing a prediction task  Let's say you are doing a prediction"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 304.0,
+            "end": 314.24,
+            "text": " And you are getting a prediction  If you are doing a prediction task  Let's say you are making an image classifier  Or a cat-dog classifier  You can easily collect data"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 314.24,
+            "end": 324.24,
+            "text": " Let's say you are using someone's API  Let's say you are using a website called Flickr  You get images for free  You are downloading a lot of images from there  Or you are doing a web scraping from Google"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 324.24,
+            "end": 334.24,
+            "text": " You have a lot of images  But someone has to sit there  To label that this is a cat in the current image  And this is a cat in the current image  And this is a cat in the current image"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 334.48,
+            "end": 344.48,
+            "text": " Or this is a cat in the current image  And this is a dog in the current image  That is a tedious task  So again, the two points we have discussed  They were related to data"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 344.48,
+            "end": 354.48,
+            "text": " And there are a lot of other things related to data  Because whatever the challenges are  They will be in the form of data  Or in the form of algorithm  So the first was data collection"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 354.48,
+            "end": 364.72,
+            "text": " Because data is not easily available  Second, if you have data  Is it sufficient?  And if it is sufficient, is it labeled?  These things will trouble you a lot in the future"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 364.72,
+            "end": 374.72,
+            "text": " The third point is  Non-representative data  So sometimes what happens  Let's say you are solving a problem of linear regression  You will read linear regression later"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 374.72,
+            "end": 384.72,
+            "text": " By the way, where you do  If you have some data  And that is a linear sort of data  So if you  For a new given value"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 384.72,
+            "end": 394.96000000000004,
+            "text": " You have to predict y  So how do you do it? You draw a line here  Which best fits this data  Now the line that is being drawn  It is being drawn by looking at these points"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 394.96000000000004,
+            "end": 404.96000000000004,
+            "text": " Right?  But imagine the data you gathered  This was not complete data  Complete data was something like this  Now think about it"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 404.96000000000004,
+            "end": 414.96000000000004,
+            "text": " If you had this complete data  Then you would have drawn your line like this  Because there was not so much data  You chose this model  But the actual model"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 414.96000000000004,
+            "end": 425.2,
+            "text": " Should have been this  Because you do not have this data  So this problem is called non-representative data  It means in simple words  That you are going to solve a machine learning problem"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 425.2,
+            "end": 435.2,
+            "text": " But the data you have  Is half the story  And if you  After listening to half the story  If you have to give a conclusion"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 435.2,
+            "end": 445.2,
+            "text": " Then obviously your conclusion will be wrong  I can give you a very intuitive example  Let's say we have to do a survey in India  Which team will win the 2021 T20 World Cup  And guess what?"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 445.2,
+            "end": 455.44,
+            "text": " I did a survey in India  Now if I do a survey in India  Then obviously most of the people  Would say India will win  Because we will be biased towards Indian team"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 455.44,
+            "end": 465.44,
+            "text": " Right?  Sometimes what happens is  When you go to gather data  You don't gather from all the places  You pick it up from one place"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 465.44,
+            "end": 475.44,
+            "text": " So there is no proper representation of the problem  If you want to know  Which team will win the cricket world cup  Then you should do a survey in every country  Which team is playing"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 475.68,
+            "end": 485.68,
+            "text": " If you do a survey in India  Then you will get valid data  But if you do a survey in India  Then this is poor representation of data  And this can trouble you"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 485.68,
+            "end": 497.68,
+            "text": " If you don't have a proper representation of data  It will hamper your performance  This is called sampling noise  All the teams were playing  But who did the question?"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 497.68,
+            "end": 507.92,
+            "text": " Only India  This is sampling noise  Sometimes what you do  I will give you one example  You asked 200 fans in all the countries"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 507.92,
+            "end": 517.92,
+            "text": " Who will win the cricket world cup  Still everyone said India  The reason is that even in foreign countries  There are a lot of Indians  So again there is a problem"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 517.92,
+            "end": 527.92,
+            "text": " This is called sampling bias  When you are working on a lot of data  Even then  You didn't do the right sampling  You didn't do the representative sampling"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 527.92,
+            "end": 538.16,
+            "text": " You didn't give everyone an equal chance  What should you have done?  You should have asked 100 Indians  100 Pakistanis  100 Australians"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 538.16,
+            "end": 548.16,
+            "text": " No one should have been an Indian  Then you would have got the right representation of data  Again I am giving an example  When you do this practically  You will understand it better"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 548.16,
+            "end": 558.16,
+            "text": " But yes if you have  A problem in data representation  Then it is a big problem  Your result will not be right  The fourth point"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 558.16,
+            "end": 568.4,
+            "text": " Poor quality data  Data has a lot of outliers  Data has missing values  Data has abrupt values  Data has"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 568.4,
+            "end": 578.4,
+            "text": " Different values in different formats  And to correct all these things  It takes a lot of hard work  In fact it is said  If you are doing a machine learning project"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 578.4,
+            "end": 588.4,
+            "text": " Then 60% of the time  If you are giving  A project for a year  Then you spend about 8 months  Just to correct the quality of data"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 588.64,
+            "end": 598.64,
+            "text": " If you are doing a project for a year  Then you spend 8 months  Just to correct the quality of data  If your data quality is not right  Your machine learning algorithm"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 598.64,
+            "end": 608.64,
+            "text": " Can't do anything  It is reliant on data  And if data is not in the correct format  If the quality of data is poor  Your results are going to be poor"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 608.64,
+            "end": 618.88,
+            "text": " I hope this is very straight forward  And guess what  We will spend a lot of time on this  We will bring different types of garbage data  This is a very important aspect"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 618.88,
+            "end": 628.88,
+            "text": " Of any data scientist's job role  And you should know this  So yeah this is a proper challenge  That you will face in the future  Next is irrelevant features"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 628.88,
+            "end": 638.88,
+            "text": " Features means columns  So  The problem is very simple  You have some columns  That are not contributing in your analysis"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 638.88,
+            "end": 649.12,
+            "text": " They have no meaning  They are just existing there  In fact there is a famous dialogue in machine learning  It is not a dialogue  It is a proper phrase"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 649.12,
+            "end": 659.12,
+            "text": " Someone said  Garbage  In  Garbage  Out"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 659.12,
+            "end": 669.12,
+            "text": " If you put garbage in machine learning model  You will get garbage only  So if you are putting such features  That are not useful to you  Then you will get garbage only"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 669.12,
+            "end": 679.36,
+            "text": " In your output  Basically your model won't perform well  Let's give you an example  Let's say  You are doing this prediction"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 679.36,
+            "end": 689.36,
+            "text": " That  You are organizing a marathon  Let's say  A running marathon  And you have"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 689.36,
+            "end": 699.36,
+            "text": " Messaged a lot of people  To participate in that marathon  And you have  A lot of data of those people  Like their weight, height, age"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 699.36,
+            "end": 709.6,
+            "text": " And their location  And on that basis you want to predict  Who will participate in marathon and who won't  Right  So obviously the person who follows fitness"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 709.6,
+            "end": 719.6,
+            "text": " And wants to be healthy  Will participate in marathon  And has a higher chance of winning  In comparison to someone who is inclined to less fitness  Right"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 719.6,
+            "end": 729.6,
+            "text": " So what are the input columns here  Age  Weight  Height  Location"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 729.84,
+            "end": 739.84,
+            "text": " Location to be honest  Is not saying anything about your fitness  You can't say  That people from south India are more fit than people from north India  You can't say that"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 739.84,
+            "end": 749.84,
+            "text": " At least if you say it  You can't give conclusive data proof  So this location column  This is not going to add any value  To your analysis"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 749.84,
+            "end": 760.08,
+            "text": " So it is better to remove it  Irrelevant feature  Sometimes you combine two features  And convert it into a single feature  Like BMI"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 760.08,
+            "end": 770.08,
+            "text": " Why will you keep two different features  Make it BMI  One single thing will tell you a story of two things  And this is called feature engineering  You are going to do this a lot"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 770.08,
+            "end": 780.08,
+            "text": " Right  So irrelevant features are a big problem  You will get a lot of columns in your data  In the future  Who should keep it and who should not"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 780.08,
+            "end": 790.32,
+            "text": " This is a big challenge  And you learn this with experience  So yeah this is what I wanted to tell you  Next is over fitting  So what is the funda of over fitting"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 790.32,
+            "end": 800.32,
+            "text": " You trained a machine learning model on a data  And that machine learning model  Retained that data  Retained means  It"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 800.32,
+            "end": 810.32,
+            "text": " It didn't learn the concepts  Didn't understand the story behind it  Just retained the things dialogue by dialogue  So now if you give it a new data  Then its performance"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 810.32,
+            "end": 820.5600000000001,
+            "text": " Will not be good on new data  Because it only knows to work on old data  This thing is known as over fitting  And it is a big villain in machine learning  When you will read any algorithm"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 820.5600000000001,
+            "end": 832.5600000000001,
+            "text": " You will have to read it with a concern  That when will over fitting happen  Because over fitting happens  I will give you an example of over fitting  Let's say you enter a city"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 832.5600000000001,
+            "end": 842.5600000000001,
+            "text": " Like I came to Gurgaon  And I went to a movie hall  To watch a movie  And I asked how much is the ticket  He said 1200 rupees"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 842.8,
+            "end": 852.8,
+            "text": " I came out  And I thought  Everything is expensive in Gurgaon  This is not necessary  I just watched a movie"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 852.8,
+            "end": 862.8,
+            "text": " But what I generalized  Everything is expensive  We human beings do this a lot  About everything  Machine learning models do this"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 862.8,
+            "end": 873.04,
+            "text": " They hold the data patterns  And they think everything is like this  But it is not  I will give you an example  You have"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 873.04,
+            "end": 887.04,
+            "text": " Some data like this  Some data like this  Now  Your machine learning model  Calculated this function"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 887.04,
+            "end": 899.04,
+            "text": " Calculated this function  This was the training data  And it calculated this function  And you can clearly see  It is trying to touch every training point"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 899.28,
+            "end": 911.28,
+            "text": " Which clearly indicates  That over fitting is happening  Actually this data should have looked like this  Something like this  Something like this"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 911.28,
+            "end": 921.28,
+            "text": " I didn't draw it properly  But this is the proper curve  But our model  The blue one  Got serious about the training data"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 921.28,
+            "end": 931.52,
+            "text": " And started working on it  Because of which if you give it new training points  It won't give a good result  So over fitting is a big problem  And there are many ways to remove it"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 931.52,
+            "end": 941.52,
+            "text": " But I wanted to tell you  That something like this is going to happen in your life  Next is under fitting  Under fitting  Is just opposite of"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 941.52,
+            "end": 951.52,
+            "text": " Over fitting  Where you don't think much  And  You just make a small opinion  Like if we talk in terms of machine learning"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 951.52,
+            "end": 963.52,
+            "text": " So if you have  Points like this  Like this  So your machine learning model said  Here is my model"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 963.52,
+            "end": 973.52,
+            "text": " Very simplistic  Not good  It won't give good results on training data  Nor on new data  Which you have to predict"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 973.52,
+            "end": 983.52,
+            "text": " So whenever you are working on machine learning model  You have to always  Use your brain  Because when I was doing it for the first time  My accuracy used to be 100%"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 983.52,
+            "end": 993.76,
+            "text": " I used to be very happy  It shows that over fitting is happening  So you have to avoid all these things  In future  Now coming to the 8th point"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 993.76,
+            "end": 1003.76,
+            "text": " Software integration  At the end  When you are working on machine learning problem  So the end goal is  That it will help the user"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1003.76,
+            "end": 1013.76,
+            "text": " By becoming a part of the software  Be it be a recommender system  Or I don't know  Your  Any algorithm"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1014.0,
+            "end": 1024.0,
+            "text": " Like loan  Default test  Or defense related  At the end  It is made to help the user"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1024.0,
+            "end": 1034.0,
+            "text": " Right  And it will help the user  By becoming a part of the software  Machine learning is not separate  It is inside the software"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1034.0,
+            "end": 1044.24,
+            "text": " Now when you make machine learning model  The second important thing  Is to integrate it  Right  Because"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1044.24,
+            "end": 1054.24,
+            "text": " The problem with software is  That it has different platforms  Windows, Android  Linux  Java OS"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1054.24,
+            "end": 1064.24,
+            "text": " Old operating systems  Desktop operating systems  Server operating systems  There are so many platforms  Right"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1064.24,
+            "end": 1074.48,
+            "text": " You have to make sure  Actually you don't do it  But you have to contribute  Integrate your machine learning model  Now in today's date"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1074.48,
+            "end": 1084.48,
+            "text": " Machine learning is not a very old technology  I mean it is a old technology  But it has become famous recently  So many software  Platforms don't support it"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1084.48,
+            "end": 1094.48,
+            "text": " Like Java  Java is such a famous programming language  But still  Machine learning is not possible in Java  JavaScript"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1094.48,
+            "end": 1104.72,
+            "text": " The front end web development  Is based on JavaScript  Recently TensorFlow has launched  JS library  So if you want to"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1104.72,
+            "end": 1114.72,
+            "text": " Enter machine learning in a washing machine  Or a drone  Or in Arduino  You have to do a lot of hacking  So that the model works"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1114.72,
+            "end": 1124.72,
+            "text": " It is not stable  So software integration is a difficult task  And one machine learning model  Should work on all the platforms  It is a very challenging task"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1124.72,
+            "end": 1134.96,
+            "text": " Students generally become happy by making machine learning models  But I always tell them to make end to end products  Product means  User should be able to use it  So convert it to a website"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1134.96,
+            "end": 1144.96,
+            "text": " Or an android app  If possible, run it on Arduino  Do things that your user can use directly  And this is a very challenging task  In today's date of machine learning"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1144.96,
+            "end": 1154.96,
+            "text": " And I am sure in the next 5-10 years  It will be a little easier  Because libraries will be available for every platform  Which will be compatible with each other  This is also a big problem"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1155.2,
+            "end": 1165.2,
+            "text": " Because you have to do different things for everything  Quite difficult  Next is offline learning and deployment  I told you about offline learning  It is called batch learning"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1165.2,
+            "end": 1175.2,
+            "text": " Means  Your model  Once it is trained and goes to the server  And then it is not updated  If you want to update it"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1175.2,
+            "end": 1185.44,
+            "text": " Then bring it back offline  Train it on new data and upload it on the server  Now this whole process  There are many problems  I discussed in the last video"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1185.44,
+            "end": 1195.44,
+            "text": " Because you want  Your model to be constantly updated  Which we call online learning  That is a little difficult  We saw that in that video"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1195.44,
+            "end": 1205.44,
+            "text": " Second, deployment takes a lot of cost  And it is very difficult  Deployment is a very difficult task  And today's date, your leading providers  AWS"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1205.44,
+            "end": 1215.68,
+            "text": " Google cloud platform or Azure  They are providing those services  Where you  Can deploy machine learning software  Can give it to your users"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1215.68,
+            "end": 1225.68,
+            "text": " But to be honest  It is not as stable as  Software  Things work well  It is still a nascent stage"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1225.68,
+            "end": 1235.68,
+            "text": " And  It is challenging  When you go to production and do deployment  Monitoring in real time  You will realize that yes, it is a little hard"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1235.68,
+            "end": 1245.92,
+            "text": " And maybe a little improvement  Is needed from the side of these companies  So this is also a challenge  Which is likely to be fixed in 5-10 years  The last challenge is"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1245.92,
+            "end": 1255.92,
+            "text": " Cost involved  And I didn't understand this until  I deployed my own models  On the cloud  Trust me guys, if you are doing things on a larger scale"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1255.92,
+            "end": 1265.92,
+            "text": " Means for a big company  If you are making projects  And products and deploying it  And on a daily basis  Your 10,000-1,00,000 users"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1265.92,
+            "end": 1276.16,
+            "text": " Are using the software where your machine learning model is running  You won't even realize  From which places  Your money will be spent  I will put a link in the video"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1276.16,
+            "end": 1286.16,
+            "text": " To a paper  Where a person has done a proper analysis  The name of the paper is  The cost of AI  When people research machine learning"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1286.16,
+            "end": 1296.16,
+            "text": " They get very carried away  And happily make models  And new tricks and techniques  But when they are brought to the server  So this much of money"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1296.4,
+            "end": 1306.4,
+            "text": " Is spent on the server  So this much of hidden costs  Is spent  So that your company  Won't allow you for a lot of things"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1306.4,
+            "end": 1316.4,
+            "text": " So in today's date  Since machine learning  Is a nascent technology  So everything is not optimized  And optimizing"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1316.4,
+            "end": 1326.64,
+            "text": " Is a big challenge  So after watching  This video  One thing I would like you to learn  Is that whenever you are learning machine learning"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1326.64,
+            "end": 1336.64,
+            "text": " Always make sure  That after learning  Do one extra step  And that is  Convert the machine learning model into a proper software product"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1336.64,
+            "end": 1346.64,
+            "text": " And that product  Deploy it on the server  And send it to the actual users  So that they use it  So that you have the experience"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1346.64,
+            "end": 1356.88,
+            "text": " Of running and making an end-to-end product  And this is the biggest challenge  In machine learning in today's date  In fact, a very dedicated field  Has emerged"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1356.88,
+            "end": 1366.88,
+            "text": " It is called ML Ops  This is a very famous field  That is slowly becoming a part of the machine learning space  Like DevOps  Where you put software products"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1366.88,
+            "end": 1376.88,
+            "text": " On the server  And handle their expenses  And do the load balancing  It is called DevOps  Similarly, the same thing"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1376.88,
+            "end": 1387.1200000000001,
+            "text": " When you keep the machine learning software  On the server  It is called ML Ops  And this is a very growing field  So that is why I am suggesting you"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1387.1200000000001,
+            "end": 1397.1200000000001,
+            "text": " To pay attention to all these things  With that  This discussion  Is over  And we will discuss a few more points"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1397.1200000000001,
+            "end": 1407.1200000000001,
+            "text": " In the next 2-3 days  And after that  We will start the practical part of this course  So yeah  That's it"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1407.1200000000001,
+            "end": 1417.36,
+            "text": " If you are following this series  Please consider subscribing  If possible  You can share this video with your friends  Who want to learn machine learning"
+        },
+        {
+            "number": "5",
+            "title": "Challenges in Machine Learning ",
+            "start": 1417.36,
+            "end": 1421.36,
+            "text": " Yeah, that's it for today's video  Thanks for watching"
+        }
+    ],
+    "text": " Hello guys, welcome to my youtube channel This is 100 days of machine learning and today is day 7 So till now we have talked about many things What is machine learning, AI, Machine learning What is the difference between deep learning What are the types of machine learning Now since we are moving ahead and slowly we are moving towards coding and how to use data to make machine learning models But before that I would like you to know one thing And that is what challenges you will face in the future So today's video will be all about challenges in machine learning I will tell you 10 important points Which you will face in the future videos or in your career Whenever you are working on a machine learning project So let's start with today's video So let's start The first point is data collection So we already know that machine learning is all about learning from data If you don't have data then what's the point of doing machine learning So when you do machine learning, you have data At least when you are doing this course or you are making small projects at the college level So you get data very easily You will get data from different sources in the form of CSV file format You will get it from Kaggle or from any other website Or probably your teachers or your seniors will give you that data But when you are doing actual machine learning for some company Then data accumulation or data gathering is actually quite difficult In that case what you have to do is You can either fetch data from an API Or you can do web scraping These are two famous approaches to collect data But when you collect data here, there are some challenges Because you are using a code to get a lot of data from another server There can be a lot of issues We will learn data gathering in the future in both these ways I will tell you what problems can happen there But yeah, this step is a problem in machine learning If you don't have ready-made data Then gathering data is a difficult piece of task The next one is insufficient data, labeled data So in machine learning, you will learn one thing gradually Suppose you have two algorithms I will show you what I am trying to tell you Let's say you have two algorithms Algorithm A and Algorithm B And Algorithm A is a much better algorithm than Algorithm B But Algorithm A has got just 100 rows of data Whereas Algorithm B has got 10 lakh rows of data They are working on the same problem But the algorithm is different and the amount of data is different But they are solving the same problem Which model do you think will perform better? I will call their collection M1 And I will call this collection M2 Which one will perform better? M1 or M2? The answer is M2 will perform better Even though Algorithm B is not as good as Algorithm A But since we have more data Our Algorithm B's performance will trump Algorithm A's performance In fact, there was a very interesting study on this A paper was published by some very intelligent people They were working on NLP And in NLP, they were trying to build models which were trying to figure out where to use the words TO and TOO They were making a model on this And they created a very big data set To do this After that, they tried different algorithms on that data set Some of the algorithms were good Some of the algorithms were not good Like KNN type They used Naive Bayes and other algorithms And guess what? They realized that if you have a lot of data It doesn't matter which algorithm you are using This is called unreasonable effectiveness of data If you have huge amounts of data To be honest, the algorithm doesn't matter that much But guess what? Not everyone has that much data We have data on small or medium level That is why algorithm matters in today's time But the point to discuss is this If you have insufficient data You will struggle anyway And gathering data in the right format Is a very tricky challenge Second is that you won't get labeled data If you are doing a prediction task Let's say you are doing a prediction And you are getting a prediction If you are doing a prediction task Let's say you are making an image classifier Or a cat-dog classifier You can easily collect data Let's say you are using someone's API Let's say you are using a website called Flickr You get images for free You are downloading a lot of images from there Or you are doing a web scraping from Google You have a lot of images But someone has to sit there To label that this is a cat in the current image And this is a cat in the current image And this is a cat in the current image Or this is a cat in the current image And this is a dog in the current image That is a tedious task So again, the two points we have discussed They were related to data And there are a lot of other things related to data Because whatever the challenges are They will be in the form of data Or in the form of algorithm So the first was data collection Because data is not easily available Second, if you have data Is it sufficient? And if it is sufficient, is it labeled? These things will trouble you a lot in the future The third point is Non-representative data So sometimes what happens Let's say you are solving a problem of linear regression You will read linear regression later By the way, where you do If you have some data And that is a linear sort of data So if you For a new given value You have to predict y So how do you do it? You draw a line here Which best fits this data Now the line that is being drawn It is being drawn by looking at these points Right? But imagine the data you gathered This was not complete data Complete data was something like this Now think about it If you had this complete data Then you would have drawn your line like this Because there was not so much data You chose this model But the actual model Should have been this Because you do not have this data So this problem is called non-representative data It means in simple words That you are going to solve a machine learning problem But the data you have Is half the story And if you After listening to half the story If you have to give a conclusion Then obviously your conclusion will be wrong I can give you a very intuitive example Let's say we have to do a survey in India Which team will win the 2021 T20 World Cup And guess what? I did a survey in India Now if I do a survey in India Then obviously most of the people Would say India will win Because we will be biased towards Indian team Right? Sometimes what happens is When you go to gather data You don't gather from all the places You pick it up from one place So there is no proper representation of the problem If you want to know Which team will win the cricket world cup Then you should do a survey in every country Which team is playing If you do a survey in India Then you will get valid data But if you do a survey in India Then this is poor representation of data And this can trouble you If you don't have a proper representation of data It will hamper your performance This is called sampling noise All the teams were playing But who did the question? Only India This is sampling noise Sometimes what you do I will give you one example You asked 200 fans in all the countries Who will win the cricket world cup Still everyone said India The reason is that even in foreign countries There are a lot of Indians So again there is a problem This is called sampling bias When you are working on a lot of data Even then You didn't do the right sampling You didn't do the representative sampling You didn't give everyone an equal chance What should you have done? You should have asked 100 Indians 100 Pakistanis 100 Australians No one should have been an Indian Then you would have got the right representation of data Again I am giving an example When you do this practically You will understand it better But yes if you have A problem in data representation Then it is a big problem Your result will not be right The fourth point Poor quality data Data has a lot of outliers Data has missing values Data has abrupt values Data has Different values in different formats And to correct all these things It takes a lot of hard work In fact it is said If you are doing a machine learning project Then 60% of the time If you are giving A project for a year Then you spend about 8 months Just to correct the quality of data If you are doing a project for a year Then you spend 8 months Just to correct the quality of data If your data quality is not right Your machine learning algorithm Can't do anything It is reliant on data And if data is not in the correct format If the quality of data is poor Your results are going to be poor I hope this is very straight forward And guess what We will spend a lot of time on this We will bring different types of garbage data This is a very important aspect Of any data scientist's job role And you should know this So yeah this is a proper challenge That you will face in the future Next is irrelevant features Features means columns So The problem is very simple You have some columns That are not contributing in your analysis They have no meaning They are just existing there In fact there is a famous dialogue in machine learning It is not a dialogue It is a proper phrase Someone said Garbage In Garbage Out If you put garbage in machine learning model You will get garbage only So if you are putting such features That are not useful to you Then you will get garbage only In your output Basically your model won't perform well Let's give you an example Let's say You are doing this prediction That You are organizing a marathon Let's say A running marathon And you have Messaged a lot of people To participate in that marathon And you have A lot of data of those people Like their weight, height, age And their location And on that basis you want to predict Who will participate in marathon and who won't Right So obviously the person who follows fitness And wants to be healthy Will participate in marathon And has a higher chance of winning In comparison to someone who is inclined to less fitness Right So what are the input columns here Age Weight Height Location Location to be honest Is not saying anything about your fitness You can't say That people from south India are more fit than people from north India You can't say that At least if you say it You can't give conclusive data proof So this location column This is not going to add any value To your analysis So it is better to remove it Irrelevant feature Sometimes you combine two features And convert it into a single feature Like BMI Why will you keep two different features Make it BMI One single thing will tell you a story of two things And this is called feature engineering You are going to do this a lot Right So irrelevant features are a big problem You will get a lot of columns in your data In the future Who should keep it and who should not This is a big challenge And you learn this with experience So yeah this is what I wanted to tell you Next is over fitting So what is the funda of over fitting You trained a machine learning model on a data And that machine learning model Retained that data Retained means It It didn't learn the concepts Didn't understand the story behind it Just retained the things dialogue by dialogue So now if you give it a new data Then its performance Will not be good on new data Because it only knows to work on old data This thing is known as over fitting And it is a big villain in machine learning When you will read any algorithm You will have to read it with a concern That when will over fitting happen Because over fitting happens I will give you an example of over fitting Let's say you enter a city Like I came to Gurgaon And I went to a movie hall To watch a movie And I asked how much is the ticket He said 1200 rupees I came out And I thought Everything is expensive in Gurgaon This is not necessary I just watched a movie But what I generalized Everything is expensive We human beings do this a lot About everything Machine learning models do this They hold the data patterns And they think everything is like this But it is not I will give you an example You have Some data like this Some data like this Now Your machine learning model Calculated this function Calculated this function This was the training data And it calculated this function And you can clearly see It is trying to touch every training point Which clearly indicates That over fitting is happening Actually this data should have looked like this Something like this Something like this I didn't draw it properly But this is the proper curve But our model The blue one Got serious about the training data And started working on it Because of which if you give it new training points It won't give a good result So over fitting is a big problem And there are many ways to remove it But I wanted to tell you That something like this is going to happen in your life Next is under fitting Under fitting Is just opposite of Over fitting Where you don't think much And You just make a small opinion Like if we talk in terms of machine learning So if you have Points like this Like this So your machine learning model said Here is my model Very simplistic Not good It won't give good results on training data Nor on new data Which you have to predict So whenever you are working on machine learning model You have to always Use your brain Because when I was doing it for the first time My accuracy used to be 100% I used to be very happy It shows that over fitting is happening So you have to avoid all these things In future Now coming to the 8th point Software integration At the end When you are working on machine learning problem So the end goal is That it will help the user By becoming a part of the software Be it be a recommender system Or I don't know Your Any algorithm Like loan Default test Or defense related At the end It is made to help the user Right And it will help the user By becoming a part of the software Machine learning is not separate It is inside the software Now when you make machine learning model The second important thing Is to integrate it Right Because The problem with software is That it has different platforms Windows, Android Linux Java OS Old operating systems Desktop operating systems Server operating systems There are so many platforms Right You have to make sure Actually you don't do it But you have to contribute Integrate your machine learning model Now in today's date Machine learning is not a very old technology I mean it is a old technology But it has become famous recently So many software Platforms don't support it Like Java Java is such a famous programming language But still Machine learning is not possible in Java JavaScript The front end web development Is based on JavaScript Recently TensorFlow has launched JS library So if you want to Enter machine learning in a washing machine Or a drone Or in Arduino You have to do a lot of hacking So that the model works It is not stable So software integration is a difficult task And one machine learning model Should work on all the platforms It is a very challenging task Students generally become happy by making machine learning models But I always tell them to make end to end products Product means User should be able to use it So convert it to a website Or an android app If possible, run it on Arduino Do things that your user can use directly And this is a very challenging task In today's date of machine learning And I am sure in the next 5-10 years It will be a little easier Because libraries will be available for every platform Which will be compatible with each other This is also a big problem Because you have to do different things for everything Quite difficult Next is offline learning and deployment I told you about offline learning It is called batch learning Means Your model Once it is trained and goes to the server And then it is not updated If you want to update it Then bring it back offline Train it on new data and upload it on the server Now this whole process There are many problems I discussed in the last video Because you want Your model to be constantly updated Which we call online learning That is a little difficult We saw that in that video Second, deployment takes a lot of cost And it is very difficult Deployment is a very difficult task And today's date, your leading providers AWS Google cloud platform or Azure They are providing those services Where you Can deploy machine learning software Can give it to your users But to be honest It is not as stable as Software Things work well It is still a nascent stage And It is challenging When you go to production and do deployment Monitoring in real time You will realize that yes, it is a little hard And maybe a little improvement Is needed from the side of these companies So this is also a challenge Which is likely to be fixed in 5-10 years The last challenge is Cost involved And I didn't understand this until I deployed my own models On the cloud Trust me guys, if you are doing things on a larger scale Means for a big company If you are making projects And products and deploying it And on a daily basis Your 10,000-1,00,000 users Are using the software where your machine learning model is running You won't even realize From which places Your money will be spent I will put a link in the video To a paper Where a person has done a proper analysis The name of the paper is The cost of AI When people research machine learning They get very carried away And happily make models And new tricks and techniques But when they are brought to the server So this much of money Is spent on the server So this much of hidden costs Is spent So that your company Won't allow you for a lot of things So in today's date Since machine learning Is a nascent technology So everything is not optimized And optimizing Is a big challenge So after watching This video One thing I would like you to learn Is that whenever you are learning machine learning Always make sure That after learning Do one extra step And that is Convert the machine learning model into a proper software product And that product Deploy it on the server And send it to the actual users So that they use it So that you have the experience Of running and making an end-to-end product And this is the biggest challenge In machine learning in today's date In fact, a very dedicated field Has emerged It is called ML Ops This is a very famous field That is slowly becoming a part of the machine learning space Like DevOps Where you put software products On the server And handle their expenses And do the load balancing It is called DevOps Similarly, the same thing When you keep the machine learning software On the server It is called ML Ops And this is a very growing field So that is why I am suggesting you To pay attention to all these things With that This discussion Is over And we will discuss a few more points In the next 2-3 days And after that We will start the practical part of this course So yeah That's it If you are following this series Please consider subscribing If possible You can share this video with your friends Who want to learn machine learning Yeah, that's it for today's video Thanks for watching"
+}

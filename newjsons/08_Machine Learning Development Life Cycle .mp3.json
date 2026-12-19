@@ -1,0 +1,271 @@
+{
+    "chunks": [
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 0.0,
+            "end": 32.0,
+            "text": " Hello guys, welcome to my YouTube channel. This is 100 days of machine learning and today is day 9  and today we are going to cover a very important topic which is Machine Learning Development Life Cycle  and this is a very important topic, let me tell you why. Till now all the topics we have covered  were either focusing on why or what, why and what, we were focusing on these two questions till now  this will be the first video which will focus on the question how, how to do it."
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 32.0,
+            "end": 63.0,
+            "text": " So from here to be honest, we are entering the how part of machine learning, how machine learning is done  and guess what, this particular video is important because the things we will discuss here  will be the basis for the upcoming videos. So this is like a road map for the upcoming videos  91 videos will be coming from this video only, so trust me it's very important.  So let's focus on this video, let's start the discussion."
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 63.0,
+            "end": 95.0,
+            "text": " So before starting, let me give you some background that why are we reading this topic.  So if you are a computer science student or if you pick up any book in computer science  then you have to read a topic there, it's called software engineering, it's a subject  probably in your 6th or 7th sem and people find that subject very boring honestly  but there is a topic there which you have to read and you should read it, it's called SDLC"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 95.0,
+            "end": 127.0,
+            "text": " maybe you have heard the name, SDLC stands for Software Development Life Cycle  So if you are in a company as a software developer and you are making a software product for that company  then you have to follow that SDLC, how a software product is made from start to end  that thing has a guideline SDLC, now since machine learning is new and across industry  different people in different companies are making machine learning based software products"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 127.0,
+            "end": 164.0,
+            "text": " so researchers thought that there should be a common pattern, procedure, process  by using which everyone should get a guideline that ok, machine learning software is made like this  and then came this concept, it's called MLDLC which stands for Machine Learning Development Life Cycle  just like software development life cycle, exactly like that machine learning development life cycle  so what is MLDLC, it's a set of guidelines which you have to follow whenever you make a machine learning based software product"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 164.0,
+            "end": 197.0,
+            "text": " here you will get all the guidelines which will guide you from idea to product, complete process will tell you  and that is why this video is extremely important because we students as beginners what we do is  we make a mistake, what is our mistake, we just train the model, remove the accuracy and leave it  we feel our work is done, but when you sit in interviews then you get to know that such candidates are being searched  who have the experience of making end to end product and whoever wants to make end to end product"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 197.0,
+            "end": 229.0,
+            "text": " should know this topic and that is why this topic is important, whatever we will cover in this topic  in fact we will cover 9 different steps, so we will make 90 videos from these 9 steps  so that is why this video is very important, we will focus on this, so I am going to discuss 9 steps  which comes under MLDLC, it's a tongue twister type name but there are 9 steps  if you refer to any other video or text book then there may be number of steps less or more"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 229.0,
+            "end": 261.0,
+            "text": " because it is not properly defined yet, because machine learning is a new technology  so everyone is not agreeing on common things but try to understand core idea, you will get same core idea everywhere  so if I am telling 9 and someone else is telling 10, it means the same, so let's start with MLDLC  let's read all the steps one by one, so the idea is very simple that you have to make a software product  which has machine learning, it could be anything, it could be a recommender system for your website"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 261.0,
+            "end": 295.0,
+            "text": " it could be a loan prediction model for your bank, it could be user's marks in a school, anything can happen  any type of software product you are making in which machine learning is going to be used  so how will you proceed, we are starting this discussion, step 1 is framing the problem  means if you have to make something then you have to decide some things first, then only you can move forward  because you are not making a school project or college project, you are working for a company"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 295.0,
+            "end": 330.0,
+            "text": " and that company is serving its clients or customers, there you can't just start it  midway you realize that you thought something wrong, let's start again, you can't do so because  there is a cost, so while starting it's your responsibility to frame your problem correctly  here you decide what exactly is the problem, what to solve, who are your customers, how much will be the cost  how many people's team is required, how will the end product look like, the machine learning model you have to implement"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 330.0,
+            "end": 364.0,
+            "text": " is it supervised or unsupervised, the machine learning model you have to implement will it run in offline mode  or batch mode, what type of algorithms will help you, where will your data come from  you try to answer all these questions at this stage so that you get a mental idea that what to do next  when you do all this properly, framing the problem properly then only you proceed on to the second stage  which is gathering the data, if you are working on a machine learning project then you need data"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 364.0,
+            "end": 399.0,
+            "text": " without data machine learning is not possible, now data in our case is very easy  when we are doing projects at college level or school level, we get our data from Kaggle  or someone gives us a deal or we download it from internet but in the case of companies it's not like that  data could be very specific and it's not easily available, so I had discussed with you that data can come from different sources  or you can get it directly from CSV files, then there is no problem but sometimes you have to get data from an API"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 399.0,
+            "end": 440.0,
+            "text": " means you hit on an API, write a python code and fetch the data in JSON format and convert that JSON format  in your preferred format which is generally CSV file, sometimes your data is not publicly available  in any website, in that case what you do is you do web scraping, you scrape the data of that website  like there is a website called Trivago.com where you get details of hotels, so what they do is they web scrape the data  they fetch data from different hotels websites by using python code or you might have seen this"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 440.0,
+            "end": 470.0,
+            "text": " there are many websites which show the price of product on different e-commerce websites  they always show you dynamically by fetching, so there also web scraping is happening  sometimes your database has your data but you can't run machine learning models on this database  because this is a running database, if something goes wrong here then your website can get down  so what you do is you make a data warehouse from this, you might have heard of it, here one thing is used"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 470.0,
+            "end": 515.0,
+            "text": " ETL, extract, transform, load, we will study all this later and from this data warehouse you fetch data and do your work  sometimes your data is in spark type tool, in clusters, big data basically, if it is very big data then it is in different clusters  so you fetch data through those clusters and do your work, in short, getting your data is very important stage  because without it work will not be possible, so getting data and storing it in the right form so that you can start your work  that is step no. 2, so we just discussed data gathering, then comes the third stage, data pre-processing"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 515.0,
+            "end": 556.0,
+            "text": " now if you are getting data from external sources then data is bound to be unclean or dirty data  which you can't use directly, in machine learning model you can't pass on that data directly  because results are not good, there can be many issues in data, structural issues, missing data, outliers, noisy data  data is coming from different sources and not compatible with each other, number of columns are different, many types of data can cause problem  so here what you have to do is you have to do pre-processing, pre-processing means changes before processing"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 556.0,
+            "end": 616.0,
+            "text": " now here there are many things, first of all you remove duplicates, you remove missing values, you remove outliers  you scale the values, sometimes what happens is the value in input column is big and in other column is small  so your machine learning algorithm is all about mathematics, distances have to be calculated, so there will be no logic of distances  if one number is in crores and other in decimals, so you bring values by scaling down, this is called standardization  so you do many tasks like this, the key idea is to bring your data in such a format which your machine learning algorithm can easily consume"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 616.0,
+            "end": 653.0,
+            "text": " that is the core idea of this step, this step is known as data pre-processing  after that comes a very important step which is called exploratory data analysis or it is called EDA  so what is the idea of EDA, you can understand from the name, data analysis word is there, means you analyze data  means you try to study the relationship between input and output, the whole idea is that since you have to make a prediction  or machine learning based software, so before that you should know what is there in your data"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 653.0,
+            "end": 703.0,
+            "text": " if you don't know that then you won't be able to make a model, so this whole stage is where you have to do many experiments with data  you have to extract the relationships hidden in the data, so here you plot graphs, you do visualization  you do different type of analysis, here you do univariate analysis, univariate analysis means you do independent analysis on every column  how much mean is there in every column, how much standard deviation is there, what kind of curve is following, then you do bivariate analysis  means you analyze two columns together, sometimes you do multivariate analysis where you analyze 3-4 columns together"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 703.0,
+            "end": 747.0,
+            "text": " so that you can understand the relationship between them, here you write outlier detection code  here also you do outlier detection, here if you have imbalanced data then you try to convert it into balanced data set  imbalanced data set means if you are solving image classification problem, you have to classify image  so you have many images of cats and dogs, so this is imbalanced data set, so you handle this  so the whole idea is that you put a concrete idea about your data in your mind so that you can do the next steps easily"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 747.0,
+            "end": 780.0,
+            "text": " because it is simple, if you are going to do something then you should have a fundamental understanding of it  so this EDA step becomes very important and many people spend a lot of time on it  because the more time you spend here, the easier your work becomes, you might have heard that saying  if you have to cut a tree in 6 hours, then you should spend 4 hours sharpening your cutting tool  because if you spend more time there, then you will take less time to cut the tree"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 780.0,
+            "end": 816.0,
+            "text": " so here the fundamentals are that if you want to make a machine learning based model, then you should know as much as you can about data  so that when you have to do decision making about things, it becomes easy because you have a good understanding of data  so I hope you are understanding this 4th step, next step is feature engineering and selection  so features means input columns, I have told you this before that there are two things input and output  so input is called feature and features are very important because your output depends on input"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 816.0,
+            "end": 863.0,
+            "text": " so the idea of feature engineering is that you create some new columns according to you so that it becomes easy in your analysis  for example, you are making a machine learning model of house price detection and you have input, square feet area, number of rooms, number of bathrooms  and you don't have square feet, you just have number of rooms, number of bathrooms, locality, so you will remove number of rooms and number of bathrooms  and you will create a new column instead of square feet which is actually a representation of both of them  but what is the benefit, now you have one column instead of two, so this is called feature engineering where you create new features"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 863.0,
+            "end": 904.0,
+            "text": " or you make some intelligent changes in existing features which makes your analysis easy, we will shoot 3-4 videos on this  because this is one of the most important techniques that people use in this entire workflow, then there is something called feature selection  so sometimes you have a lot of features like 100-200 type of features, there you have to do that you can't move forward with all the features  because there are two reasons, first reason is that so many features are not helpful, it is not necessary that every input impacts output  so what you have to do is that those things which are not impacting your output, you have to remove those type of columns and features"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 904.0,
+            "end": 941.0,
+            "text": " so you select features and second reason for removing is that more the number of columns, more time it takes to train your model  so you want to reduce that time also, so feature engineering and feature selection is something that is very very crucial  very very important in this flow and we will cover 5-6 videos on this in future, there are different techniques  I will tell you different techniques, at this point you just understand that changing input columns in a different way  or removing some important columns from them that is known as feature engineering and feature selection"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 941.0,
+            "end": 990.0,
+            "text": " ok now once you are sure about your data, you have cleaned your data, you have made all your features, so now you are ready to train your model  so now what you do is that you bring different algorithms, machine learning has different algorithms, you bring different type of algorithms  and by giving your data to everyone, you train those algorithms, generally no one does that that they are training only one algorithm  because to be honest everyone knows that one algorithm is good for one type of data but you never know which algorithm is good for a particular data  like I am saying that there is an algorithm called Naive Bayes which performs very well on text data but then it is possible that"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 990.0,
+            "end": 1036.0,
+            "text": " some other algorithm performs well so you never know, you have all these tools available, your job is to run them all and then decide which one to use  so in the phase of model training, you bring different algorithms, generally different families of algorithms, you are using neural network  you are using ensemble techniques, you are using linear techniques, you are using kernel based methods and you bring everyone's results  so that you can finally decide which model to use, so in this second stage is called evaluation, ignore spelling mistakes  in evaluation stage, you evaluate all the models, now there are different ways to evaluate, you have some metrics, performance metrics"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 1036.0,
+            "end": 1078.0,
+            "text": " on the basis of which you decide which model is performing well, now there are different metrics, in case of classification, there is accuracy score  in case of regression, there is mean squared error, in case of clustering, there is down's index, we will read all these metrics slowly  the work of all these metrics is that they tell how well your models are working, so this whole evaluation becomes very important  and with this evaluation, we understand which model we have to use in the end, after that finally you do model selection  in model selection, you pick one or multiple algorithms and then tune their parameters, every algorithm has parameters"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 1078.0,
+            "end": 1121.0,
+            "text": " parameters are their settings, you tune their settings, like you are watching TV, you tune the settings according to you  like you are watching late night movie, you will change the picture mode, sound mode, you will increase the volume, so when you are selecting  a final model, you tune its best parameters so that its performance improves, now this is called hyper parameter tuning  we will shoot 2-3 videos on this, then sometimes you do, there is a thing called ensemble learning, if you go to my channel  so I have made videos on this in detail, in ensemble learning, what happens is that sometimes, not sometimes, but very frequently"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 1121.0,
+            "end": 1155.0,
+            "text": " you combine multiple machine learning algorithms and make a new powerful method, make a new powerful algorithm  there are different techniques in this, bagging, boosting, stacking, cascading, there are different techniques  and the core funda of these techniques is that you have multiple models and you combine them to make a powerful model  so generally what happens is when you use ensemble learning, your performance improves, so trust me this is one of the steps  which you always do, you train a lot of models, evaluate them, tune their hyper parameters and then put ensemble learning"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 1155.0,
+            "end": 1211.0,
+            "text": " so what happens is that you get a very powerful model in the end, now when you have this much, now you have a machine learning model  which can do prediction, now here the thing doesn't end, now your main work starts, now you have to convert this into a software  so that users can use it, now that software can be website, mobile app, desktop app, so what you generally do  is that you make a file from that model, which is generally a binary file, binary file means it's not a text file  different tools are used for this, like pickle is a tool, now what you do by taking this file, you convert it into an API"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 1211.0,
+            "end": 1259.0,
+            "text": " I hope you know what is API, API is a URL where if you give correct input, it will give you JSON data, so what will happen  the user will give an input through a form in your website, this input will be given to your python app on your server  and that python app will send that input to this API, here you have a binary file, which will be given a prediction as soon as you give correct input  and you will show this prediction in JSON format to the user, now it might sound complex but trust me it's not that difficult  we will do this also, we will make some end to end websites, where you will see that the machine learning model you are making"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 1259.0,
+            "end": 1312.0,
+            "text": " it will answer the user as a website, so this is called model deployment, here you take these models and put it on the server  either you use Heroku or you use AWS or GCP, Google Cloud Platform, we will use all of these, so your model is online  and now it is serving the user's request, after doing this, you do testing, testing means beta testing, beta testing means  if you have a lot of users, then you roll out the changes to your loyal customers, you might have noticed that whenever  there is an upgrade in the software, not everyone gets it at the same time, so what you will do is you will send new features to trusted customers"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 1312.0,
+            "end": 1352.0,
+            "text": " and you will take feedback from them, here a very interesting technique is used which is called A-B testing, it is very famous  we will make a video on this also, what is A-B testing, and after doing A-B testing, you decide that the model you made  is working properly, if it is working well then it is a good thing, if something goes wrong then you repeat the steps  obviously, you might have data issues, or you might have not done the preprocessing properly, or your feature selection is bad  or you might have implemented an algorithm which is not working, so at any stage, you might have issues, you go and repeat the steps"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 1352.0,
+            "end": 1396.0,
+            "text": " but if your model is working properly, you are getting the right feedback from your customers, then you move forward  and moving forward means optimizing your whole process, so what you do is, next step, last step is optimize, there you  do is, you launch your model at scale on the server for all the customers, and before doing this, you do a series of steps  like you take the backup of your model which is quite important, you take the backup of your data which is again quite important  you do this, if your model is broken or something goes wrong, you roll back and do it live again, you do this automation setup on your server"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 1396.0,
+            "end": 1444.0,
+            "text": " you handle load balancing, if a lot of people are coming, then how can I divide them and serve the same request in less time  then you decide how frequently you want to retrain the model, because if you don't retrain the model, then your model might start  performing bad, this happens a lot, this is called ROTING, as time passes, your model's performance gets bad because your data  starts evolving, let's say you are making a mask detection system, so you just have to detect whether the person in front of you is wearing a mask or not  different types of masks are coming, like one mask has a face-like bottom part, so our classification will fail on that, so we need new data"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 1444.0,
+            "end": 1493.0,
+            "text": " and we have to train our model again, so how frequently will this training be, you have to decide the frequency, weekly or per month  and this whole thing has to be automated because you can't do this that every time you go and repeat the whole thing every week  and you want to optimize every place where there is a little extra expense and make the whole process perfect  so this is the entire flow guys, this is what you do when you are working on a machine learning project, we have told you 9 steps  you have to follow these 9 steps roughly and in this 100 days, I will make you work on these 9 steps in detail, so that's it about today's video"
+        },
+        {
+            "number": "8",
+            "title": "Machine Learning Development Life Cycle ",
+            "start": 1493.0,
+            "end": 1512.0,
+            "text": " I hope you understood this, I will share some more links along with this video so that you can read it in detail and get some perspective  so yeah, I hope you liked the video, if so guys, please consider subscribing, thanks for watching"
+        }
+    ],
+    "text": " Hello guys, welcome to my YouTube channel. This is 100 days of machine learning and today is day 9 and today we are going to cover a very important topic which is Machine Learning Development Life Cycle and this is a very important topic, let me tell you why. Till now all the topics we have covered were either focusing on why or what, why and what, we were focusing on these two questions till now this will be the first video which will focus on the question how, how to do it. So from here to be honest, we are entering the how part of machine learning, how machine learning is done and guess what, this particular video is important because the things we will discuss here will be the basis for the upcoming videos. So this is like a road map for the upcoming videos 91 videos will be coming from this video only, so trust me it's very important. So let's focus on this video, let's start the discussion. So before starting, let me give you some background that why are we reading this topic. So if you are a computer science student or if you pick up any book in computer science then you have to read a topic there, it's called software engineering, it's a subject probably in your 6th or 7th sem and people find that subject very boring honestly but there is a topic there which you have to read and you should read it, it's called SDLC maybe you have heard the name, SDLC stands for Software Development Life Cycle So if you are in a company as a software developer and you are making a software product for that company then you have to follow that SDLC, how a software product is made from start to end that thing has a guideline SDLC, now since machine learning is new and across industry different people in different companies are making machine learning based software products so researchers thought that there should be a common pattern, procedure, process by using which everyone should get a guideline that ok, machine learning software is made like this and then came this concept, it's called MLDLC which stands for Machine Learning Development Life Cycle just like software development life cycle, exactly like that machine learning development life cycle so what is MLDLC, it's a set of guidelines which you have to follow whenever you make a machine learning based software product here you will get all the guidelines which will guide you from idea to product, complete process will tell you and that is why this video is extremely important because we students as beginners what we do is we make a mistake, what is our mistake, we just train the model, remove the accuracy and leave it we feel our work is done, but when you sit in interviews then you get to know that such candidates are being searched who have the experience of making end to end product and whoever wants to make end to end product should know this topic and that is why this topic is important, whatever we will cover in this topic in fact we will cover 9 different steps, so we will make 90 videos from these 9 steps so that is why this video is very important, we will focus on this, so I am going to discuss 9 steps which comes under MLDLC, it's a tongue twister type name but there are 9 steps if you refer to any other video or text book then there may be number of steps less or more because it is not properly defined yet, because machine learning is a new technology so everyone is not agreeing on common things but try to understand core idea, you will get same core idea everywhere so if I am telling 9 and someone else is telling 10, it means the same, so let's start with MLDLC let's read all the steps one by one, so the idea is very simple that you have to make a software product which has machine learning, it could be anything, it could be a recommender system for your website it could be a loan prediction model for your bank, it could be user's marks in a school, anything can happen any type of software product you are making in which machine learning is going to be used so how will you proceed, we are starting this discussion, step 1 is framing the problem means if you have to make something then you have to decide some things first, then only you can move forward because you are not making a school project or college project, you are working for a company and that company is serving its clients or customers, there you can't just start it midway you realize that you thought something wrong, let's start again, you can't do so because there is a cost, so while starting it's your responsibility to frame your problem correctly here you decide what exactly is the problem, what to solve, who are your customers, how much will be the cost how many people's team is required, how will the end product look like, the machine learning model you have to implement is it supervised or unsupervised, the machine learning model you have to implement will it run in offline mode or batch mode, what type of algorithms will help you, where will your data come from you try to answer all these questions at this stage so that you get a mental idea that what to do next when you do all this properly, framing the problem properly then only you proceed on to the second stage which is gathering the data, if you are working on a machine learning project then you need data without data machine learning is not possible, now data in our case is very easy when we are doing projects at college level or school level, we get our data from Kaggle or someone gives us a deal or we download it from internet but in the case of companies it's not like that data could be very specific and it's not easily available, so I had discussed with you that data can come from different sources or you can get it directly from CSV files, then there is no problem but sometimes you have to get data from an API means you hit on an API, write a python code and fetch the data in JSON format and convert that JSON format in your preferred format which is generally CSV file, sometimes your data is not publicly available in any website, in that case what you do is you do web scraping, you scrape the data of that website like there is a website called Trivago.com where you get details of hotels, so what they do is they web scrape the data they fetch data from different hotels websites by using python code or you might have seen this there are many websites which show the price of product on different e-commerce websites they always show you dynamically by fetching, so there also web scraping is happening sometimes your database has your data but you can't run machine learning models on this database because this is a running database, if something goes wrong here then your website can get down so what you do is you make a data warehouse from this, you might have heard of it, here one thing is used ETL, extract, transform, load, we will study all this later and from this data warehouse you fetch data and do your work sometimes your data is in spark type tool, in clusters, big data basically, if it is very big data then it is in different clusters so you fetch data through those clusters and do your work, in short, getting your data is very important stage because without it work will not be possible, so getting data and storing it in the right form so that you can start your work that is step no. 2, so we just discussed data gathering, then comes the third stage, data pre-processing now if you are getting data from external sources then data is bound to be unclean or dirty data which you can't use directly, in machine learning model you can't pass on that data directly because results are not good, there can be many issues in data, structural issues, missing data, outliers, noisy data data is coming from different sources and not compatible with each other, number of columns are different, many types of data can cause problem so here what you have to do is you have to do pre-processing, pre-processing means changes before processing now here there are many things, first of all you remove duplicates, you remove missing values, you remove outliers you scale the values, sometimes what happens is the value in input column is big and in other column is small so your machine learning algorithm is all about mathematics, distances have to be calculated, so there will be no logic of distances if one number is in crores and other in decimals, so you bring values by scaling down, this is called standardization so you do many tasks like this, the key idea is to bring your data in such a format which your machine learning algorithm can easily consume that is the core idea of this step, this step is known as data pre-processing after that comes a very important step which is called exploratory data analysis or it is called EDA so what is the idea of EDA, you can understand from the name, data analysis word is there, means you analyze data means you try to study the relationship between input and output, the whole idea is that since you have to make a prediction or machine learning based software, so before that you should know what is there in your data if you don't know that then you won't be able to make a model, so this whole stage is where you have to do many experiments with data you have to extract the relationships hidden in the data, so here you plot graphs, you do visualization you do different type of analysis, here you do univariate analysis, univariate analysis means you do independent analysis on every column how much mean is there in every column, how much standard deviation is there, what kind of curve is following, then you do bivariate analysis means you analyze two columns together, sometimes you do multivariate analysis where you analyze 3-4 columns together so that you can understand the relationship between them, here you write outlier detection code here also you do outlier detection, here if you have imbalanced data then you try to convert it into balanced data set imbalanced data set means if you are solving image classification problem, you have to classify image so you have many images of cats and dogs, so this is imbalanced data set, so you handle this so the whole idea is that you put a concrete idea about your data in your mind so that you can do the next steps easily because it is simple, if you are going to do something then you should have a fundamental understanding of it so this EDA step becomes very important and many people spend a lot of time on it because the more time you spend here, the easier your work becomes, you might have heard that saying if you have to cut a tree in 6 hours, then you should spend 4 hours sharpening your cutting tool because if you spend more time there, then you will take less time to cut the tree so here the fundamentals are that if you want to make a machine learning based model, then you should know as much as you can about data so that when you have to do decision making about things, it becomes easy because you have a good understanding of data so I hope you are understanding this 4th step, next step is feature engineering and selection so features means input columns, I have told you this before that there are two things input and output so input is called feature and features are very important because your output depends on input so the idea of feature engineering is that you create some new columns according to you so that it becomes easy in your analysis for example, you are making a machine learning model of house price detection and you have input, square feet area, number of rooms, number of bathrooms and you don't have square feet, you just have number of rooms, number of bathrooms, locality, so you will remove number of rooms and number of bathrooms and you will create a new column instead of square feet which is actually a representation of both of them but what is the benefit, now you have one column instead of two, so this is called feature engineering where you create new features or you make some intelligent changes in existing features which makes your analysis easy, we will shoot 3-4 videos on this because this is one of the most important techniques that people use in this entire workflow, then there is something called feature selection so sometimes you have a lot of features like 100-200 type of features, there you have to do that you can't move forward with all the features because there are two reasons, first reason is that so many features are not helpful, it is not necessary that every input impacts output so what you have to do is that those things which are not impacting your output, you have to remove those type of columns and features so you select features and second reason for removing is that more the number of columns, more time it takes to train your model so you want to reduce that time also, so feature engineering and feature selection is something that is very very crucial very very important in this flow and we will cover 5-6 videos on this in future, there are different techniques I will tell you different techniques, at this point you just understand that changing input columns in a different way or removing some important columns from them that is known as feature engineering and feature selection ok now once you are sure about your data, you have cleaned your data, you have made all your features, so now you are ready to train your model so now what you do is that you bring different algorithms, machine learning has different algorithms, you bring different type of algorithms and by giving your data to everyone, you train those algorithms, generally no one does that that they are training only one algorithm because to be honest everyone knows that one algorithm is good for one type of data but you never know which algorithm is good for a particular data like I am saying that there is an algorithm called Naive Bayes which performs very well on text data but then it is possible that some other algorithm performs well so you never know, you have all these tools available, your job is to run them all and then decide which one to use so in the phase of model training, you bring different algorithms, generally different families of algorithms, you are using neural network you are using ensemble techniques, you are using linear techniques, you are using kernel based methods and you bring everyone's results so that you can finally decide which model to use, so in this second stage is called evaluation, ignore spelling mistakes in evaluation stage, you evaluate all the models, now there are different ways to evaluate, you have some metrics, performance metrics on the basis of which you decide which model is performing well, now there are different metrics, in case of classification, there is accuracy score in case of regression, there is mean squared error, in case of clustering, there is down's index, we will read all these metrics slowly the work of all these metrics is that they tell how well your models are working, so this whole evaluation becomes very important and with this evaluation, we understand which model we have to use in the end, after that finally you do model selection in model selection, you pick one or multiple algorithms and then tune their parameters, every algorithm has parameters parameters are their settings, you tune their settings, like you are watching TV, you tune the settings according to you like you are watching late night movie, you will change the picture mode, sound mode, you will increase the volume, so when you are selecting a final model, you tune its best parameters so that its performance improves, now this is called hyper parameter tuning we will shoot 2-3 videos on this, then sometimes you do, there is a thing called ensemble learning, if you go to my channel so I have made videos on this in detail, in ensemble learning, what happens is that sometimes, not sometimes, but very frequently you combine multiple machine learning algorithms and make a new powerful method, make a new powerful algorithm there are different techniques in this, bagging, boosting, stacking, cascading, there are different techniques and the core funda of these techniques is that you have multiple models and you combine them to make a powerful model so generally what happens is when you use ensemble learning, your performance improves, so trust me this is one of the steps which you always do, you train a lot of models, evaluate them, tune their hyper parameters and then put ensemble learning so what happens is that you get a very powerful model in the end, now when you have this much, now you have a machine learning model which can do prediction, now here the thing doesn't end, now your main work starts, now you have to convert this into a software so that users can use it, now that software can be website, mobile app, desktop app, so what you generally do is that you make a file from that model, which is generally a binary file, binary file means it's not a text file different tools are used for this, like pickle is a tool, now what you do by taking this file, you convert it into an API I hope you know what is API, API is a URL where if you give correct input, it will give you JSON data, so what will happen the user will give an input through a form in your website, this input will be given to your python app on your server and that python app will send that input to this API, here you have a binary file, which will be given a prediction as soon as you give correct input and you will show this prediction in JSON format to the user, now it might sound complex but trust me it's not that difficult we will do this also, we will make some end to end websites, where you will see that the machine learning model you are making it will answer the user as a website, so this is called model deployment, here you take these models and put it on the server either you use Heroku or you use AWS or GCP, Google Cloud Platform, we will use all of these, so your model is online and now it is serving the user's request, after doing this, you do testing, testing means beta testing, beta testing means if you have a lot of users, then you roll out the changes to your loyal customers, you might have noticed that whenever there is an upgrade in the software, not everyone gets it at the same time, so what you will do is you will send new features to trusted customers and you will take feedback from them, here a very interesting technique is used which is called A-B testing, it is very famous we will make a video on this also, what is A-B testing, and after doing A-B testing, you decide that the model you made is working properly, if it is working well then it is a good thing, if something goes wrong then you repeat the steps obviously, you might have data issues, or you might have not done the preprocessing properly, or your feature selection is bad or you might have implemented an algorithm which is not working, so at any stage, you might have issues, you go and repeat the steps but if your model is working properly, you are getting the right feedback from your customers, then you move forward and moving forward means optimizing your whole process, so what you do is, next step, last step is optimize, there you do is, you launch your model at scale on the server for all the customers, and before doing this, you do a series of steps like you take the backup of your model which is quite important, you take the backup of your data which is again quite important you do this, if your model is broken or something goes wrong, you roll back and do it live again, you do this automation setup on your server you handle load balancing, if a lot of people are coming, then how can I divide them and serve the same request in less time then you decide how frequently you want to retrain the model, because if you don't retrain the model, then your model might start performing bad, this happens a lot, this is called ROTING, as time passes, your model's performance gets bad because your data starts evolving, let's say you are making a mask detection system, so you just have to detect whether the person in front of you is wearing a mask or not different types of masks are coming, like one mask has a face-like bottom part, so our classification will fail on that, so we need new data and we have to train our model again, so how frequently will this training be, you have to decide the frequency, weekly or per month and this whole thing has to be automated because you can't do this that every time you go and repeat the whole thing every week and you want to optimize every place where there is a little extra expense and make the whole process perfect so this is the entire flow guys, this is what you do when you are working on a machine learning project, we have told you 9 steps you have to follow these 9 steps roughly and in this 100 days, I will make you work on these 9 steps in detail, so that's it about today's video I hope you understood this, I will share some more links along with this video so that you can read it in detail and get some perspective so yeah, I hope you liked the video, if so guys, please consider subscribing, thanks for watching"
+}

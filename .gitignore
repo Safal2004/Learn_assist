@@ -1,0 +1,13 @@
+config.py
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*.mp4
+*.mp3
+*.pkl
+audios/
+video/

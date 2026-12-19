@@ -1,0 +1,523 @@
+{
+    "chunks": [
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 0.0,
+            "end": 33.0,
+            "text": " Hello guys, welcome to my youtube channel. This is 100 days of machine learning and today is day 6  and today we are going to study an important topic which is called instance based learning vs model based learning  so for last 3 days we were studying types of machine learning  first day we studied types of machine learning on the basis of amount of supervision required during the training  then we studied another difference that how machine learning model is behaving on server or production"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 33.0,
+            "end": 60.0,
+            "text": " on that basis also we studied types of machine learning  and we are going to study types of machine learning today also  but today our concern on the basis of which we are deciding type is that how our machine learning model learns  so let's start our discussion  so machine learning model learns in two ways exactly like we human beings learn"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 60.0,
+            "end": 84.0,
+            "text": " so if you talk about learning in machine learning  so the first form of learning is a very simple way of learning anything  it's basically memorizing  memorizing that is the first form  and the second form is generalizing"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 84.0,
+            "end": 107.0,
+            "text": " or you can say concept understanding, underline principle understanding  so when we were in college or school there were two types of people around us  or we used to learn things in one of these two forms  or we didn't understand anything so we used to try to keep it because it's India so we have to crack the exam  or the second form was that we were finding something interesting and we used to try to learn the concept behind it"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 107.0,
+            "end": 130.0,
+            "text": " like you remember chemistry, you had to memorize some things  if you talk about physics there were concepts which we used to try to understand  so similarly in machine learning there are two types of models, two types of algorithms  one is the algorithm which grabs the data and memorizes it  and the second is another class of algorithms"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 130.0,
+            "end": 154.0,
+            "text": " so the algorithm which grabs the data wants to work on the underlying principle  and extract the underlying principle  so the model which is kept is called instance based model  or instance based learning  and the model which tries to extract the underlying principle or the fundamental pattern"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 154.0,
+            "end": 174.0,
+            "text": " that is called model based learning  so we will do both of them one by one  and the whole idea of this video since you haven't studied machine learning algorithms  so the idea of this video is that when you study an algorithm in future  so you can identify whether it is doing model based learning or instance based learning"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 174.0,
+            "end": 188.0,
+            "text": " you just have to understand this much  so I will start my discussion with instance based learning  because it is a little easy  so what happens in instance based learning, I will give you an example  let's say we have a data set"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 188.0,
+            "end": 208.0,
+            "text": " I always prefer this data set because I find it relatable  let's say we have a column called IQ, another column called CGPA  and we have a third column that whether the placement was done or not  yes or no, classification problem  so here we have some data of students"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 208.0,
+            "end": 227.0,
+            "text": " let's say 88, yes, 77, no  in this way we have data of many students  and what we have to do is we have to perform classification  means if I get a new student and I know his IQ and CGPA  so I have to predict whether his placement will be done or not"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 227.0,
+            "end": 244.0,
+            "text": " based on this data set  now if you are working with an instance based algorithm  so how will it approach this problem, I will tell you  so what will instance based algorithm do  first of all I will plot that data"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 244.0,
+            "end": 269.0,
+            "text": " let's say our data is something like this  these are our yes students who have done their placement  this is your IQ and this is CGPA  and these are our those students who have not done their placement  I have done it in reverse, students whose IQ and CGPA is more should have placement"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 269.0,
+            "end": 288.0,
+            "text": " let me do one thing, I will write yes in this  and I will write no in this  so all the blue points are those students who have not done their placement  and red points are those students who have done their placement  and there will be some outliers"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 288.0,
+            "end": 311.0,
+            "text": " like here is a student whose IQ and CGPA are good but not done their placement  and here are some students who have done their placement  now in instance based learning  what you do is, when you get training data  you don't learn anything, you store the data as it is"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 311.0,
+            "end": 329.0,
+            "text": " and you say that when I will be asked a question  I will answer instantly  like let's say a new query point came  whose CGPA is 7.5 and IQ is 103  let's say somewhere around here"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 329.0,
+            "end": 353.0,
+            "text": " it is coming here  this is our query point and we have to tell whether it is red or blue  so in instance based learning since you have not implemented any model  you focus on simple things and that simple thing is similarity  you find the similarity of this new point with all the other points"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 353.0,
+            "end": 368.0,
+            "text": " so generally in what terms is similarity found?  in terms of distance, you say that if this point is here  then it will be similar to the nearby points  it will be like the neighbors, wherever you live, it tells you something  that is the core idea"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 368.0,
+            "end": 387.0,
+            "text": " so what you will do is, you will find the distance of this point with all the other points  and then you will find the nearest 3 points  you can find 3, 5, you found the nearest 3  let's say the nearest 3 points are this, this and this  now if 2 of these 3 points are red"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 387.0,
+            "end": 405.0,
+            "text": " then you will say yes, there will be placement  because most of your neighbors, close neighbors have placement  so you are also like that, you will also get placement  and that is it, this is an example of instance based learning  the logic I told you is an algorithm logic"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 405.0,
+            "end": 417.0,
+            "text": " which we call KNN, K nearest neighbor  you will read it in future, if you want to read it now  then I will put the link of that playlist in the description of this video  you can check it out  but yeah, this simple principle is applied"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 417.0,
+            "end": 435.0,
+            "text": " that you don't have any other way, you put the current point there  and you did your work  now one thing to understand here is that till this green point didn't come  this query point didn't come, your algorithm didn't do anything  it was just sitting with the data"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 435.0,
+            "end": 451.0,
+            "text": " as soon as the new point came, it caught the new point  and saw the points around it and their placement  and declared the result  so you have to remember that instance based learning  doesn't have any concept of training or learning"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 451.0,
+            "end": 465.0,
+            "text": " you just hold the data points, new point comes  you react accordingly  that is what instance based learning is  now let's discuss the same problem  with the help of model based learning"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 465.0,
+            "end": 480.0,
+            "text": " so I will go to the third slide  in model based learning also you have the same problem  you have IQ, CGPA  and placement or not  you have student's data"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 480.0,
+            "end": 494.0,
+            "text": " here also you have plotted the graph  this is your graph, this is your IQ  and this is CGPA  I will quickly draw some points  like these are your students who didn't get placement"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 494.0,
+            "end": 507.0,
+            "text": " and this is your students who got placement  there are some outliers  like these are certain outliers  this is the student who didn't get good marks  but he started up and got placement"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 507.0,
+            "end": 524.0,
+            "text": " now what happens in model based learning  in model based learning  when you give data points to the algorithm  it wants to understand the behavior of that data point  by drawing a mathematical function"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 524.0,
+            "end": 535.0,
+            "text": " so in a way what it will do  it will draw a boundary like this  let's say  suppose it drew this boundary  now what is this boundary telling"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 535.0,
+            "end": 548.0,
+            "text": " that your model thinks that  if any point comes on this side of the curve  then it will get placement  and if any point comes on this side  then it will not get placement"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 548.0,
+            "end": 559.0,
+            "text": " and how did your model learn this  by running on data  by learning, by training  now most of the machine learning algorithms  they use this approach"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 559.0,
+            "end": 573.0,
+            "text": " they find a mathematical relationship  between input and output  and as a result you get this decision function  specially in classification problems  you get this decision function"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 573.0,
+            "end": 584.0,
+            "text": " you get this decision boundary  by using this you can  classify a new incoming point  now the good part about this approach is  that you don't need training points"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 584.0,
+            "end": 597.0,
+            "text": " let me show you  let's say you don't have these training points  these training points are gone  you just have this decision function  now let's say you got a new query point"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 597.0,
+            "end": 607.0,
+            "text": " anything  now if it is on this side  then you will say that it has placement  and if it comes on this side  then you will say that it doesn't have placement"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 607.0,
+            "end": 617.0,
+            "text": " so in short you don't require  the data points  what you did is  you entered the data and learned some concepts  and what was the concept"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 617.0,
+            "end": 627.0,
+            "text": " that this is the line  by using which I can differentiate  between placement  the kids who got placement  and those who didn't"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 627.0,
+            "end": 637.0,
+            "text": " so that is the core idea  behind model based learning  now in future you just have to do this  if you get an algorithm  and if you are learning that algorithm"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 637.0,
+            "end": 647.0,
+            "text": " and understanding its concepts  you just have to ask yourself  I have read it, now I have to classify  is it instance based learning or model based learning  there are many examples of this"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 647.0,
+            "end": 657.0,
+            "text": " linear regression  logistic regression  decision trees  many examples  are of model based learning"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 657.0,
+            "end": 667.0,
+            "text": " there are only one or two examples  which are instance based learning  KNN, RBF  networks  kernel functions"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 667.0,
+            "end": 677.0,
+            "text": " these are the examples which  come in instance based learning  rest all the algorithms most of the times  are in model based learning  so this small thing"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 677.0,
+            "end": 687.0,
+            "text": " I wanted to discuss with you  so let's see what are the key differences  between instance based  and model based  so here on left side"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 687.0,
+            "end": 697.0,
+            "text": " is model based and on right side is instance based  so I will tell you all the key points  one by one  so you have to  do data preparation equally"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 697.0,
+            "end": 707.0,
+            "text": " in both, you have to remove outliers  you have to  encode categorical data  one hot  we will read all this later, don't worry"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 707.0,
+            "end": 717.0,
+            "text": " we will convert  strings in numbers  we have to do all this in both the cases  either you are working with  model based or you are working with instance based"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 717.0,
+            "end": 727.0,
+            "text": " in both of the cases  you have to do data pre-processing properly  this is the first point  second point, in model based learning  you generate model"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 727.0,
+            "end": 737.0,
+            "text": " what is model? it is basically a set of  parameters  set of parameters which we have discussed  what is this actually? it is a curve  so there will be some equation of this curve"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 737.0,
+            "end": 747.0,
+            "text": " so I have to find that equation  and that equation is called parameters  so it is written here that  when you are doing model based learning  you get a model"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 747.0,
+            "end": 757.0,
+            "text": " and that model is defined by some parameters  like neural network, it has weights  naive base, it has probabilities  linear regression, slope  and intercept value, these are parameters"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 757.0,
+            "end": 767.0,
+            "text": " whereas if you  are doing instance based learning  there you do not train  a model, pattern discovery postponed  until scoring query"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 767.0,
+            "end": 777.0,
+            "text": " is received, basically a new query point  is not received till then you are not doing  any prediction, you are not doing anything  with the data, next  what you do is you store the"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 777.0,
+            "end": 787.0,
+            "text": " model in suitable form, generally  when you do model based learning  you save the model somewhere  so that you can use it in future for prediction  whereas in instance based learning"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 787.0,
+            "end": 797.0,
+            "text": " there is no model to save  next is, in model based  learning you generalize the rule  in the form of model  even before scoring"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 797.0,
+            "end": 807.0,
+            "text": " instance is seen, scoring instance means  a new point about which you have to tell the answer  so it is written here  that your whole focus is to find out the rule  what is the rule, this is the rule"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 807.0,
+            "end": 817.0,
+            "text": " this decision surface  by using it I can differentiate  between placement or not  so I am studying behind this rule  not behind students"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 817.0,
+            "end": 827.0,
+            "text": " so it is written here  and here it is written  no generalization before scoring  only generalize for each scoring instance  individually as and when seen"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 827.0,
+            "end": 837.0,
+            "text": " so what happens here is  logic of model works only when  a new query point comes and you decide  according to that query point, like you are not making  general rule, your rule"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 837.0,
+            "end": 847.0,
+            "text": " is depending on incoming query point  whereas in this model based  your  rule is same for every query point  even if a new query point comes"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 847.0,
+            "end": 857.0,
+            "text": " your rule will be same  so this is one difference  next is predict for unseen  scoring instance using model  whenever a new query point comes"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 857.0,
+            "end": 867.0,
+            "text": " you predict according to the model  and here  you directly predict  by looking at training data  like we did here, like a new point came"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 867.0,
+            "end": 877.0,
+            "text": " we compared it with training data  whereas in model based you don't have  any meaning with training data  next is can throw away  training data after model training"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 877.0,
+            "end": 887.0,
+            "text": " model based  learning, even if you  throw away training data, it doesn't matter  but in instance based you  have to keep training data with you"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 887.0,
+            "end": 897.0,
+            "text": " because your  logic of prediction depends on  that only  next difference is  requires unknown model form"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 897.0,
+            "end": 907.0,
+            "text": " ok  basically you  have to use a particular  equation to  differentiate between 2 classes"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 907.0,
+            "end": 917.0,
+            "text": " and 3 classes, it's not an important  point, we have already discussed it  it's just that I don't want to go  into mathematical details, so just ignore this  the last point is storing"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 917.0,
+            "end": 927.0,
+            "text": " models generally requires less storage  so this is a very important point  in model based learning since  you are taking out a rule  and using this rule you are doing prediction"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 927.0,
+            "end": 937.0,
+            "text": " so this model's storage  is not that much because  it's just a small thing, it's just an equation  how much time will it take to store the equation  how much space will it take for 2 variables, very less"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 937.0,
+            "end": 947.0,
+            "text": " whereas in instance based  learning you have to keep all your  training data with you, now imagine  if you have 1 GB training data  then you will always need 1 GB"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 947.0,
+            "end": 957.0,
+            "text": " of storage, so  instance based learning  is a little storage heavy  ok, so one more thing  instance based"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 957.0,
+            "end": 967.0,
+            "text": " learning is sometimes called lazy learner  because in instance based  learning during training  your model is not doing anything, it's just sitting  that is why we call them lazy learners"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 967.0,
+            "end": 977.0,
+            "text": " ok, so yeah that is  the discussion, you just need to know this  if you are reading any algorithm in future  you just need to know that  it's model based or instance based"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 977.0,
+            "end": 987.0,
+            "text": " that's it, nothing else  the overall  gist of this video is  what is model based  and what is instance based"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 987.0,
+            "end": 997.0,
+            "text": " in future when we will read algorithms  I will always tell you that this is model based  and this is instance based  so with that yeah that is  today's video, I hope"
+        },
+        {
+            "number": "7",
+            "title": "Instance-Based Vs Model-Based Learning ",
+            "start": 997.0,
+            "end": 1003.0,
+            "text": " you liked it, if so  guys please consider subscribing  thanks for watching"
+        }
+    ],
+    "text": " Hello guys, welcome to my youtube channel. This is 100 days of machine learning and today is day 6 and today we are going to study an important topic which is called instance based learning vs model based learning so for last 3 days we were studying types of machine learning first day we studied types of machine learning on the basis of amount of supervision required during the training then we studied another difference that how machine learning model is behaving on server or production on that basis also we studied types of machine learning and we are going to study types of machine learning today also but today our concern on the basis of which we are deciding type is that how our machine learning model learns so let's start our discussion so machine learning model learns in two ways exactly like we human beings learn so if you talk about learning in machine learning so the first form of learning is a very simple way of learning anything it's basically memorizing memorizing that is the first form and the second form is generalizing or you can say concept understanding, underline principle understanding so when we were in college or school there were two types of people around us or we used to learn things in one of these two forms or we didn't understand anything so we used to try to keep it because it's India so we have to crack the exam or the second form was that we were finding something interesting and we used to try to learn the concept behind it like you remember chemistry, you had to memorize some things if you talk about physics there were concepts which we used to try to understand so similarly in machine learning there are two types of models, two types of algorithms one is the algorithm which grabs the data and memorizes it and the second is another class of algorithms so the algorithm which grabs the data wants to work on the underlying principle and extract the underlying principle so the model which is kept is called instance based model or instance based learning and the model which tries to extract the underlying principle or the fundamental pattern that is called model based learning so we will do both of them one by one and the whole idea of this video since you haven't studied machine learning algorithms so the idea of this video is that when you study an algorithm in future so you can identify whether it is doing model based learning or instance based learning you just have to understand this much so I will start my discussion with instance based learning because it is a little easy so what happens in instance based learning, I will give you an example let's say we have a data set I always prefer this data set because I find it relatable let's say we have a column called IQ, another column called CGPA and we have a third column that whether the placement was done or not yes or no, classification problem so here we have some data of students let's say 88, yes, 77, no in this way we have data of many students and what we have to do is we have to perform classification means if I get a new student and I know his IQ and CGPA so I have to predict whether his placement will be done or not based on this data set now if you are working with an instance based algorithm so how will it approach this problem, I will tell you so what will instance based algorithm do first of all I will plot that data let's say our data is something like this these are our yes students who have done their placement this is your IQ and this is CGPA and these are our those students who have not done their placement I have done it in reverse, students whose IQ and CGPA is more should have placement let me do one thing, I will write yes in this and I will write no in this so all the blue points are those students who have not done their placement and red points are those students who have done their placement and there will be some outliers like here is a student whose IQ and CGPA are good but not done their placement and here are some students who have done their placement now in instance based learning what you do is, when you get training data you don't learn anything, you store the data as it is and you say that when I will be asked a question I will answer instantly like let's say a new query point came whose CGPA is 7.5 and IQ is 103 let's say somewhere around here it is coming here this is our query point and we have to tell whether it is red or blue so in instance based learning since you have not implemented any model you focus on simple things and that simple thing is similarity you find the similarity of this new point with all the other points so generally in what terms is similarity found? in terms of distance, you say that if this point is here then it will be similar to the nearby points it will be like the neighbors, wherever you live, it tells you something that is the core idea so what you will do is, you will find the distance of this point with all the other points and then you will find the nearest 3 points you can find 3, 5, you found the nearest 3 let's say the nearest 3 points are this, this and this now if 2 of these 3 points are red then you will say yes, there will be placement because most of your neighbors, close neighbors have placement so you are also like that, you will also get placement and that is it, this is an example of instance based learning the logic I told you is an algorithm logic which we call KNN, K nearest neighbor you will read it in future, if you want to read it now then I will put the link of that playlist in the description of this video you can check it out but yeah, this simple principle is applied that you don't have any other way, you put the current point there and you did your work now one thing to understand here is that till this green point didn't come this query point didn't come, your algorithm didn't do anything it was just sitting with the data as soon as the new point came, it caught the new point and saw the points around it and their placement and declared the result so you have to remember that instance based learning doesn't have any concept of training or learning you just hold the data points, new point comes you react accordingly that is what instance based learning is now let's discuss the same problem with the help of model based learning so I will go to the third slide in model based learning also you have the same problem you have IQ, CGPA and placement or not you have student's data here also you have plotted the graph this is your graph, this is your IQ and this is CGPA I will quickly draw some points like these are your students who didn't get placement and this is your students who got placement there are some outliers like these are certain outliers this is the student who didn't get good marks but he started up and got placement now what happens in model based learning in model based learning when you give data points to the algorithm it wants to understand the behavior of that data point by drawing a mathematical function so in a way what it will do it will draw a boundary like this let's say suppose it drew this boundary now what is this boundary telling that your model thinks that if any point comes on this side of the curve then it will get placement and if any point comes on this side then it will not get placement and how did your model learn this by running on data by learning, by training now most of the machine learning algorithms they use this approach they find a mathematical relationship between input and output and as a result you get this decision function specially in classification problems you get this decision function you get this decision boundary by using this you can classify a new incoming point now the good part about this approach is that you don't need training points let me show you let's say you don't have these training points these training points are gone you just have this decision function now let's say you got a new query point anything now if it is on this side then you will say that it has placement and if it comes on this side then you will say that it doesn't have placement so in short you don't require the data points what you did is you entered the data and learned some concepts and what was the concept that this is the line by using which I can differentiate between placement the kids who got placement and those who didn't so that is the core idea behind model based learning now in future you just have to do this if you get an algorithm and if you are learning that algorithm and understanding its concepts you just have to ask yourself I have read it, now I have to classify is it instance based learning or model based learning there are many examples of this linear regression logistic regression decision trees many examples are of model based learning there are only one or two examples which are instance based learning KNN, RBF networks kernel functions these are the examples which come in instance based learning rest all the algorithms most of the times are in model based learning so this small thing I wanted to discuss with you so let's see what are the key differences between instance based and model based so here on left side is model based and on right side is instance based so I will tell you all the key points one by one so you have to do data preparation equally in both, you have to remove outliers you have to encode categorical data one hot we will read all this later, don't worry we will convert strings in numbers we have to do all this in both the cases either you are working with model based or you are working with instance based in both of the cases you have to do data pre-processing properly this is the first point second point, in model based learning you generate model what is model? it is basically a set of parameters set of parameters which we have discussed what is this actually? it is a curve so there will be some equation of this curve so I have to find that equation and that equation is called parameters so it is written here that when you are doing model based learning you get a model and that model is defined by some parameters like neural network, it has weights naive base, it has probabilities linear regression, slope and intercept value, these are parameters whereas if you are doing instance based learning there you do not train a model, pattern discovery postponed until scoring query is received, basically a new query point is not received till then you are not doing any prediction, you are not doing anything with the data, next what you do is you store the model in suitable form, generally when you do model based learning you save the model somewhere so that you can use it in future for prediction whereas in instance based learning there is no model to save next is, in model based learning you generalize the rule in the form of model even before scoring instance is seen, scoring instance means a new point about which you have to tell the answer so it is written here that your whole focus is to find out the rule what is the rule, this is the rule this decision surface by using it I can differentiate between placement or not so I am studying behind this rule not behind students so it is written here and here it is written no generalization before scoring only generalize for each scoring instance individually as and when seen so what happens here is logic of model works only when a new query point comes and you decide according to that query point, like you are not making general rule, your rule is depending on incoming query point whereas in this model based your rule is same for every query point even if a new query point comes your rule will be same so this is one difference next is predict for unseen scoring instance using model whenever a new query point comes you predict according to the model and here you directly predict by looking at training data like we did here, like a new point came we compared it with training data whereas in model based you don't have any meaning with training data next is can throw away training data after model training model based learning, even if you throw away training data, it doesn't matter but in instance based you have to keep training data with you because your logic of prediction depends on that only next difference is requires unknown model form ok basically you have to use a particular equation to differentiate between 2 classes and 3 classes, it's not an important point, we have already discussed it it's just that I don't want to go into mathematical details, so just ignore this the last point is storing models generally requires less storage so this is a very important point in model based learning since you are taking out a rule and using this rule you are doing prediction so this model's storage is not that much because it's just a small thing, it's just an equation how much time will it take to store the equation how much space will it take for 2 variables, very less whereas in instance based learning you have to keep all your training data with you, now imagine if you have 1 GB training data then you will always need 1 GB of storage, so instance based learning is a little storage heavy ok, so one more thing instance based learning is sometimes called lazy learner because in instance based learning during training your model is not doing anything, it's just sitting that is why we call them lazy learners ok, so yeah that is the discussion, you just need to know this if you are reading any algorithm in future you just need to know that it's model based or instance based that's it, nothing else the overall gist of this video is what is model based and what is instance based in future when we will read algorithms I will always tell you that this is model based and this is instance based so with that yeah that is today's video, I hope you liked it, if so guys please consider subscribing thanks for watching"
+}
